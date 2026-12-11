@@ -1,0 +1,87 @@
+{
+  "args": {
+    "root": "lunar_discrete/train",
+    "out_dir": "traj_192x128",
+    "ckpt": "runs/rotvae/model_best.pt",
+    "size": "192x128",
+    "n_train": 0,
+    "n_val": 3000,
+    "n_val_masks": 1500,
+    "val_fraction": 0.2,
+    "seed": 0,
+    "min_len": 8,
+    "max_frames": 0,
+    "workers": 14,
+    "block": 96,
+    "shard_size": 2000,
+    "batch": 256,
+    "env_id": "LunarLander-v3",
+    "device": "auto",
+    "resume": false
+  },
+  "image_hw": [
+    128,
+    192
+  ],
+  "ckpt": "runs/rotvae/model_best.pt",
+  "encoder_config": {
+    "inv_dim": 48,
+    "rot_freqs": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "in_hw": [
+      128,
+      192
+    ],
+    "depth": 4,
+    "head_ch": 64,
+    "base": 32,
+    "use_coords": true,
+    "mask_head": true,
+    "crop": 48,
+    "crop_base": 32,
+    "crop_depth": 3,
+    "sigma_range": [
+      0.01,
+      3.0
+    ]
+  },
+  "encoder_epoch": 59,
+  "policy_names": [
+    "random",
+    "very_noisy",
+    "expert",
+    "hoverer",
+    "aggressive",
+    "fast_descent",
+    "expert_noisy",
+    "sluggish",
+    "tilted"
+  ],
+  "splits": {
+    "train": {
+      "n_episodes": 23987,
+      "n_frames": 999343,
+      "n_shards": 12,
+      "n_mask_episodes": 0,
+      "replay_bit_exact": 0.9414682953266352,
+      "replay_within_1e3": 0.9691082669779464,
+      "visible_fraction": 0.9676407399661577,
+      "seconds": 2357.1
+    },
+    "val": {
+      "n_episodes": 3000,
+      "n_frames": 126006,
+      "n_shards": 2,
+      "n_mask_episodes": 1500,
+      "replay_bit_exact": 0.95,
+      "replay_within_1e3": 0.9733333333333334,
+      "visible_fraction": 0.9667079345427996,
+      "seconds": 295.0
+    }
+  },
+  "build_seconds": 2652.1
+}

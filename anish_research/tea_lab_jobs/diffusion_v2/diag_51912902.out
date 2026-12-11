@@ -1,0 +1,43 @@
+=== GPU ===
+Wed Nov 18 16:23:21 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA L4                      On  |   00000000:C1:00.0 Off |                    0 |
+| N/A   30C    P8             15W /   70W |       0MiB /  23034MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+=== PYTHON ===
+/apps/jupyter/6.5.4/bin/python
+Torch: 2.9.1+cu128
+CUDA: True
+=== RUNNING DIAGNOSTIC ===
+{
+  "samples": 3077,
+  "ddim_steps": 40,
+  "metrics": {
+    "baseline_full_mse": 0.001329758063682558,
+    "baseline_alpha_region_mae": 0.19427689939960086,
+    "baseline_purple_proxy_mae": 0.09271848562900262,
+    "diffusion_full_mse": 0.0011395636524794443,
+    "diffusion_alpha_region_mae": 0.16608604384167922,
+    "diffusion_purple_proxy_mae": 0.11049481180820676,
+    "outside_alpha_change_mae": 0.00021425886786881674,
+    "full_mse_relative_improvement_pct": 14.302933473206389,
+    "alpha_region_mae_relative_improvement_pct": 14.510657543456533,
+    "purple_proxy_mae_relative_improvement_pct": -19.172364667746105
+  }
+}
+=== DIAGNOSTIC COMPLETE ===

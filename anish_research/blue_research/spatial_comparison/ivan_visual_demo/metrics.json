@@ -1,0 +1,100 @@
+{
+  "validation_samples": 12,
+  "checkpoint_epochs": {
+    "V2.3": 20,
+    "V2.4": 15
+  },
+  "notes": [
+    "GT-pose and predicted-pose reconstruction reported separately.",
+    "Purple mask is a color-derived proxy, not full lander segmentation; excludes legs.",
+    "Alpha IoU and centroid errors are proxy measures, not ground-truth geometry.",
+    "Rotation area consistency does not establish physical rotation accuracy.",
+    "All comparisons use the same validation indices."
+  ],
+  "models": {
+    "V2.3": {
+      "full_mse_gt_pose": {
+        "mean": 0.0014730111579410732,
+        "count": 12
+      },
+      "full_mse_predicted_pose": {
+        "mean": 0.0015190052654361352,
+        "count": 12
+      },
+      "purple_foreground_mae": {
+        "mean": 0.08958260404566924,
+        "count": 12
+      },
+      "alpha_proxy_iou": {
+        "mean": 0.22136263456195593,
+        "count": 12
+      },
+      "alpha_vs_purple_centroid_error_normalized": {
+        "mean": 0.08462087189157803,
+        "count": 12
+      },
+      "xy_vs_purple_centroid_error_normalized": {
+        "mean": 0.08341499029969175,
+        "count": 12
+      },
+      "alpha_area_fraction": {
+        "mean": 0.006085833224157493,
+        "count": 12
+      },
+      "theta_plus90_alpha_area_relative_change": {
+        "mean": 0.0026783905573969,
+        "count": 12
+      },
+      "theta_plus90_full_image_mae": {
+        "mean": 0.0017565394518896937,
+        "count": 12
+      },
+      "theta_plus90_background_mae": {
+        "mean": 0.0,
+        "count": 12
+      }
+    },
+    "V2.4": {
+      "full_mse_gt_pose": {
+        "mean": 0.001413620858026358,
+        "count": 12
+      },
+      "full_mse_predicted_pose": {
+        "mean": 0.0014643334143329412,
+        "count": 12
+      },
+      "purple_foreground_mae": {
+        "mean": 0.09111121110618114,
+        "count": 12
+      },
+      "alpha_proxy_iou": {
+        "mean": 0.21593571423242489,
+        "count": 12
+      },
+      "alpha_vs_purple_centroid_error_normalized": {
+        "mean": 0.08774263768767317,
+        "count": 12
+      },
+      "xy_vs_purple_centroid_error_normalized": {
+        "mean": 0.08660933251182239,
+        "count": 12
+      },
+      "alpha_area_fraction": {
+        "mean": 0.005868897230053942,
+        "count": 12
+      },
+      "theta_plus90_alpha_area_relative_change": {
+        "mean": 0.0034472365005058236,
+        "count": 12
+      },
+      "theta_plus90_full_image_mae": {
+        "mean": 0.0016530692713179935,
+        "count": 12
+      },
+      "theta_plus90_background_mae": {
+        "mean": 0.0,
+        "count": 12
+      }
+    }
+  }
+}

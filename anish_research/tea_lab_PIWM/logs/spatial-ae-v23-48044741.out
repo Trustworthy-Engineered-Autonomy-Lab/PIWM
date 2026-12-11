@@ -1,0 +1,24 @@
+Smoke test OK: image=(2, 3, 96, 128), alpha=(2, 1, 96, 128), theta90_MAE=0.002417
+Gradient test OK: sprite trainable, background frozen
+Epoch 01/20 train=0.443781 val=0.440656
+Epoch 02/20 train=0.438246 val=0.438430
+Epoch 03/20 train=0.436211 val=0.436551
+Epoch 04/20 train=0.434474 val=0.434815
+Epoch 05/20 train=0.432881 val=0.433183
+Epoch 06/20 train=0.431325 val=0.431630
+Epoch 07/20 train=0.429792 val=0.430096
+Epoch 08/20 train=0.428305 val=0.428644
+Epoch 09/20 train=0.426857 val=0.427185
+Epoch 10/20 train=0.425454 val=0.425774
+Epoch 11/20 train=0.424072 val=0.424400
+Epoch 12/20 train=0.422743 val=0.423033
+Epoch 13/20 train=0.421433 val=0.421725
+Epoch 14/20 train=0.420095 val=0.420461
+Epoch 15/20 train=0.418841 val=0.419171
+Epoch 16/20 train=0.417556 val=0.417946
+Epoch 17/20 train=0.416300 val=0.416700
+Epoch 18/20 train=0.415057 val=0.415501
+Epoch 19/20 train=0.413874 val=0.414303
+Epoch 20/20 train=0.412680 val=0.413104
+Finished. Best val=0.413104. Checkpoint: /blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_3/v2_3_best.pt
+Compare full-image MSE, foreground MAE, alpha IoU and controlled rotation before drawing conclusions.

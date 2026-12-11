@@ -1,0 +1,48 @@
+Loading 3077 frames in one batch...
+Detected 500/3077
+Detected 1000/3077
+Detected 1500/3077
+Detected 2000/3077
+Detected 2500/3077
+Detected 3000/3077
+Calibration 1543, held-out test 1029
+{
+  "selected_model": "cubic_xy",
+  "baseline_test_y": {
+    "count": 1029,
+    "mean": 2.9642603311125995,
+    "median": 1.7936743642808324,
+    "p90": 7.837323189783549,
+    "p95": 8.07825267346758,
+    "max": 8.331069870388799,
+    "bias": -2.901821523790622
+  },
+  "selected_test_y": {
+    "count": 1029,
+    "mean": 0.4053332071022005,
+    "median": 0.33783024816143126,
+    "p90": 0.8250217183807219,
+    "p95": 1.0565623168133131,
+    "max": 2.152497510433733,
+    "bias": 0.031562275205303414
+  },
+  "baseline_test_x": {
+    "count": 1029,
+    "mean": 1.1814256876261793,
+    "median": 0.8015874014703925,
+    "p90": 1.8076969890703027,
+    "p95": 3.366147323285064,
+    "max": 11.379130098690425,
+    "bias": 0.31340213713879844
+  },
+  "selected_test_x": {
+    "count": 1029,
+    "mean": 0.3191696425076368,
+    "median": 0.2610858943455199,
+    "p90": 0.6518396891894555,
+    "p95": 0.7817048018903179,
+    "max": 2.409327625912823,
+    "bias": 0.007506444753065496
+  }
+}
+Saved to /blue/iruchkin/anish.mannem/spatial_comparison/v3_0_geometry_calibration

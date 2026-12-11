@@ -1,0 +1,9 @@
+{
+  "trajectory": "../dynamic/data/lunar/lunar_discrete/train/shard_0029/traj_0029000.npz",
+  "i": 0,
+  "target_xy": [
+    -0.05522871017456055,
+    1.3527332878112794
+  ],
+  "seed": 1234
+}

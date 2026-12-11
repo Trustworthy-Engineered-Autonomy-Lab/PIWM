@@ -1,0 +1,7 @@
+Device: cuda
+Training samples: 30776
+Testing samples: 4928
+Epoch 1/1
+  Train: {'total': 1.8626385450363159, 'recon': 0.25799368023872377, 'state': 1.6030584573745728, 'vq': 0.0015863823937252164}
+  Test:  {'total': 1.3167843699455262, 'recon': 0.25883071422576903, 'state': 1.056332492828369, 'vq': 0.0016211494337767362}
+Training completed successfully

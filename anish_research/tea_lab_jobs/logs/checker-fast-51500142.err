@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/anish.mannem/tea-lab-jobs/checker_calibration_fast.py", line 162, in <module>
+    SUMMARY.write_text(json.dumps(summary, indent=2))
+  File "/apps/jupyter/6.5.4/lib/python3.10/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+  File "/apps/jupyter/6.5.4/lib/python3.10/json/encoder.py", line 201, in encode
+    chunks = list(chunks)
+  File "/apps/jupyter/6.5.4/lib/python3.10/json/encoder.py", line 431, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/apps/jupyter/6.5.4/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/apps/jupyter/6.5.4/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/apps/jupyter/6.5.4/lib/python3.10/json/encoder.py", line 405, in _iterencode_dict
+    yield from chunks
+  File "/apps/jupyter/6.5.4/lib/python3.10/json/encoder.py", line 438, in _iterencode
+    o = _default(o)
+  File "/apps/jupyter/6.5.4/lib/python3.10/json/encoder.py", line 179, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable

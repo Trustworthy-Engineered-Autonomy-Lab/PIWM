@@ -1,0 +1,11 @@
+{
+  "pairs": 12,
+  "checkpoint_epoch": 20,
+  "note": "All comparisons hold the target encoded x,y,theta fixed; only appearance latent is replaced.",
+  "mean_full_image_mae": 0.0619082652653257,
+  "mean_upper_image_mae": 0.042588232162718974,
+  "paired_theta_detected": 9,
+  "mean_extracted_theta_change_rad": 1.18038488517895,
+  "mean_extracted_x_change": 0.1869599788409866,
+  "mean_extracted_y_change": 0.3836405790001501
+}

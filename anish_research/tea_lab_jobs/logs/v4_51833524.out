@@ -1,0 +1,35 @@
+Loaded V2.4 encoder/background/pose weights; sprite decoder will be initialized for V4.
+Device: cuda
+Train: 27699 Validation: 3077
+Epoch 01/30 train=0.019682 val=0.017901
+Epoch 02/30 train=0.016934 val=0.016516
+Epoch 03/30 train=0.016181 val=0.015942
+Epoch 04/30 train=0.015710 val=0.015528
+Epoch 05/30 train=0.015345 val=0.015441
+Epoch 06/30 train=0.015083 val=0.015026
+Epoch 07/30 train=0.014867 val=0.014861
+Epoch 08/30 train=0.014679 val=0.014656
+Epoch 09/30 train=0.014490 val=0.014462
+Epoch 10/30 train=0.014287 val=0.014316
+Epoch 11/30 train=0.014124 val=0.014139
+Epoch 12/30 train=0.013926 val=0.013909
+Epoch 13/30 train=0.013715 val=0.013740
+Epoch 14/30 train=0.013521 val=0.013537
+Epoch 15/30 train=0.013327 val=0.013308
+Epoch 16/30 train=0.013089 val=0.013014
+Epoch 17/30 train=0.012811 val=0.012814
+Epoch 18/30 train=0.012546 val=0.012530
+Epoch 19/30 train=0.012320 val=0.012312
+Epoch 20/30 train=0.012121 val=0.012118
+Epoch 21/30 train=0.011917 val=0.012043
+Epoch 22/30 train=0.011733 val=0.011885
+Epoch 23/30 train=0.011557 val=0.011603
+Epoch 24/30 train=0.011383 val=0.011484
+Epoch 25/30 train=0.011253 val=0.011336
+Epoch 26/30 train=0.011093 val=0.011172
+Epoch 27/30 train=0.010956 val=0.011028
+Epoch 28/30 train=0.010817 val=0.010934
+Epoch 29/30 train=0.010709 val=0.010840
+Epoch 30/30 train=0.010579 val=0.010702
+Best validation objective: 0.010701513558936112
+Checkpoint: /blue/iruchkin/anish.mannem/spatial_comparison/v4_0_neural_generation/v4_best.pt

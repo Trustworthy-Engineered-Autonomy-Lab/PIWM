@@ -1,0 +1,15 @@
+Loading validation dataset...
+Loaded 3077 images in 14.75s
+Already completed: 0
+Processed 250 new images; elapsed=0.2s; rate=1582.15/s
+Processed 500 new images; elapsed=0.3s; rate=1611.98/s
+Processed 750 new images; elapsed=0.5s; rate=1657.85/s
+Processed 1000 new images; elapsed=0.6s; rate=1670.62/s
+Processed 1250 new images; elapsed=0.7s; rate=1671.79/s
+Processed 1500 new images; elapsed=0.9s; rate=1673.83/s
+Processed 1750 new images; elapsed=1.0s; rate=1684.65/s
+Processed 2000 new images; elapsed=1.2s; rate=1697.87/s
+Processed 2250 new images; elapsed=1.3s; rate=1702.71/s
+Processed 2500 new images; elapsed=1.5s; rate=1707.85/s
+Processed 2750 new images; elapsed=1.6s; rate=1708.78/s
+Processed 3000 new images; elapsed=1.8s; rate=1709.02/s
