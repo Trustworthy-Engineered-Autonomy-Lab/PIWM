@@ -1,0 +1,8 @@
+Starting LunarLander checker calibration
+Dataset: /blue/iruchkin/aj.byreddy/tea_lab/data/lunar/lunar_train_intrinsic.npz
+Split: /blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/split_indices.npz
+Processed 500/3077
+Processed 1000/3077
+Processed 1500/3077
+Processed 2000/3077
+Processed 2500/3077

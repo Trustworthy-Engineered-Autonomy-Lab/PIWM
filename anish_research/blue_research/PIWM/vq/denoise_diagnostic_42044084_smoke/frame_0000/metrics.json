@@ -1,0 +1,98 @@
+[
+  {
+    "iteration": 1,
+    "branch": "denoise_only",
+    "decode": "soft",
+    "visible": true,
+    "x_err": 0.1414266898254395,
+    "y_err": 0.010960287811279557
+  },
+  {
+    "iteration": 1,
+    "branch": "denoise_only",
+    "decode": "hard",
+    "visible": true,
+    "x_err": 0.13935566482543948,
+    "y_err": 0.01112703781127955
+  },
+  {
+    "iteration": 1,
+    "branch": "pre_position",
+    "decode": "soft",
+    "visible": true,
+    "x_err": 0.05681034642921301,
+    "y_err": 0.037277655584947
+  },
+  {
+    "iteration": 1,
+    "branch": "pre_position",
+    "decode": "hard",
+    "visible": true,
+    "x_err": 0.05084795649210616,
+    "y_err": 0.03945379552205375
+  },
+  {
+    "iteration": 1,
+    "branch": "post_position",
+    "decode": "soft",
+    "visible": true,
+    "x_err": 0.054244289825439496,
+    "y_err": 0.03706371218872051
+  },
+  {
+    "iteration": 1,
+    "branch": "post_position",
+    "decode": "hard",
+    "visible": true,
+    "x_err": 0.05084795649210616,
+    "y_err": 0.03945379552205375
+  },
+  {
+    "iteration": 2,
+    "branch": "denoise_only",
+    "decode": "soft",
+    "visible": true,
+    "x_err": 0.1446162898254395,
+    "y_err": 0.010159887811279411
+  },
+  {
+    "iteration": 2,
+    "branch": "denoise_only",
+    "decode": "hard",
+    "visible": true,
+    "x_err": 0.14735246629602772,
+    "y_err": 0.009508581928926674
+  },
+  {
+    "iteration": 2,
+    "branch": "pre_position",
+    "decode": "soft",
+    "visible": true,
+    "x_err": 0.005211924746074459,
+    "y_err": 0.017386779874771552
+  },
+  {
+    "iteration": 2,
+    "branch": "pre_position",
+    "decode": "hard",
+    "visible": true,
+    "x_err": 0.09675614812503464,
+    "y_err": 0.24160996797322287
+  },
+  {
+    "iteration": 2,
+    "branch": "post_position",
+    "decode": "soft",
+    "visible": true,
+    "x_err": 0.006214515631891238,
+    "y_err": 0.011584255553215073
+  },
+  {
+    "iteration": 2,
+    "branch": "post_position",
+    "decode": "hard",
+    "visible": true,
+    "x_err": 0.1025676013008493,
+    "y_err": 0.24478205830308286
+  }
+]

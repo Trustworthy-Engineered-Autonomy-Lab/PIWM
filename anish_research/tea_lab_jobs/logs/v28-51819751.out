@@ -1,0 +1,119 @@
+Processed 500/3077
+Processed 1000/3077
+Processed 1500/3077
+Processed 2000/3077
+Processed 2500/3077
+Processed 3000/3077
+{
+  "experiment": "V2.8 physical geometry validation",
+  "validation_frames": 3077,
+  "position_detected": 2572,
+  "position_detection_rate": 0.8358791030224244,
+  "theta_detected": 2622,
+  "theta_detection_rate": 0.8521286967825804,
+  "failures": {
+    "position_detection": 505,
+    "theta_detection": 0,
+    "theta_estimator_error": 455
+  },
+  "absolute_x_error_pixels": {
+    "mean": 1.1821787145717941,
+    "median": 0.8207742062938905,
+    "p90": 1.8467570187077367,
+    "p95": 3.8478373285343848,
+    "max": 11.379130098690425
+  },
+  "absolute_y_error_pixels": {
+    "mean": 3.0002122555585555,
+    "median": 1.8326924035150505,
+    "p90": 7.7809116126665145,
+    "p95": 8.007077661118862,
+    "max": 8.414609819728055
+  },
+  "euclidean_position_error_pixels": {
+    "mean": 3.650759605671135,
+    "median": 2.3824280065497354,
+    "p90": 7.915498904386643,
+    "p95": 8.155149388717765,
+    "max": 11.715397303593821
+  },
+  "mean_position_offset_pixels": [
+    0.28430201187126236,
+    -2.9382915499988473
+  ],
+  "theta_error_degrees": {
+    "mean": 6.464000867035771,
+    "median": 4.69863004564845,
+    "p90": 12.491897675315377,
+    "p95": 15.052377468684726,
+    "max": 168.42819708310188
+  },
+  "theta_within_10_degrees": 0.813119755911518,
+  "theta_within_15_degrees": 0.948512585812357,
+  "translation_examples": [
+    {
+      "dx": -0.3,
+      "delta_px": [
+        -19.22217575328481,
+        -0.009069265083386568
+      ]
+    },
+    {
+      "dx": 0.3,
+      "delta_px": [
+        21.113483455846904,
+        0.00907061708455359
+      ]
+    },
+    {
+      "dx": -0.3,
+      "delta_px": [
+        -19.802508642855706,
+        -0.004579330630598122
+      ]
+    },
+    {
+      "dx": 0.3,
+      "delta_px": [
+        21.0082666209912,
+        0.004580797646051238
+      ]
+    },
+    {
+      "dx": -0.3,
+      "delta_px": [
+        -20.82221859281904,
+        -0.0083891803772147
+      ]
+    },
+    {
+      "dx": 0.3,
+      "delta_px": [
+        17.384466166004728,
+        0.008390736317149816
+      ]
+    },
+    {
+      "dx": -0.3,
+      "delta_px": [
+        -17.020433430466824,
+        -0.010280345213082853
+      ]
+    },
+    {
+      "dx": 0.3,
+      "delta_px": [
+        20.688864472705575,
+        0.010280586312561013
+      ]
+    }
+  ],
+  "limitations": [
+    "Detected purple centroid is not necessarily the physical pivot.",
+    "V2.4 XY mapping is learned, not simulator-certified.",
+    "Translation examples measure model mapping displacement only.",
+    "No transformed image is validated by this script.",
+    "Theta estimator is a heuristic, not ground-truth segmentation."
+  ]
+}
+Saved results to: /blue/iruchkin/anish.mannem/spatial_comparison/v2_8_validation

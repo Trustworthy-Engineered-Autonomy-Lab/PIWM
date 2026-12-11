@@ -1,0 +1,102 @@
+torch 2.10.0+cu128 | device cuda | NVIDIA GeForce RTX 3060 Laptop GPU | 5.5/5.7 GiB free | cpus 16
+data: 6000 train / 1500 val scenes x 4 variants, 192x128 px, 12000 pairs per epoch
+RotEquivVAE: 13.54M params | latent 56 = 8 rot (freqs [1, 1, 2, 2]) + 48 inv | 128x192 -> 8x12
+autocast: torch.bfloat16
+epoch    1 | recon  18299.7 kl  89.80 | cross  18452.5 | equiv 2.0011 (67.53°) inv 0.0194 | centre 7.32px | lander-mse 0.0973 | 0:02:10
+epoch    2 | recon   4066.6 kl 166.65 | cross   4638.0 | equiv 1.9911 (67.34°) inv 0.0115 | centre 2.42px | lander-mse 0.0488 | 0:04:38
+epoch    3 | recon   1800.9 kl 168.11 | cross   2247.8 | equiv 1.9494 (65.88°) inv 0.0233 | centre 1.42px | lander-mse 0.0445 | 0:07:05
+epoch    4 | recon   1328.3 kl 162.41 | cross   1970.8 | equiv 1.9610 (66.17°) inv 0.0318 | centre 1.86px | lander-mse 0.0393 | 0:08:58
+epoch    5 | recon   1361.3 kl 158.39 | cross   2040.6 | equiv 1.9517 (65.92°) inv 0.0261 | centre 1.33px | lander-mse 0.0447 | 0:10:51
+epoch    6 | recon   1174.1 kl 143.73 | cross   1830.2 | equiv 1.9414 (65.69°) inv 0.0216 | centre 1.76px | lander-mse 0.0439 | 0:12:44
+epoch    7 | recon    838.1 kl 141.71 | cross   1486.4 | equiv 1.9461 (65.70°) inv 0.0208 | centre 1.06px | lander-mse 0.0304 | 0:14:37
+epoch    8 | recon    810.3 kl 138.04 | cross   1469.0 | equiv 1.9530 (65.93°) inv 0.0201 | centre 1.02px | lander-mse 0.0260 | 0:16:31
+epoch    9 | recon    818.5 kl 135.90 | cross   1504.6 | equiv 1.9263 (65.19°) inv 0.0226 | centre 0.79px | lander-mse 0.0309 | 0:18:24
+epoch   10 | recon    791.5 kl 126.83 | cross   1378.8 | equiv 1.9212 (65.22°) inv 0.0241 | centre 0.77px | lander-mse 0.0279 | 0:20:17
+epoch   11 | recon    605.4 kl 130.95 | cross   1431.9 | equiv 1.9263 (65.33°) inv 0.0348 | centre 0.68px | lander-mse 0.0222 | 0:22:10
+epoch   12 | recon    523.3 kl 136.04 | cross   1394.7 | equiv 1.8666 (63.82°) inv 0.0395 | centre 0.75px | lander-mse 0.0199 | 0:24:04
+epoch   13 | recon    541.8 kl 133.35 | cross   1510.1 | equiv 1.9396 (65.48°) inv 0.0434 | centre 0.62px | lander-mse 0.0201 | 0:25:57
+epoch   14 | recon    561.7 kl 135.42 | cross   1671.3 | equiv 1.9018 (64.88°) inv 0.0627 | centre 0.57px | lander-mse 0.0218 | 0:27:51
+epoch   15 | recon    428.5 kl 138.04 | cross   1706.6 | equiv 1.8956 (64.64°) inv 0.0739 | centre 0.57px | lander-mse 0.0161 | 0:29:44
+epoch   16 | recon    401.3 kl 145.71 | cross   1598.9 | equiv 1.9080 (64.56°) inv 0.0890 | centre 0.50px | lander-mse 0.0148 | 0:31:37
+epoch   17 | recon    476.0 kl 144.62 | cross   1613.3 | equiv 2.0078 (66.85°) inv 0.0934 | centre 0.54px | lander-mse 0.0186 | 0:33:31
+epoch   18 | recon    367.9 kl 147.19 | cross   1605.2 | equiv 1.9471 (65.63°) inv 0.1005 | centre 0.61px | lander-mse 0.0139 | 0:35:24
+epoch   19 | recon    268.0 kl 150.55 | cross   1655.0 | equiv 1.9460 (65.51°) inv 0.1001 | centre 0.48px | lander-mse 0.0095 | 0:37:17
+epoch   20 | recon    255.8 kl 149.87 | cross   1580.0 | equiv 1.9329 (64.99°) inv 0.0988 | centre 0.46px | lander-mse 0.0098 | 0:39:11
+
+--- rotation contract ---
+  angle read off z_rot   MAE  60.36°   within 5° 14.8%
+    block0_f1      MAE  69.91°
+    block1_f1      MAE  66.67°
+    block2_f2      MAE  39.68°
+    block3_f2      MAE  36.68°
+  latent equivariance    residual  64.99° of lander angle
+  z_inv drift across a scene's variants: 0.1602 vs 0.9891 between scenes (ratio 0.162, lower is better)
+  counterfactual silhouette IoU 0.539
+    anchors: do-nothing 0.515 (ground truth, model-free)  ..  decoder ceiling 0.820
+    rotation credit 7.9% of that span; vs the source frame it scores 0.667 (lower = it really moved)
+epoch   21 | recon    268.3 kl 148.56 | cross   1690.5 | equiv 1.9499 (65.57°) inv 0.0949 | centre 0.40px | lander-mse 0.0095 | 0:41:24
+epoch   22 | recon    254.1 kl 145.93 | cross   1684.5 | equiv 1.9590 (66.01°) inv 0.0986 | centre 0.42px | lander-mse 0.0091 | 0:43:17
+epoch   23 | recon    236.2 kl 151.74 | cross   1609.5 | equiv 1.9607 (66.16°) inv 0.1041 | centre 0.34px | lander-mse 0.0086 | 0:45:11
+epoch   24 | recon    217.6 kl 147.26 | cross   1672.5 | equiv 1.9774 (66.34°) inv 0.1054 | centre 0.47px | lander-mse 0.0083 | 0:47:04
+epoch   25 | recon    253.4 kl 142.65 | cross   1639.3 | equiv 1.9289 (65.31°) inv 0.1025 | centre 0.41px | lander-mse 0.0099 | 0:48:57
+epoch   26 | recon    226.4 kl 144.52 | cross   1682.2 | equiv 1.9226 (65.83°) inv 0.1065 | centre 0.34px | lander-mse 0.0081 | 0:50:50
+epoch   27 | recon    193.0 kl 143.08 | cross   1703.7 | equiv 1.8995 (65.50°) inv 0.1100 | centre 0.41px | lander-mse 0.0071 | 0:52:44
+epoch   28 | recon    210.2 kl 148.27 | cross   1685.5 | equiv 1.9240 (65.91°) inv 0.1162 | centre 0.35px | lander-mse 0.0076 | 0:54:37
+epoch   29 | recon    198.5 kl 144.04 | cross   1613.7 | equiv 1.9711 (66.37°) inv 0.1118 | centre 0.33px | lander-mse 0.0075 | 0:56:31
+epoch   30 | recon    157.8 kl 145.60 | cross   1676.7 | equiv 1.9390 (66.25°) inv 0.1119 | centre 0.34px | lander-mse 0.0054 | 0:58:24
+epoch   31 | recon    161.6 kl 144.76 | cross   1699.3 | equiv 1.9520 (65.54°) inv 0.1110 | centre 0.28px | lander-mse 0.0065 | 1:00:17
+epoch   32 | recon    172.1 kl 145.46 | cross   1732.7 | equiv 1.9616 (66.01°) inv 0.1053 | centre 0.28px | lander-mse 0.0067 | 1:02:11
+epoch   33 | recon    162.5 kl 146.21 | cross   1645.5 | equiv 1.9662 (65.91°) inv 0.1142 | centre 0.28px | lander-mse 0.0059 | 1:04:05
+epoch   34 | recon    172.8 kl 149.29 | cross   1656.9 | equiv 1.9090 (65.61°) inv 0.1163 | centre 0.30px | lander-mse 0.0067 | 1:05:58
+epoch   35 | recon    140.9 kl 143.75 | cross   1753.1 | equiv 1.9401 (66.24°) inv 0.1119 | centre 0.25px | lander-mse 0.0051 | 1:07:52
+epoch   36 | recon    144.8 kl 148.00 | cross   1725.5 | equiv 1.9114 (65.96°) inv 0.1100 | centre 0.33px | lander-mse 0.0055 | 1:09:45
+epoch   37 | recon    141.7 kl 145.69 | cross   1693.6 | equiv 1.9328 (66.16°) inv 0.1168 | centre 0.28px | lander-mse 0.0050 | 1:11:39
+epoch   38 | recon    126.3 kl 149.12 | cross   1754.8 | equiv 1.9457 (66.01°) inv 0.1124 | centre 0.23px | lander-mse 0.0050 | 1:13:32
+epoch   39 | recon    119.6 kl 144.41 | cross   1781.3 | equiv 1.9421 (66.19°) inv 0.1110 | centre 0.23px | lander-mse 0.0042 | 1:15:26
+epoch   40 | recon    116.1 kl 147.64 | cross   1732.1 | equiv 1.9464 (65.99°) inv 0.1133 | centre 0.20px | lander-mse 0.0046 | 1:17:19
+
+--- rotation contract ---
+  angle read off z_rot   MAE  76.03°   within 5° 3.1%
+    block0_f1      MAE  86.43°
+    block1_f1      MAE  71.16°
+    block2_f2      MAE  39.71°
+    block3_f2      MAE  38.82°
+  latent equivariance    residual  65.99° of lander angle
+  z_inv drift across a scene's variants: 0.1779 vs 0.9838 between scenes (ratio 0.181, lower is better)
+  counterfactual silhouette IoU 0.540
+    anchors: do-nothing 0.515 (ground truth, model-free)  ..  decoder ceiling 0.894
+    rotation credit 6.5% of that span; vs the source frame it scores 0.711 (lower = it really moved)
+epoch   41 | recon    113.6 kl 147.22 | cross   1783.6 | equiv 1.9393 (65.84°) inv 0.1126 | centre 0.20px | lander-mse 0.0042 | 1:19:27
+epoch   42 | recon    105.6 kl 147.61 | cross   1771.6 | equiv 1.9646 (65.85°) inv 0.1127 | centre 0.19px | lander-mse 0.0040 | 1:21:21
+epoch   43 | recon    103.7 kl 145.76 | cross   1768.2 | equiv 1.9707 (65.98°) inv 0.1149 | centre 0.20px | lander-mse 0.0038 | 1:23:14
+epoch   44 | recon    107.9 kl 146.99 | cross   1788.1 | equiv 1.9526 (65.51°) inv 0.1154 | centre 0.18px | lander-mse 0.0040 | 1:25:08
+epoch   45 | recon    110.2 kl 144.78 | cross   1788.7 | equiv 1.9736 (66.74°) inv 0.1153 | centre 0.16px | lander-mse 0.0042 | 1:27:01
+epoch   46 | recon     95.2 kl 144.86 | cross   1795.1 | equiv 1.9695 (66.61°) inv 0.1146 | centre 0.18px | lander-mse 0.0034 | 1:28:54
+epoch   47 | recon     98.3 kl 145.60 | cross   1817.1 | equiv 1.9489 (65.38°) inv 0.1165 | centre 0.16px | lander-mse 0.0037 | 1:30:48
+epoch   48 | recon     94.6 kl 144.59 | cross   1792.1 | equiv 1.9542 (65.50°) inv 0.1167 | centre 0.16px | lander-mse 0.0035 | 1:32:41
+epoch   49 | recon     90.8 kl 145.94 | cross   1830.2 | equiv 1.9399 (65.19°) inv 0.1168 | centre 0.15px | lander-mse 0.0034 | 1:34:35
+epoch   50 | recon     90.6 kl 146.45 | cross   1813.8 | equiv 1.9402 (65.19°) inv 0.1165 | centre 0.16px | lander-mse 0.0033 | 1:36:28
+epoch   51 | recon     88.8 kl 145.97 | cross   1829.6 | equiv 1.9390 (65.11°) inv 0.1172 | centre 0.14px | lander-mse 0.0033 | 1:38:21
+epoch   52 | recon     86.1 kl 145.90 | cross   1845.1 | equiv 1.9374 (65.00°) inv 0.1177 | centre 0.14px | lander-mse 0.0031 | 1:40:15
+epoch   53 | recon     84.4 kl 144.80 | cross   1836.9 | equiv 1.9388 (65.11°) inv 0.1191 | centre 0.15px | lander-mse 0.0030 | 1:42:08
+epoch   54 | recon     84.6 kl 146.84 | cross   1848.8 | equiv 1.9363 (65.03°) inv 0.1190 | centre 0.13px | lander-mse 0.0030 | 1:44:02
+epoch   55 | recon     82.5 kl 146.64 | cross   1836.7 | equiv 1.9390 (65.10°) inv 0.1188 | centre 0.14px | lander-mse 0.0030 | 1:45:55
+epoch   56 | recon     81.7 kl 146.35 | cross   1846.0 | equiv 1.9408 (65.19°) inv 0.1192 | centre 0.13px | lander-mse 0.0030 | 1:47:49
+epoch   57 | recon     82.0 kl 147.04 | cross   1848.3 | equiv 1.9404 (65.14°) inv 0.1185 | centre 0.13px | lander-mse 0.0030 | 1:49:43
+epoch   58 | recon     82.0 kl 146.07 | cross   1848.4 | equiv 1.9402 (65.10°) inv 0.1189 | centre 0.13px | lander-mse 0.0030 | 1:51:36
+epoch   59 | recon     80.8 kl 145.43 | cross   1845.8 | equiv 1.9355 (65.00°) inv 0.1189 | centre 0.13px | lander-mse 0.0029 | 1:53:30
+epoch   60 | recon     80.9 kl 145.25 | cross   1858.3 | equiv 1.9352 (64.98°) inv 0.1198 | centre 0.13px | lander-mse 0.0029 | 1:55:24
+
+--- rotation contract ---
+  angle read off z_rot   MAE  65.05°   within 5° 1.6%
+    block0_f1      MAE  70.85°
+    block1_f1      MAE  67.77°
+    block2_f2      MAE  37.89°
+    block3_f2      MAE  41.24°
+  latent equivariance    residual  64.98° of lander angle
+  z_inv drift across a scene's variants: 0.1769 vs 0.9537 between scenes (ratio 0.186, lower is better)
+  counterfactual silhouette IoU 0.540
+    anchors: do-nothing 0.515 (ground truth, model-free)  ..  decoder ceiling 0.918
+    rotation credit 6.2% of that span; vs the source frame it scores 0.719 (lower = it really moved)
+
+done in 1:55:57 | checkpoints in runs/ablation_nocontract

@@ -1,0 +1,18 @@
+Smoke/gradient test OK, loss=0.355297, trainable_tensors=4
+Epoch 01/15 train=0.377532 val=0.378323
+Epoch 02/15 train=0.376891 val=0.377739
+Epoch 03/15 train=0.376410 val=0.377263
+Epoch 04/15 train=0.375986 val=0.376812
+Epoch 05/15 train=0.375550 val=0.376397
+Epoch 06/15 train=0.375131 val=0.375979
+Epoch 07/15 train=0.374733 val=0.375581
+Epoch 08/15 train=0.374345 val=0.375186
+Epoch 09/15 train=0.373966 val=0.374798
+Epoch 10/15 train=0.373606 val=0.374428
+Epoch 11/15 train=0.373261 val=0.374061
+Epoch 12/15 train=0.372905 val=0.373705
+Epoch 13/15 train=0.372558 val=0.373369
+Epoch 14/15 train=0.372218 val=0.373031
+Epoch 15/15 train=0.371873 val=0.372698
+Finished. Best val=0.372698. Checkpoint: /blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_4/v2_4_best.pt
+Next: compare V2.4 to V2.3 on held-out MSE, proxy IoU and actual alpha centroid error.

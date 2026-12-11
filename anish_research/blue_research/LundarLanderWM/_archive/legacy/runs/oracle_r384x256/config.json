@@ -1,0 +1,18 @@
+{
+  "data_dir": "data_r384x256",
+  "out_dir": "runs/oracle_r384x256",
+  "base_channels": 32,
+  "depth": 4,
+  "hidden": 256,
+  "dropout": 0.1,
+  "epochs": 100,
+  "batch_size": 64,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "warmup_epochs": 5,
+  "grad_clip": 1.0,
+  "contact_weight": 1.0,
+  "num_workers": 4,
+  "seed": 0,
+  "device": "auto"
+}

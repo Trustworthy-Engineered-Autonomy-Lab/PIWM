@@ -1,0 +1,91 @@
+{
+  "experiment": "V3.1 calibrated compositing held-out test subset",
+  "v30_selected_model": "cubic_xy",
+  "v30_test_frame_pool": 1029,
+  "selected_source_frames": 32,
+  "transformed_cases": 128,
+  "absolute_centroid_residual_px": {
+    "left": {
+      "count": 32,
+      "mean": 0.6586605836191354,
+      "median": 0.6070423655270756,
+      "p90": 1.015057686695334,
+      "p95": 1.1667103573213184,
+      "max": 1.315081978480037
+    },
+    "right": {
+      "count": 32,
+      "mean": 0.582599423856573,
+      "median": 0.5409052814207745,
+      "p90": 0.9181509464475629,
+      "p95": 0.9509749876999705,
+      "max": 1.0476376982360465
+    },
+    "up": {
+      "count": 32,
+      "mean": 0.5298525414561077,
+      "median": 0.4958536729833338,
+      "p90": 0.9137523931278925,
+      "p95": 0.9410341817227259,
+      "max": 1.151964103014212
+    },
+    "clockwise_90": {
+      "count": 32,
+      "mean": 1.7920846896692124,
+      "median": 1.824866172355005,
+      "p90": 2.477623815317945,
+      "p95": 3.4040731233664023,
+      "max": 3.8770411318680877
+    }
+  },
+  "displacement_residual_px": {
+    "left": {
+      "count": 32,
+      "mean": 0.3383559087080299,
+      "median": 0.3873047778420471,
+      "p90": 0.48649092731996957,
+      "p95": 0.49200266024704586,
+      "max": 0.4966783789691368
+    },
+    "right": {
+      "count": 32,
+      "mean": 0.2972789556843299,
+      "median": 0.3418190713416599,
+      "p90": 0.4667718448955194,
+      "p95": 0.4758868930594988,
+      "max": 0.4961129685808476
+    },
+    "up": {
+      "count": 32,
+      "mean": 0.18327915406343143,
+      "median": 0.1358298729387808,
+      "p90": 0.3921546279508948,
+      "p95": 0.44593857261301995,
+      "max": 0.467399506739284
+    },
+    "clockwise_90": {
+      "count": 32,
+      "mean": 1.8825227763554198,
+      "median": 1.9831190122652655,
+      "p90": 2.748960034608058,
+      "p95": 3.2657803246273103,
+      "max": 4.144315048620488
+    }
+  },
+  "clockwise_minus90_theta_error_deg": {
+    "count": 32,
+    "mean": 6.154840296815321,
+    "median": 4.934820873356129,
+    "p90": 12.577600535834575,
+    "p95": 14.043828978393545,
+    "max": 14.88740486750403
+  },
+  "theta_estimator_loading_error": null,
+  "skipped_counts_during_selection": {
+    "mask_or_edge": 35,
+    "destination_clipped": 8,
+    "detector": 0,
+    "theta_estimator": 0
+  }
+}
+Saved /blue/iruchkin/anish.mannem/spatial_comparison/v3_1_calibrated_composites
