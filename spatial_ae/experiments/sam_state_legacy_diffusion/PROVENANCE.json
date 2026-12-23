@@ -1,0 +1,68 @@
+{
+  "repository": "https://github.com/Trustworthy-Engineered-Autonomy-Lab/PIWM",
+  "upstream_blobs": {
+    "spatial_ae/spatial_ae_diffusion.py": "1314b74dc2d8324f590d6aeb8efb029d990995b7",
+    "spatial_ae/spatial_diffusion_data.py": "2163120833e97fa160c29a705c6d4bdadaa1b80f",
+    "spatial_ae/spatial_guided_diffusion.py": "a6fd3239edc741cd513d862a1271f04635ac432b"
+  },
+  "files": {
+    "spatial_ae_diffusion.py": {
+      "source": "piwm_reference/spatial_ae_diffusion.py",
+      "sha256": "761ecc57416d5628e583b17cab92b897d6dc668a9da3afedc674b5e0e9def0fe",
+      "changes": "none",
+      "bundled_sha256": "761ecc57416d5628e583b17cab92b897d6dc668a9da3afedc674b5e0e9def0fe"
+    },
+    "spatial_guided_diffusion.py": {
+      "source": "piwm_reference/spatial_guided_diffusion.py",
+      "sha256": "162f5c314f3948609061d019cb0adc21e7111fdfa5657d36e4ac3b0967231d60",
+      "changes": "none",
+      "bundled_sha256": "162f5c314f3948609061d019cb0adc21e7111fdfa5657d36e4ac3b0967231d60"
+    },
+    "spatial_diffusion_data.py": {
+      "source": "piwm_reference/spatial_diffusion_data.py",
+      "sha256": "f84da60a641dc7d4020cfb4c74ae66a8f3164f136d5655a46554848266792f39",
+      "changes": "none",
+      "bundled_sha256": "f84da60a641dc7d4020cfb4c74ae66a8f3164f136d5655a46554848266792f39"
+    },
+    "architecture.py": {
+      "source": "sam_diffusion_experiment/ae.py",
+      "source_sha256": "c99a0cffb197e3263cec002397bd16f3d71ca3488178f2136391df96c74d8cda",
+      "changes": "Inference classes retained verbatim; source module loader/soft-mask helper omitted.",
+      "bundled_sha256": "4fbb55b155f69afeb2353434f3f9923bd78916d2a9040197f69e2d4f2542daf4"
+    },
+    "train_lander_spatial_ae.py": {
+      "source": "sam_seg_pose_experiment/dependencies/train_lander_spatial_ae.py",
+      "source_sha256": "729bb8194296b8e77884f491ebdebe41f56b549258efad4e45c6d6dc6748a87d",
+      "changes": "Exact hard/soft mask functions extracted; minimal checkpoint loader added.",
+      "bundled_sha256": "d8abc9601e7e3285a9e41a5b1e4cb16de684c9996ecc46253093c0b5bf2d427c"
+    },
+    "constraint_checker.py": {
+      "source": "sam_seg_pose_experiment/dependencies/constraint_checker.py",
+      "sha256": "ec807c16cc1ad77e0281b36299d4352f0b2bca41cfefcb94f264c246100c321b",
+      "changes": "none",
+      "bundled_sha256": "ec807c16cc1ad77e0281b36299d4352f0b2bca41cfefcb94f264c246100c321b"
+    },
+    "post_masks.py": {
+      "source": "sam_diffusion_experiment/masks.py",
+      "source_sha256": "2671c3aeaaa16e1b530475bd40ea762c88381f6d16d4e662c4de7bb3e5128021",
+      "changes": "file_hash import redirected; used exclusively for post-generation SAM scoring.",
+      "bundled_sha256": "3486ef0e1b6e02090f336abe7df1686512034896c6e85895af462d2634b057f3"
+    }
+  },
+  "recovery": {
+    "previous_package": "ae_legacy_diffusion.zip",
+    "previous_package_sha256": "cf88d156122d76d894e4f6586904fb982b56d0d76478be411e3315486cad4f84",
+    "failed_job": 55187413,
+    "unchanged_numerical_vendor_files": [
+      "spatial_ae_diffusion.py",
+      "spatial_guided_diffusion.py",
+      "spatial_diffusion_data.py"
+    ],
+    "changes": [
+      "Float64 affine arithmetic; pose output remains float32",
+      "Encode once for the adapter validation; record coordinate and controlled/production RGB errors",
+      "Fresh recovery output with verified read-only references to the first two completed denoisers",
+      "Train only the third denoiser with the saved common initialization; run all three evaluations"
+    ]
+  }
+}
