@@ -2,6 +2,13 @@
 
 HiPerGator job `55190719` reached **91.75% theta satisfaction (367/400)** with the `sam_state` arm. This arm uses a spatial autoencoder trained with cached SAM masks and simulator state labels. The frozen AE feeds the original denoiser and purple-mask guidance. The purple checker selects a candidate against the requested pose and scores its angle against the simulator pose two steps after the source frame (`t+2`). A theta pass is within 0.30 radians.
 
+## Access and required lab inputs
+
+The GitHub checkout contains the pipeline source and launch scripts. Running the commands also requires separately supplied lab data and model artifacts. The paths below describe the original HiPerGator project layout, and another lab member needs read access to those files or a shared copy.
+
+- **Train the pipeline:** Obtain the original frame archive and split, the SAM mask cache or the separate `sam3_ae_experiment` cache generator with SAM 3 weights, and the archived comparison inputs listed in step 3.
+- **Replay the reported result:** Obtain the archived run metadata, frozen AE and denoiser checkpoints, test cache, original trajectory archives, and dynamics implementation and checkpoint. The replay reads paths recorded inside the archived plan and cache. Those paths must resolve in the replay environment, even when `PIWM_PROJECT_DIR` points to a different directory.
+
 ## Set up on HiPerGator
 
 Run from the HiPerGator experiment directory that contains `checkpoints/`. The example assumes the GitHub repository is checked out in its `PIWM/` subdirectory. If your checkout is elsewhere, set `PIWM_LEGACY_AE_CODE` to this README's directory in that checkout. Use the original `.conda_sam3` environment or point `PIWM_SAM3_ENV` at an equivalent CUDA-enabled Python environment.
