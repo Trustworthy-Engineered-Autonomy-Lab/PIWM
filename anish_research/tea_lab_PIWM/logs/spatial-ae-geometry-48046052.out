@@ -1,0 +1,236 @@
+Processed 64/3077
+Processed 128/3077
+Processed 192/3077
+Processed 256/3077
+Processed 320/3077
+Processed 384/3077
+Processed 448/3077
+Processed 512/3077
+Processed 576/3077
+Processed 640/3077
+Processed 704/3077
+Processed 768/3077
+Processed 832/3077
+Processed 896/3077
+Processed 960/3077
+Processed 1024/3077
+Processed 1088/3077
+Processed 1152/3077
+Processed 1216/3077
+Processed 1280/3077
+Processed 1344/3077
+Processed 1408/3077
+Processed 1472/3077
+Processed 1536/3077
+Processed 1600/3077
+Processed 1664/3077
+Processed 1728/3077
+Processed 1792/3077
+Processed 1856/3077
+Processed 1920/3077
+Processed 1984/3077
+Processed 2048/3077
+Processed 2112/3077
+Processed 2176/3077
+Processed 2240/3077
+Processed 2304/3077
+Processed 2368/3077
+Processed 2432/3077
+Processed 2496/3077
+Processed 2560/3077
+Processed 2624/3077
+Processed 2688/3077
+Processed 2752/3077
+Processed 2816/3077
+Processed 2880/3077
+Processed 2944/3077
+Processed 3008/3077
+Processed 3072/3077
+Processed 3077/3077
+{
+  "samples": 3077,
+  "important_limitations": [
+    "All image-to-state pose errors are in dataset state units, except theta degrees/radians.",
+    "Purple mask is a color proxy and omits lander parts; centroid and IoU are approximate.",
+    "The image-center warp cycle measures interpolation/clipping, not learned rotation accuracy.",
+    "Rotation area change is affected by image boundary clipping.",
+    "No ground-truth rotated images or segmentation labels: physical rotation correctness cannot be certified."
+  ],
+  "models": {
+    "V2": {
+      "pose_x_mae": {
+        "mean": 0.020445759370909422,
+        "count": 3077
+      },
+      "pose_y_mae": {
+        "mean": 0.028446607467853716,
+        "count": 3077
+      },
+      "pose_theta_mae_radians": {
+        "mean": 0.04429114511556095,
+        "count": 3077
+      },
+      "pose_theta_mae_degrees": {
+        "mean": 2.537695583450699,
+        "count": 3077
+      },
+      "gt_pose_full_mse": {
+        "mean": 0.0008776552872761036,
+        "count": 3077
+      },
+      "predicted_pose_full_mse": {
+        "mean": 0.0009131515441941528,
+        "count": 3077
+      },
+      "alpha_proxy_iou": {
+        "mean": 0.1319861486517869,
+        "count": 2824
+      },
+      "alpha_vs_purple_center_error_normalized": {
+        "mean": 0.05740664612021028,
+        "count": 2824
+      },
+      "xy_vs_purple_center_error_normalized": {
+        "mean": 0.07361092645953285,
+        "count": 2824
+      },
+      "alpha_area_fraction": {
+        "mean": 0.0036503647884520768,
+        "count": 3077
+      },
+      "purple_area_fraction": {
+        "mean": 0.004355943877429327,
+        "count": 3077
+      },
+      "theta90_alpha_area_relative_change": {
+        "mean": 0.012874850833362888,
+        "count": 3077
+      },
+      "theta90_background_mae": {
+        "mean": 6.600593505137806e-11,
+        "count": 3077
+      },
+      "image_center_warp_cycle_alpha_mae": {
+        "mean": 5.603009550488331e-05,
+        "count": 3077
+      }
+    },
+    "V2.1": {
+      "pose_x_mae": {
+        "mean": 0.020445759370909422,
+        "count": 3077
+      },
+      "pose_y_mae": {
+        "mean": 0.028446607467853716,
+        "count": 3077
+      },
+      "pose_theta_mae_radians": {
+        "mean": 0.04429114511556095,
+        "count": 3077
+      },
+      "pose_theta_mae_degrees": {
+        "mean": 2.537695583450699,
+        "count": 3077
+      },
+      "gt_pose_full_mse": {
+        "mean": 0.0018935148341797333,
+        "count": 3077
+      },
+      "predicted_pose_full_mse": {
+        "mean": 0.0019338949911718898,
+        "count": 3077
+      },
+      "alpha_proxy_iou": {
+        "mean": 0.2680242797969933,
+        "count": 2824
+      },
+      "alpha_vs_purple_center_error_normalized": {
+        "mean": 0.0683728447161706,
+        "count": 2824
+      },
+      "xy_vs_purple_center_error_normalized": {
+        "mean": 0.06719652356572645,
+        "count": 2824
+      },
+      "alpha_area_fraction": {
+        "mean": 0.006760824865640072,
+        "count": 3077
+      },
+      "purple_area_fraction": {
+        "mean": 0.004355943877429327,
+        "count": 3077
+      },
+      "theta90_alpha_area_relative_change": {
+        "mean": 0.007967980848107029,
+        "count": 3077
+      },
+      "theta90_background_mae": {
+        "mean": 6.357635032740297e-11,
+        "count": 3077
+      },
+      "image_center_warp_cycle_alpha_mae": {
+        "mean": 0.0001256808549006034,
+        "count": 3077
+      }
+    },
+    "V2.3": {
+      "pose_x_mae": {
+        "mean": 0.020445759370909422,
+        "count": 3077
+      },
+      "pose_y_mae": {
+        "mean": 0.028446607467853716,
+        "count": 3077
+      },
+      "pose_theta_mae_radians": {
+        "mean": 0.04429114511556095,
+        "count": 3077
+      },
+      "pose_theta_mae_degrees": {
+        "mean": 2.537695583450699,
+        "count": 3077
+      },
+      "gt_pose_full_mse": {
+        "mean": 0.0013899873601214286,
+        "count": 3077
+      },
+      "predicted_pose_full_mse": {
+        "mean": 0.0014533643578767878,
+        "count": 3077
+      },
+      "alpha_proxy_iou": {
+        "mean": 0.27290768143305394,
+        "count": 2824
+      },
+      "alpha_vs_purple_center_error_normalized": {
+        "mean": 0.07480900917093734,
+        "count": 2824
+      },
+      "xy_vs_purple_center_error_normalized": {
+        "mean": 0.07340607277978252,
+        "count": 2824
+      },
+      "alpha_area_fraction": {
+        "mean": 0.006074028574220829,
+        "count": 3077
+      },
+      "purple_area_fraction": {
+        "mean": 0.004355943877429327,
+        "count": 3077
+      },
+      "theta90_alpha_area_relative_change": {
+        "mean": 0.0050180272187932825,
+        "count": 3077
+      },
+      "theta90_background_mae": {
+        "mean": 6.58736992857959e-11,
+        "count": 3077
+      },
+      "image_center_warp_cycle_alpha_mae": {
+        "mean": 0.00010486073276529811,
+        "count": 3077
+      }
+    }
+  }
+}
+Saved: /blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_3/geometry_diagnostic/geometry_metrics.json

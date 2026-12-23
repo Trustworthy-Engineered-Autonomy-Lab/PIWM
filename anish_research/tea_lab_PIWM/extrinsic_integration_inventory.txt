@@ -1,0 +1,251 @@
+=== REPOSITORY ===
+/home/anish.mannem/tea-lab/PIWM
+f3e01d4
+=== TOP-LEVEL ===
+total 84
+drwxr-xr-x 13 anish.mannem iruchkin  7680 Oct 28 02:27 .
+drwxr-xr-x  3 anish.mannem iruchkin   512 Oct 21 12:44 ..
+drwxr-xr-x  2 anish.mannem iruchkin  2560 Oct 21 12:44 base
+drwxr-xr-x  3 anish.mannem iruchkin  4096 Oct 26 23:53 diffusion
+drwxr-xr-x  2 anish.mannem iruchkin  3584 Oct 21 12:44 dynamic
+drwxr-xr-x  2 anish.mannem iruchkin  2560 Oct 21 12:44 ex-conti
+drwxr-xr-x  3 anish.mannem iruchkin 11776 Oct 27 23:36 experiments
+-rw-r--r--  1 anish.mannem iruchkin    77 Oct 28 02:27 extrinsic_integration_inventory.txt
+drwxr-xr-x  7 anish.mannem iruchkin  5632 Oct 26 23:51 .git
+-rw-r--r--  1 anish.mannem iruchkin    76 Oct 21 12:44 .gitignore
+drwxr-xr-x  2 anish.mannem iruchkin  1024 Oct 21 12:44 in-conti
+-rw-r--r--  1 anish.mannem iruchkin  1493 Oct 28 02:27 inspect_extrinsic_integration.sh
+drwxr-xr-x  2 anish.mannem iruchkin 22528 Oct 28 01:42 logs
+-rw-r--r--  1 anish.mannem iruchkin  8993 Oct 21 12:44 README.md
+drwxr-xr-x  3 anish.mannem iruchkin 11776 Oct 28 01:39 spatial_ae
+drwxr-xr-x  3 anish.mannem iruchkin  1536 Oct 21 12:44 tools
+drwxr-xr-x  2 anish.mannem iruchkin  2048 Oct 21 12:44 vq
+=== POSSIBLE EXTRINSIC / DIFFUSION / SAMPLING SOURCES ===
+./ex-conti/vae_inference.py
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py
+./diffusion/differentiable_checker.py
+./diffusion/setup.py
+./diffusion/solution1_intrinsic_gt_guided.py
+./diffusion/ncsnpp_linear.py
+./diffusion/train_score_net.py
+./diffusion/constraint_checker.py
+./spatial_ae/evaluate_spatial_ae_v2_4.slurm
+./spatial_ae/evaluate_spatial_ae_v2_2.py
+./spatial_ae/evaluate_spatial_ae_v2_1.py
+./spatial_ae/evaluate_spatial_ae_v2_3.py
+./spatial_ae/evaluate_spatial_ae_v2_4.py
+./spatial_ae/evaluate_spatial_ae_v2_2.slurm
+./spatial_ae/evaluate_spatial_ae_v2_3.slurm
+./spatial_ae/evaluate_spatial_ae_v2_1.slurm
+./experiments/evaluate_spatial_baseline.py
+./experiments/spatial_extrinsic.py
+./experiments/evaluate_spatial_ae_v2.slurm
+./experiments/evaluate_spatial_ae_v2.py
+./experiments/evaluate_spatial_baseline.slurm
+./experiments/train_spatial_extrinsic.py
+./tools/evaluate_bicycle_trials.py
+./inspect_extrinsic_integration.sh
+=== CLASS/FUNCTION ENTRY POINTS ===
+./dynamic/lunar.py:36:    def forward(self, z: torch.Tensor, a: torch.Tensor) -> torch.Tensor:
+./dynamic/cartpole.py:42:    def forward(self, z: torch.Tensor, a: torch.Tensor) -> torch.Tensor:
+./dynamic/lunar_discrete.py:28:    def forward(self, z1: torch.Tensor, z2: torch.Tensor, a: torch.Tensor) -> torch.Tensor:
+./dynamic/BicycleDynamics.py:10:    def forward(self, z, a, L):
+./ex-conti/train_vae.py:57:    def forward(self, x):
+./ex-conti/vae_inference.py:41:def sample_from_latent_space(model, num_samples=8, device='cuda'):
+./ex-conti/static-test.py:7:def load_models(vae_checkpoint_path, mlp_checkpoint_path, device='cuda'):
+./ex-conti/extractor.py:22:    def forward(self, x):
+./ex-conti/extractor.py:69:def evaluate(model, dataloader, criterion, device):
+./in-conti/train.py:65:    def forward(self, x):
+./base/goku.py:146:    def forward(self, t, z, theta, get_u_func):
+./base/goku.py:183:    def forward(self, images):
+./base/goku.py:217:    def forward(self, z):
+./base/goku.py:248:    def forward(self, images, t_points, actions):
+./base/goku.py:321:def evaluate_model(model, loader, device, logger):
+./base/goku.py:352:def evaluate_30step_prediction(model, test_loader, device, logger, output_dir):
+./base/vid2para.py:129:    def forward(self, image, state):
+./base/vid2para.py:167:    def forward(self, z, rnn_h):
+./base/vid2para.py:181:    def forward(self, rnn_h):
+./base/vid2para.py:222:    def forward(self, x_seq, s_seq, h_0=None):
+./base/vid2para.py:354:def evaluate_model(model, test_loader, device, logger):
+./diffusion/setup.py:13:class DiffusionProcess:
+./diffusion/ncsnpp_linear.py:17:    def forward(self, t):
+./diffusion/ncsnpp_linear.py:47:    def forward(self, x, temb):
+./diffusion/ncsnpp_linear.py:131:    def forward(self, l_t, t, f_i):
+./vq/vq.py:21:    def forward(self, inputs):
+./vq/vq.py:75:    def forward(self, x):
+./vq/vq.py:112:    def forward(self, z):
+./vq/vq.py:125:    def forward(self, x):
+./vq/decoder2.py:39:    def forward(self, z):
+./vq/decoder2.py:68:    def forward(self, z):
+./vq/decoder2.py:127:    def forward(self, state, residual=None):
+./vq/decoder2.py:184:    def forward(self, state, residual=None):
+./vq/extractor.py:60:    def forward(self, x):
+./vq/extractor.py:77:    def forward(self, x):
+./vq/extractor.py:107:    def forward(self, latent):
+./vq/extractor.py:199:def evaluate(model, val_loader, criterion, device):
+./spatial_ae/train_lander_spatial_ae.py:288:def evaluate(model, dataset, loader, device, args, checker, out_csv, real=False):
+./spatial_ae/train_lander_spatial_ae.py:431:    def forward(self, image):
+./spatial_ae/finetune_spatial_purple_leak.py:120:def evaluate(model, dataset, loader, device, args, name, path):
+./spatial_ae/train_lander_spatial_ae_v2_1.py:46:    def forward(self, appearance):
+./spatial_ae/evaluate_spatial_ae_v2_1.py:23:def load_models(device, v1_path, v2_path, v21_path):
+./spatial_ae/train_lander_spatial_ae_v2.py:96:    def forward(self,image,ground_truth_state=None):
+./experiments/spatial_extrinsic.py:43:    def forward(self, appearance):
+./experiments/spatial_extrinsic.py:70:class SpatialExtrinsicAE(nn.Module):
+./experiments/spatial_extrinsic.py:83:    def forward(self, images):
+./tools/evaluate_bicycle_trials.py:199:# def evaluate_next_n_steps(n, params, start):
+./tools/evaluate_bicycle_trials.py:222:def evaluate_log(log, params, region):
+./tools/track_tools/minimonaco.py:508:def sample_closed_bezier_path(points: Sequence[Vector3], samples_per_segment: int) -> List[Vector3]:
+=== CONFIG / CHECKPOINT REFERENCES ===
+./dynamic/train_dynamics_discrete.py:44:    save_dir = './checkpoints/dynamics_discrete'
+./ex-conti/train_vae.py:9:    def __init__(self, latent_dim=128, image_channels=3):
+./ex-conti/train_vae.py:11:        self.latent_dim = latent_dim
+./ex-conti/train_vae.py:24:        self.fc_mu = nn.Linear(512 * 7 * 7, latent_dim)
+./ex-conti/train_vae.py:25:        self.fc_logvar = nn.Linear(512 * 7 * 7, latent_dim)
+./ex-conti/train_vae.py:26:        self.fc_decode = nn.Linear(latent_dim, 512 * 7 * 7)
+./ex-conti/train_vae.py:98:    latent_dim = 128
+./ex-conti/train_vae.py:109:    model = VAE(latent_dim=latent_dim, image_channels=3).to(device)
+./ex-conti/train_vae.py:122:                'latent_dim': latent_dim,
+./ex-conti/vae_inference.py:6:def load_vae_model(checkpoint_path, device='cuda'):
+./ex-conti/vae_inference.py:7:    checkpoint = torch.load(checkpoint_path, map_location=device)
+./ex-conti/vae_inference.py:8:    latent_dim = checkpoint['latent_dim']
+./ex-conti/vae_inference.py:9:    model = VAE(latent_dim=latent_dim, image_channels=3).to(device)
+./ex-conti/vae_inference.py:10:    model.load_state_dict(checkpoint['model_state_dict'])
+./ex-conti/vae_inference.py:12:    return model, latent_dim
+./ex-conti/vae_inference.py:44:        z = torch.randn(num_samples, model.latent_dim).to(device)
+./ex-conti/static-test.py:7:def load_models(vae_checkpoint_path, mlp_checkpoint_path, device='cuda'):
+./ex-conti/static-test.py:8:    vae_checkpoint = torch.load(vae_checkpoint_path, map_location=device)
+./ex-conti/static-test.py:9:    vae_latent_dim = vae_checkpoint['latent_dim']
+./ex-conti/static-test.py:10:    vae_model = VAE(latent_dim=vae_latent_dim, image_channels=3).to(device)
+./ex-conti/static-test.py:11:    vae_model.load_state_dict(vae_checkpoint['model_state_dict'])
+./ex-conti/static-test.py:16:    mlp_checkpoint = torch.load(mlp_checkpoint_path, map_location=device)
+./ex-conti/static-test.py:17:    state_dict = mlp_checkpoint['model_state_dict']
+./ex-conti/static-test.py:55:    vae_checkpoint = ''
+./ex-conti/static-test.py:56:    mlp_checkpoint = ''
+./ex-conti/static-test.py:60:    vae_model, mlp_model = load_models(vae_checkpoint, mlp_checkpoint, device)
+./ex-conti/extractor.py:83:    latent_dim = 128
+./ex-conti/extractor.py:91:    vae_checkpoint = 'vae_best.pt'
+./ex-conti/extractor.py:97:    vae_checkpoint_data = torch.load(vae_checkpoint, map_location=device)
+./ex-conti/extractor.py:98:    vae_model = VAE(latent_dim=latent_dim, image_channels=3).to(device)
+./ex-conti/extractor.py:99:    vae_model.load_state_dict(vae_checkpoint_data['model_state_dict'])
+./ex-conti/extractor.py:117:    mlp_model = MLP(input_dim=latent_dim, output_dim=state_dim, hidden_dims=hidden_dims).to(device)
+./in-conti/train.py:12:    def __init__(self, latent_dim=128, state_dim=2, image_channels=3):
+./in-conti/train.py:14:        self.latent_dim = latent_dim
+./in-conti/train.py:30:        self.fc_mu = nn.Linear(512 * 7 * 7, latent_dim)
+./in-conti/train.py:31:        self.fc_logvar = nn.Linear(512 * 7 * 7, latent_dim)
+./in-conti/train.py:33:        self.fc_decode = nn.Linear(latent_dim, 512 * 7 * 7)
+./in-conti/train.py:173:    latent_dim = 128
+./in-conti/train.py:190:    save_dir = './checkpoints'
+./in-conti/train.py:220:    model = IntrinsicVAE(latent_dim=latent_dim, state_dim=state_dim, image_channels=3).to(device)
+./in-conti/train.py:224:    print(f"Latent dimension: {latent_dim}")
+./in-conti/train.py:246:            checkpoint_path = os.path.join(save_dir, f'intrinsic_vae_epoch_{epoch+1}.pt')
+./in-conti/train.py:252:                'latent_dim': latent_dim,
+./in-conti/train.py:254:            }, checkpoint_path)
+./in-conti/train.py:255:            print(f"Saved checkpoint to {checkpoint_path}")
+./in-conti/train.py:268:                'latent_dim': latent_dim,
+./in-conti/train.py:278:        'latent_dim': latent_dim,
+./base/goku.py:161:    def __init__(self, latent_dim, theta_dim, image_size):
+./base/goku.py:178:        self.fc_mu_z0 = nn.Linear(128, latent_dim)
+./base/goku.py:179:        self.fc_logvar_z0 = nn.Linear(128, latent_dim)
+./base/goku.py:201:    def __init__(self, latent_dim, image_size):
+./base/goku.py:204:        self.fc = nn.Linear(latent_dim, 256 * 7 * 10)
+./base/goku.py:218:        batch_size, seq_len, latent_dim = z.shape
+./base/goku.py:219:        z_flat = z.view(batch_size * seq_len, latent_dim)
+./base/goku.py:232:    def __init__(self, latent_dim=4, theta_dim=1, image_size=(120, 160)):
+./base/goku.py:235:        self.latent_dim = latent_dim
+./base/goku.py:239:        self.encoder = EncoderNet(latent_dim, theta_dim, image_size)
+./base/goku.py:240:        self.decoder = DecoderNet(latent_dim, image_size)
+./base/goku.py:483:    latent_dim = args.latent_dim
+./base/goku.py:511:        'latent_dim': latent_dim,
+./base/goku.py:550:    model = GOKUNet(latent_dim=latent_dim, theta_dim=theta_dim, image_size=(120, 160)).to(device)
+./base/goku.py:775:    parser.add_argument('--latent_dim', type=int, default=4, help='Dimension of latent space')
+./base/sindyC.py:98:        help="Directory to store results/checkpoints "
+./base/sindyC.py:159:        help="Epochs between checkpoint saves (default: 20).",
+./base/dvbf.py:92:        help="Directory to store results/checkpoints (default: dvbf_training/results).",
+./base/dvbf.py:146:        help="Epochs between checkpoint saves (default: 10).",
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:41:vae = IntrinsicVAE(latent_dim=128, state_dim=3).to(device)
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:42:ckpt_vae = torch.load('./checkpoints/intrinsic_vae_200ep/best.pt',
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:44:vae.load_state_dict(ckpt_vae['model_state_dict'])
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:50:    latent_dim=125, physical_dim=3,
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:54:ckpt = torch.load('./checkpoints/score_net_intrinsic_guided_v11/best.pt',
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:56:score_net.load_state_dict(ckpt['score_net'])
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:58:print(f"Score network loaded! Epoch {ckpt['epoch']}, Loss {ckpt['loss']:.6f}")
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:61:z_unint_mean = np.load('./checkpoints/score_net_intrinsic_guided_v11/z_unint_mean.npy')
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:62:z_unint_std  = np.load('./checkpoints/score_net_intrinsic_guided_v11/z_unint_std.npy')
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:68:ckpt_dyn = torch.load('./checkpoints/dynamics_discrete/best.pt',
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:70:dynamics.load_state_dict(ckpt_dyn['model_state_dict'])
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:72:print(f"Dynamics v2 loaded! main_power={ckpt_dyn['main_engine_power']:.4f}, side_power={ckpt_dyn['side_engine_power']:.4f}")
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:74:diffusion = DiffusionProcess(T=1000, device=device)
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:81:def reverse_diffusion_guided(score_net, z_unint_noisy_norm, z_fixed,
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:82:                             diffusion, vae, z_unint_mean_t, z_unint_std_t,
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:92:        alpha_bar_t    = diffusion.alpha_bars[t_val].to(device)
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:93:        alpha_bar_prev = diffusion.alpha_bars[t_val - 1].to(device) if t_val > 0 else torch.tensor(1.0).to(device)
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:219:            l_noisy_norm, _ = diffusion.add_noise(z_unint_norm, t_batch)
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:221:            l_corr_norm = reverse_diffusion_guided(
+./diffusion/solution1_intrinsic_dynamics_guided_v1.py:223:                diffusion, vae, z_unint_mean_t, z_unint_std_t,
+./diffusion/setup.py:27:def reverse_diffusion(score_net, decoder, l_noisy, f_i, diffusion, num_steps=100):
+./diffusion/setup.py:28:    device = diffusion.device
+./diffusion/setup.py:35:            alpha_bar_t = diffusion.alpha_bars[t_val].to(device)
+./diffusion/setup.py:37:                alpha_bar_prev = diffusion.alpha_bars[t_val - 1].to(device)
+./diffusion/setup.py:54:        latent_dim=3, physical_dim=3,
+./diffusion/setup.py:59:    ckpt = torch.load(
+./diffusion/setup.py:60:        "/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/best.pt",
+./diffusion/setup.py:63:    score_net.load_state_dict(ckpt["score_net"])
+./diffusion/setup.py:65:    print(f"✅ Score network loaded! Loss: {ckpt['loss']:.6f}")
+./diffusion/setup.py:67:    diffusion = DiffusionProcess(T=1000, device=device)
+./diffusion/setup.py:78:    return encoder, decoder, device, score_net, diffusion, imgs, latents, states, indices, z_clean, f_i
+./diffusion/solution1_intrinsic_gt_guided.py:30:vae = IntrinsicVAE(latent_dim=128, state_dim=3).to(device)
+./diffusion/solution1_intrinsic_gt_guided.py:31:ckpt_vae = torch.load('./checkpoints/intrinsic_vae_200ep/best.pt',
+./diffusion/solution1_intrinsic_gt_guided.py:33:vae.load_state_dict(ckpt_vae['model_state_dict'])
+./diffusion/solution1_intrinsic_gt_guided.py:39:    latent_dim=125, physical_dim=3,
+./diffusion/solution1_intrinsic_gt_guided.py:43:ckpt = torch.load('./checkpoints/score_net_intrinsic_guided_v11/best.pt',
+./diffusion/solution1_intrinsic_gt_guided.py:45:score_net.load_state_dict(ckpt['score_net'])
+./diffusion/solution1_intrinsic_gt_guided.py:47:print(f"Guided score network loaded! Epoch {ckpt['epoch']}, Loss {ckpt['loss']:.6f}")
+./diffusion/solution1_intrinsic_gt_guided.py:50:z_unint_mean = np.load('./checkpoints/score_net_intrinsic_guided_v11/z_unint_mean.npy')
+./diffusion/solution1_intrinsic_gt_guided.py:51:z_unint_std = np.load('./checkpoints/score_net_intrinsic_guided_v11/z_unint_std.npy')
+./diffusion/solution1_intrinsic_gt_guided.py:55:diffusion = DiffusionProcess(T=1000, device=device)
+./diffusion/solution1_intrinsic_gt_guided.py:64:def reverse_diffusion_guided(score_net, z_unint_noisy_norm, z_fixed,
+./diffusion/solution1_intrinsic_gt_guided.py:65:                             diffusion, vae, z_unint_mean_t, z_unint_std_t,
+./diffusion/solution1_intrinsic_gt_guided.py:69:    """Reverse diffusion with constraint guidance.
+./diffusion/solution1_intrinsic_gt_guided.py:78:        alpha_bar_t = diffusion.alpha_bars[t_val].to(device)
+./diffusion/solution1_intrinsic_gt_guided.py:79:        alpha_bar_prev = diffusion.alpha_bars[t_val - 1].to(device) if t_val > 0 else torch.tensor(1.0).to(device)
+./diffusion/solution1_intrinsic_gt_guided.py:146:    z_unint = mu[:, 3:]   # diffusion acts here
+./diffusion/solution1_intrinsic_gt_guided.py:193:        # Guided reverse diffusion (zero-deadzone guidance)
+./diffusion/solution1_intrinsic_gt_guided.py:196:        l_noisy_norm, _ = diffusion.add_noise(z_unint_norm, t_batch)
+./diffusion/solution1_intrinsic_gt_guided.py:198:        l_corr_norm = reverse_diffusion_guided(
+./diffusion/solution1_intrinsic_gt_guided.py:200:            diffusion, vae, z_unint_mean_t, z_unint_std_t,
+./diffusion/ncsnpp_linear.py:66:        latent_dim=3,
+./diffusion/ncsnpp_linear.py:75:        self.latent_dim = latent_dim
+./diffusion/ncsnpp_linear.py:96:        self.input_proj = nn.Linear(latent_dim, nf)
+./diffusion/ncsnpp_linear.py:128:        self.output_proj = nn.Linear(in_dim, latent_dim)
+./diffusion/train_score_net.py:19:vae = IntrinsicVAE(latent_dim=128, state_dim=3).to(device)
+./diffusion/train_score_net.py:20:ckpt_vae = torch.load('./checkpoints/intrinsic_vae_200ep/best.pt',
+./diffusion/train_score_net.py:22:vae.load_state_dict(ckpt_vae['model_state_dict'])
+./diffusion/train_score_net.py:80:save_dir = './checkpoints/score_net_intrinsic_guided_v11'
+./diffusion/train_score_net.py:88:# Score network — latent_dim=125, physical_dim=3
+./diffusion/train_score_net.py:90:    latent_dim=125,
+./diffusion/train_score_net.py:100:diffusion = DiffusionProcess(T=1000, device=device)
+./diffusion/train_score_net.py:138:        z_noisy, noise = diffusion.add_noise(z_unint_norm, t)
+./diffusion/train_score_net.py:147:        alpha_bar = diffusion.alpha_bars[t].to(device).view(-1, 1)
+./vq/vq.py:51:    def __init__(self, in_channels=3, hidden_dims=[64, 128, 256], latent_dim=256):
+./vq/vq.py:67:                nn.Conv2d(hidden_dims[-1], latent_dim, kernel_size=3, stride=1, padding=1),
+./vq/vq.py:68:                nn.BatchNorm2d(latent_dim),
+./vq/vq.py:80:    def __init__(self, latent_dim=256, hidden_dims=[256, 128, 64], out_channels=3):
+./vq/vq.py:86:                nn.Conv2d(latent_dim, hidden_dims[0], kernel_size=3, stride=1, padding=1),
+./vq/vq.py:118:                 latent_dim=256, num_embeddings=512, commitment_cost=0.25):
+./vq/vq.py:121:        self.encoder = Encoder(in_channels, hidden_dims, latent_dim)
+./vq/vq.py:122:        self.vq_layer = VectorQuantizer(num_embeddings, latent_dim, commitment_cost)
+./vq/vq.py:123:        self.decoder = Decoder(latent_dim, hidden_dims[::-1], in_channels)
+./vq/vq.py:257:        latent_dim=args.latent_dim,
+./vq/vq.py:264:    print(f"Latent dim: {args.latent_dim}")
+./vq/vq.py:316:            }, output_dir / f'checkpoint_epoch_{epoch+1}.pth')
+./vq/vq.py:344:    parser.add_argument('--latent_dim', type=int, default=256,
+./vq/vq.py:360:                       help='Save checkpoint interval')
+./vq/decoder2.py:60:    def __init__(self, latent_dim=128, residual_dim=16, hidden=256):
+./vq/decoder2.py:63:            nn.Linear(latent_dim, hidden),
+./vq/decoder2.py:73:# Variant A -- flat latent (matches your current VAE, latent_dim=128)
+./vq/decoder2.py:94:        latent_dim=128,
+./vq/decoder2.py:124:            nn.Linear(dim_feedforward, latent_dim),
+./vq/decoder2.py:135:        return self.readout(h.mean(dim=1))       # (B, latent_dim)
+=== EXISTING SPATIAL CHECKPOINTS ===
+-rw-r--r-- 1 anish.mannem iruchkin 3.6M Oct 28 01:11 /blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_3/v2_3_best.pt
+-rw-r--r-- 1 anish.mannem iruchkin 3.6M Oct 28 01:36 /blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_4/v2_4_best.pt

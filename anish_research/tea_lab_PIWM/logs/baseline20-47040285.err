@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/apps/pytorch/2.8.0/lib/python3.13/site-packages/torch/serialization.py", line 967, in save
+    _save(
+    ~~~~~^
+        obj,
+        ^^^^
+    ...<3 lines>...
+        _disable_byteorder_record,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/apps/pytorch/2.8.0/lib/python3.13/site-packages/torch/serialization.py", line 1268, in _save
+    zip_file.write_record(name, storage, num_bytes)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [enforce fail at inline_container.cc:858] . PytorchStreamWriter failed writing file data/16: file write failed
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/anish.mannem/tea-lab/PIWM/experiments/train_spatial_comparison.py", line 208, in <module>
+    main()
+    ~~~~^^
+  File "/home/anish.mannem/tea-lab/PIWM/experiments/train_spatial_comparison.py", line 198, in main
+    torch.save(checkpoint, output_dir / "last.pt")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/pytorch/2.8.0/lib/python3.13/site-packages/torch/serialization.py", line 966, in save
+    with _open_zipfile_writer(f) as opened_zipfile:
+         ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/apps/pytorch/2.8.0/lib/python3.13/site-packages/torch/serialization.py", line 798, in __exit__
+    self.file_like.write_end_of_file()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: [enforce fail at inline_container.cc:664] . unexpected pos 5209664 vs 5209616

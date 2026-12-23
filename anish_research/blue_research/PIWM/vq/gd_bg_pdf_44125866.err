@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/blue/iruchkin/anish.mannem/PIWM/vq/make_pure_gd_bg_comparison_pdf.py", line 771, in <module>
+    main()
+    ~~~~^^
+  File "/blue/iruchkin/anish.mannem/PIWM/vq/make_pure_gd_bg_comparison_pdf.py", line 721, in main
+    fig, axes = plt.subplots(2, 5, figsize=(19.2, 8.8), squeeze=False)
+                ^^^
+NameError: name 'plt' is not defined

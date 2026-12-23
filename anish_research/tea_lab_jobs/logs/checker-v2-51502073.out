@@ -1,0 +1,35 @@
+Split keys: ['train', 'val']
+Processed 500/3077
+Processed 1000/3077
+Processed 1500/3077
+Processed 2500/3077
+{
+  "original": {
+    "count": 2622,
+    "median_deg": 5.499330532532037,
+    "mean_deg": 18.91067345956563,
+    "p90_deg": 16.30145526282022,
+    "within_10_deg": 0.7467581998474447,
+    "within_15_deg": 0.8790999237223494,
+    "above_90_deg": 201
+  },
+  "upward": {
+    "count": 2622,
+    "median_deg": 4.774587926823097,
+    "mean_deg": 8.717654031874625,
+    "p90_deg": 13.127165844926402,
+    "within_10_deg": 0.7993897787948131,
+    "within_15_deg": 0.9328756674294432,
+    "above_90_deg": 46
+  },
+  "tip_width": {
+    "count": 2622,
+    "median_deg": 4.69863004564845,
+    "mean_deg": 6.464000867035769,
+    "p90_deg": 12.491897675315375,
+    "within_10_deg": 0.813119755911518,
+    "within_15_deg": 0.948512585812357,
+    "above_90_deg": 14
+  }
+}
+Saved: /blue/iruchkin/anish.mannem/spatial_comparison/checker_calibration_fast/checker_v2_theta_comparison.json

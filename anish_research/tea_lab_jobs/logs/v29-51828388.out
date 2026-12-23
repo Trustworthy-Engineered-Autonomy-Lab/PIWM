@@ -1,0 +1,58 @@
+Original calibration 500 / 3077
+Original calibration 1000 / 3077
+Original calibration 1500 / 3077
+Original calibration 2500 / 3077
+{
+  "experiment": "V2.9 geometry diagnostics and transformed-composite checks",
+  "validation_frames": 3077,
+  "original_detected": 2572,
+  "original_detection_rate": 0.8358791030224244,
+  "original_x_abs_error_px": {
+    "count": 2572,
+    "mean": 1.1821787145717941,
+    "median": 0.8207742062938905,
+    "p90": 1.8467570187077367,
+    "p95": 3.8478373285343848
+  },
+  "original_y_abs_error_px": {
+    "count": 2572,
+    "mean": 3.0002122555585555,
+    "median": 1.8326924035150505,
+    "p90": 7.7809116126665145,
+    "p95": 8.007077661118862
+  },
+  "original_signed_y_mean_px": -2.9382915499988482,
+  "transformed_source_frames": 32,
+  "transformed_cases": 96,
+  "transformed_detected_displacement_residual_px": {
+    "count": 96,
+    "mean": 0.8301107955804845,
+    "median": 0.3072710717321172,
+    "p90": 2.4906410052542935,
+    "p95": 3.097840866109032
+  },
+  "rotated_theta_error_plus90_deg": {
+    "count": 32,
+    "mean": 174.29364662285258,
+    "median": 175.31564108339657,
+    "p90": 178.13766141571037,
+    "p95": 178.94151591840875
+  },
+  "rotated_theta_error_minus90_deg": {
+    "count": 32,
+    "mean": 5.706353377147419,
+    "median": 4.684358916603437,
+    "p90": 11.960782049041226,
+    "p95": 13.067207022772164
+  },
+  "theta_estimator_loading_error": null,
+  "limitations": [
+    "V2.9 measures sprite-centroid displacement, not simulator-certified world position.",
+    "Original purple centroid may differ from physical pivot.",
+    "Rotated sprite theta sign must be calibrated; both signs reported.",
+    "Background filling is nearest-neighbor compositing, not learned generation.",
+    "Only a subset of eligible frames is transformed; selection excludes edge-clipped cases.",
+    "Transformed theta uses a heuristic detector and may fail on rotation."
+  ]
+}
+Saved outputs in /blue/iruchkin/anish.mannem/spatial_comparison/v2_9_validation

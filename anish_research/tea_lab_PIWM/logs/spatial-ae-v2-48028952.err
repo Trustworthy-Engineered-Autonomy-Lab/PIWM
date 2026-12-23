@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/home/anish.mannem/tea-lab/PIWM/spatial_ae/train_lander_spatial_ae_v2.py", line 162, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/anish.mannem/tea-lab/PIWM/spatial_ae/train_lander_spatial_ae_v2.py", line 147, in main
+    loss,parts=compute_loss(model,image,state,args.lander_weight)
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/anish.mannem/tea-lab/PIWM/spatial_ae/train_lander_spatial_ae_v2.py", line 101, in compute_loss
+    (pred,bg,alpha,xy),encoded_state=model(images,state)
+                                     ~~~~~^^^^^^^^^^^^^^
+  File "/apps/pytorch/2.8.0/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/apps/pytorch/2.8.0/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/anish.mannem/tea-lab/PIWM/spatial_ae/train_lander_spatial_ae_v2.py", line 98, in forward
+    return self.decode(pose,appearance,True),pred
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/anish.mannem/tea-lab/PIWM/spatial_ae/train_lander_spatial_ae_v2.py", line 91, in decode
+    result=bg*(1-alpha)+placed[:,:3]*alpha
+           ~~^^~~~~~~~~
+RuntimeError: The size of tensor a (64) must match the size of tensor b (128) at non-singleton dimension 3

@@ -1,0 +1,762 @@
+[
+  {
+    "epoch": 1,
+    "train": {
+      "total": 2.9939522035386825,
+      "reconstruction": 2.4514217801623874,
+      "physical": 0.5425304129918417
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 2.2794350528717042,
+      "reconstruction": 1.958267268180847,
+      "physical": 0.32116776615381243,
+      "hard_iou": 0.04795602412534441,
+      "latent_x_mae": 0.10870095229148864,
+      "latent_y_mae": 0.2526578121185303,
+      "latent_theta_circular_mae": 0.19681183910369873
+    }
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "total": 1.5681538266075983,
+      "reconstruction": 1.3281371746063233,
+      "physical": 0.24001664468977185
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 1.2648498010635376,
+      "reconstruction": 1.0519289073944091,
+      "physical": 0.21292088697850703,
+      "hard_iou": 0.5393062991340091,
+      "latent_x_mae": 0.03673449379205704,
+      "latent_y_mae": 0.13771840953826905,
+      "latent_theta_circular_mae": 0.2007204751968384
+    }
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "total": 1.0782318884001838,
+      "reconstruction": 0.8820393092897203,
+      "physical": 0.1961925704545445
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.8810719766616821,
+      "reconstruction": 0.6740191402435303,
+      "physical": 0.20705283069610594,
+      "hard_iou": 0.5643605684659297,
+      "latent_x_mae": 0.0488355758190155,
+      "latent_y_mae": 0.16380936431884766,
+      "latent_theta_circular_mae": 0.24643455076217652
+    }
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "total": 0.7848096261554294,
+      "reconstruction": 0.6255222837660048,
+      "physical": 0.15928734256161584
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.7570818758010864,
+      "reconstruction": 0.5810845837593078,
+      "physical": 0.17599729372560977,
+      "hard_iou": 0.5467674259607361,
+      "latent_x_mae": 0.048223221182823184,
+      "latent_y_mae": 0.08818040251731872,
+      "latent_theta_circular_mae": 0.19505490398406983
+    }
+  },
+  {
+    "epoch": 5,
+    "train": {
+      "total": 0.7335009979142083,
+      "reconstruction": 0.5677303678194682,
+      "physical": 0.16577062997553083
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.730641746044159,
+      "reconstruction": 0.5438446931838989,
+      "physical": 0.18679705588519574,
+      "hard_iou": 0.47791609160706233,
+      "latent_x_mae": 0.043838101387023924,
+      "latent_y_mae": 0.1012981333732605,
+      "latent_theta_circular_mae": 0.20945389795303346
+    }
+  },
+  {
+    "epoch": 6,
+    "train": {
+      "total": 0.6872142715983921,
+      "reconstruction": 0.5363565720982022,
+      "physical": 0.15085769993729062
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.6737623898983002,
+      "reconstruction": 0.512857540845871,
+      "physical": 0.16090487302839757,
+      "hard_iou": 0.4976903580493485,
+      "latent_x_mae": 0.032190587759017945,
+      "latent_y_mae": 0.05969369614124298,
+      "latent_theta_circular_mae": 0.1862408938407898
+    }
+  },
+  {
+    "epoch": 7,
+    "train": {
+      "total": 0.627130899058448,
+      "reconstruction": 0.4824581921895345,
+      "physical": 0.14467270840538873
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.6101954410076141,
+      "reconstruction": 0.43265226984024047,
+      "physical": 0.17754317617416382,
+      "hard_iou": 0.5793846993874944,
+      "latent_x_mae": 0.025445308804512023,
+      "latent_y_mae": 0.10855699443817139,
+      "latent_theta_circular_mae": 0.2072773013114929
+    }
+  },
+  {
+    "epoch": 8,
+    "train": {
+      "total": 0.5589017587237888,
+      "reconstruction": 0.4117547635767195,
+      "physical": 0.14714699812730153
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.5658593747615814,
+      "reconstruction": 0.38142088770866395,
+      "physical": 0.1844384832829237,
+      "hard_iou": 0.5807283176985908,
+      "latent_x_mae": 0.02341570198535919,
+      "latent_y_mae": 0.04667160898447037,
+      "latent_theta_circular_mae": 0.24046952056884766
+    }
+  },
+  {
+    "epoch": 9,
+    "train": {
+      "total": 0.5402707135677338,
+      "reconstruction": 0.3770935133298238,
+      "physical": 0.1631771982908249
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.5192450947761535,
+      "reconstruction": 0.35979678988456726,
+      "physical": 0.15944830095767976,
+      "hard_iou": 0.6022529985896061,
+      "latent_x_mae": 0.02392104136943817,
+      "latent_y_mae": 0.07241604578495026,
+      "latent_theta_circular_mae": 0.1934948616027832
+    }
+  },
+  {
+    "epoch": 10,
+    "train": {
+      "total": 0.5096038095421261,
+      "reconstruction": 0.3610199733310276,
+      "physical": 0.14858383751246665
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.5078626837730408,
+      "reconstruction": 0.3437342393398285,
+      "physical": 0.164128441542387,
+      "hard_iou": 0.6428106203180651,
+      "latent_x_mae": 0.03125066405534744,
+      "latent_y_mae": 0.07811967539787293,
+      "latent_theta_circular_mae": 0.21073709154129028
+    }
+  },
+  {
+    "epoch": 11,
+    "train": {
+      "total": 0.48706440838178,
+      "reconstruction": 0.34755907448132833,
+      "physical": 0.13950533506605362
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.5054967515468597,
+      "reconstruction": 0.3313446314334869,
+      "physical": 0.174152115046978,
+      "hard_iou": 0.6191236799140988,
+      "latent_x_mae": 0.02499260604381561,
+      "latent_y_mae": 0.03967883002758026,
+      "latent_theta_circular_mae": 0.20915769267082215
+    }
+  },
+  {
+    "epoch": 12,
+    "train": {
+      "total": 0.5023677357832591,
+      "reconstruction": 0.3444381189081404,
+      "physical": 0.1579296150472429
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.4738304488658905,
+      "reconstruction": 0.32109405517578127,
+      "physical": 0.1527363872975111,
+      "hard_iou": 0.6177908931733126,
+      "latent_x_mae": 0.03355856859683991,
+      "latent_y_mae": 0.04398787629604339,
+      "latent_theta_circular_mae": 0.18183646154403688
+    }
+  },
+  {
+    "epoch": 13,
+    "train": {
+      "total": 0.46553321713871426,
+      "reconstruction": 0.3257016659312778,
+      "physical": 0.13983155193924904
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.48807729959487917,
+      "reconstruction": 0.3252799608707428,
+      "physical": 0.1627973417341709,
+      "hard_iou": 0.5984709471727163,
+      "latent_x_mae": 0.024901051819324494,
+      "latent_y_mae": 0.04234964895248413,
+      "latent_theta_circular_mae": 0.18865800189971924
+    }
+  },
+  {
+    "epoch": 14,
+    "train": {
+      "total": 0.4638331771161821,
+      "reconstruction": 0.3216487434970008,
+      "physical": 0.14218443508611786
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.47015771317481997,
+      "reconstruction": 0.30716342425346377,
+      "physical": 0.16299428783357142,
+      "hard_iou": 0.6307312262146095,
+      "latent_x_mae": 0.029887468159198762,
+      "latent_y_mae": 0.04896511769294739,
+      "latent_theta_circular_mae": 0.20316218757629395
+    }
+  },
+  {
+    "epoch": 15,
+    "train": {
+      "total": 0.469845351351632,
+      "reconstruction": 0.3152220608393351,
+      "physical": 0.15462329224745433
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.4630331017971039,
+      "reconstruction": 0.3009004828929901,
+      "physical": 0.16213262297213077,
+      "hard_iou": 0.6401869305319415,
+      "latent_x_mae": 0.02323785448074341,
+      "latent_y_mae": 0.07518111371994018,
+      "latent_theta_circular_mae": 0.1885008749961853
+    }
+  },
+  {
+    "epoch": 16,
+    "train": {
+      "total": 0.4554762034946018,
+      "reconstruction": 0.308717682785458,
+      "physical": 0.14675851933161418
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.46476274061203005,
+      "reconstruction": 0.30405055510997775,
+      "physical": 0.16071218203008175,
+      "hard_iou": 0.6268714497648062,
+      "latent_x_mae": 0.05138760685920715,
+      "latent_y_mae": 0.05997588419914245,
+      "latent_theta_circular_mae": 0.19430026769638062
+    }
+  },
+  {
+    "epoch": 17,
+    "train": {
+      "total": 0.43921448344654507,
+      "reconstruction": 0.3037882291343477,
+      "physical": 0.13542624978555573
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.4378190715312958,
+      "reconstruction": 0.2895413103103638,
+      "physical": 0.14827776193618775,
+      "hard_iou": 0.6544842976403447,
+      "latent_x_mae": 0.024880589127540587,
+      "latent_y_mae": 0.0341944437623024,
+      "latent_theta_circular_mae": 0.18434923553466798
+    }
+  },
+  {
+    "epoch": 18,
+    "train": {
+      "total": 0.4216110440095266,
+      "reconstruction": 0.3001371123790741,
+      "physical": 0.12147393127613597
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.4494084800481796,
+      "reconstruction": 0.28752363288402555,
+      "physical": 0.161884845033288,
+      "hard_iou": 0.6490124136065756,
+      "latent_x_mae": 0.04059086084365845,
+      "latent_y_mae": 0.044684853076934816,
+      "latent_theta_circular_mae": 0.19054491090774536
+    }
+  },
+  {
+    "epoch": 19,
+    "train": {
+      "total": 0.43353702976968556,
+      "reconstruction": 0.2931516149573856,
+      "physical": 0.14038540819949574
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.4439435396194458,
+      "reconstruction": 0.28502644860744475,
+      "physical": 0.15891709449887276,
+      "hard_iou": 0.6641378589021318,
+      "latent_x_mae": 0.046022720694541934,
+      "latent_y_mae": 0.04256731986999512,
+      "latent_theta_circular_mae": 0.19777314138412475
+    }
+  },
+  {
+    "epoch": 20,
+    "train": {
+      "total": 0.43164195421006946,
+      "reconstruction": 0.2894116951889462,
+      "physical": 0.14223026054435306
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.4392652113437653,
+      "reconstruction": 0.2830215381383896,
+      "physical": 0.15624366944283247,
+      "hard_iou": 0.6443229616937955,
+      "latent_x_mae": 0.020910134613513945,
+      "latent_y_mae": 0.03558548164367676,
+      "latent_theta_circular_mae": 0.18935491299629212
+    }
+  },
+  {
+    "epoch": 21,
+    "train": {
+      "total": 0.42252013844913905,
+      "reconstruction": 0.2893365480899811,
+      "physical": 0.1331835901521974
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.43827612495422363,
+      "reconstruction": 0.2805198402404785,
+      "physical": 0.15775628697872163,
+      "hard_iou": 0.6480407121509802,
+      "latent_x_mae": 0.03075936841964722,
+      "latent_y_mae": 0.05042985677719116,
+      "latent_theta_circular_mae": 0.18132250380516052
+    }
+  },
+  {
+    "epoch": 22,
+    "train": {
+      "total": 0.42182845248116385,
+      "reconstruction": 0.28135736711819964,
+      "physical": 0.1404710842395822
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.431400892496109,
+      "reconstruction": 0.27643919026851654,
+      "physical": 0.1549617041349411,
+      "hard_iou": 0.6673526544869649,
+      "latent_x_mae": 0.02383010143041611,
+      "latent_y_mae": 0.06548849081993104,
+      "latent_theta_circular_mae": 0.1966967439651489
+    }
+  },
+  {
+    "epoch": 23,
+    "train": {
+      "total": 0.4242468691269557,
+      "reconstruction": 0.28104292645719314,
+      "physical": 0.14320394396616354
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.4252830003499985,
+      "reconstruction": 0.26722464835643767,
+      "physical": 0.15805834726989268,
+      "hard_iou": 0.6647388227503574,
+      "latent_x_mae": 0.03536201977729797,
+      "latent_y_mae": 0.03525045442581177,
+      "latent_theta_circular_mae": 0.18675680232048034
+    }
+  },
+  {
+    "epoch": 24,
+    "train": {
+      "total": 0.4211589343547821,
+      "reconstruction": 0.2810326620472802,
+      "physical": 0.1401262729399734
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.43652262425422667,
+      "reconstruction": 0.2685061630010605,
+      "physical": 0.16801646469533443,
+      "hard_iou": 0.66015997030201,
+      "latent_x_mae": 0.026946892857551575,
+      "latent_y_mae": 0.07736306071281433,
+      "latent_theta_circular_mae": 0.19161137104034423
+    }
+  },
+  {
+    "epoch": 25,
+    "train": {
+      "total": 0.4132341345681085,
+      "reconstruction": 0.27847787502076893,
+      "physical": 0.13475625933210056
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.433161695599556,
+      "reconstruction": 0.27164624106884,
+      "physical": 0.16151544657349587,
+      "hard_iou": 0.663187548404664,
+      "latent_x_mae": 0.023708296179771424,
+      "latent_y_mae": 0.033388678312301634,
+      "latent_theta_circular_mae": 0.19678967046737672
+    }
+  },
+  {
+    "epoch": 26,
+    "train": {
+      "total": 0.4125479758050707,
+      "reconstruction": 0.2714357718626658,
+      "physical": 0.1411122059027354
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.41703439712524415,
+      "reconstruction": 0.2612729539871216,
+      "physical": 0.15576143708080054,
+      "hard_iou": 0.6575789090949983,
+      "latent_x_mae": 0.02877123236656189,
+      "latent_y_mae": 0.03236564242839813,
+      "latent_theta_circular_mae": 0.1809068808555603
+    }
+  },
+  {
+    "epoch": 27,
+    "train": {
+      "total": 0.40209243680371176,
+      "reconstruction": 0.2686965875493156,
+      "physical": 0.13339584984547562
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.41086448800563813,
+      "reconstruction": 0.2582197285890579,
+      "physical": 0.15264475686848164,
+      "hard_iou": 0.6690417861013297,
+      "latent_x_mae": 0.024160402953624725,
+      "latent_y_mae": 0.0339537655711174,
+      "latent_theta_circular_mae": 0.18214153814315795
+    }
+  },
+  {
+    "epoch": 28,
+    "train": {
+      "total": 0.3912344125111898,
+      "reconstruction": 0.2638049855762058,
+      "physical": 0.12742942787044578
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.4180053961277008,
+      "reconstruction": 0.2556942619085312,
+      "physical": 0.1623111384510994,
+      "hard_iou": 0.6782757765525742,
+      "latent_x_mae": 0.023628455519676208,
+      "latent_y_mae": 0.038600468516349795,
+      "latent_theta_circular_mae": 0.19315655755996705
+    }
+  },
+  {
+    "epoch": 29,
+    "train": {
+      "total": 0.4079023444387648,
+      "reconstruction": 0.2678180958165063,
+      "physical": 0.14008424944347805
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.4041314412355423,
+      "reconstruction": 0.2532677832841873,
+      "physical": 0.15086364693939686,
+      "hard_iou": 0.6682424605944374,
+      "latent_x_mae": 0.0223995885848999,
+      "latent_y_mae": 0.03011763834953308,
+      "latent_theta_circular_mae": 0.1841406078338623
+    }
+  },
+  {
+    "epoch": 30,
+    "train": {
+      "total": 0.38556997889942596,
+      "reconstruction": 0.2594424532916811,
+      "physical": 0.12612752553489473
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.40647859406471254,
+      "reconstruction": 0.2558357676267624,
+      "physical": 0.15064282765984535,
+      "hard_iou": 0.6877376735850905,
+      "latent_x_mae": 0.03517420244216919,
+      "latent_y_mae": 0.041941892385482786,
+      "latent_theta_circular_mae": 0.18387244939804076
+    }
+  },
+  {
+    "epoch": 31,
+    "train": {
+      "total": 0.38672902369499207,
+      "reconstruction": 0.2587338305844201,
+      "physical": 0.12799519174628787
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.4030744342803955,
+      "reconstruction": 0.24715235805511473,
+      "physical": 0.15592206889390944,
+      "hard_iou": 0.6623433599202107,
+      "latent_x_mae": 0.02176573458313942,
+      "latent_y_mae": 0.08540629267692566,
+      "latent_theta_circular_mae": 0.18205904722213745
+    }
+  },
+  {
+    "epoch": 32,
+    "train": {
+      "total": 0.382150082177586,
+      "reconstruction": 0.2583388767374886,
+      "physical": 0.12381120437880357
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.41204645824432373,
+      "reconstruction": 0.24989200711250306,
+      "physical": 0.1621544405668974,
+      "hard_iou": 0.6943666108112821,
+      "latent_x_mae": 0.028051506102085115,
+      "latent_y_mae": 0.08443628358840942,
+      "latent_theta_circular_mae": 0.18280057621002196
+    }
+  },
+  {
+    "epoch": 33,
+    "train": {
+      "total": 0.38949984382258523,
+      "reconstruction": 0.25412723688284555,
+      "physical": 0.1353726081036859
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.405624859213829,
+      "reconstruction": 0.24748147869110107,
+      "physical": 0.1581433944031596,
+      "hard_iou": 0.653261092184541,
+      "latent_x_mae": 0.027753176629543304,
+      "latent_y_mae": 0.028604713678359987,
+      "latent_theta_circular_mae": 0.18299261593818664
+    }
+  },
+  {
+    "epoch": 34,
+    "train": {
+      "total": 0.3655718499024709,
+      "reconstruction": 0.24760706125365364,
+      "physical": 0.11796478817860286
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.4014645805358887,
+      "reconstruction": 0.24069072914123535,
+      "physical": 0.16077387126535178,
+      "hard_iou": 0.6775426443267881,
+      "latent_x_mae": 0.026175391018390656,
+      "latent_y_mae": 0.03396543955802917,
+      "latent_theta_circular_mae": 0.19422331166267395
+    }
+  },
+  {
+    "epoch": 35,
+    "train": {
+      "total": 0.3821693215635088,
+      "reconstruction": 0.24769568668471442,
+      "physical": 0.13447363463375303
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.39096973931789397,
+      "reconstruction": 0.23938960599899292,
+      "physical": 0.1515801305770874,
+      "hard_iou": 0.6964635356435755,
+      "latent_x_mae": 0.02500740844011307,
+      "latent_y_mae": 0.03396251130104065,
+      "latent_theta_circular_mae": 0.1893142395019531
+    }
+  },
+  {
+    "epoch": 36,
+    "train": {
+      "total": 0.38466194632318285,
+      "reconstruction": 0.24236234072844187,
+      "physical": 0.14229960386951765
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.38722507214546203,
+      "reconstruction": 0.23320329868793488,
+      "physical": 0.15402177248895169,
+      "hard_iou": 0.6922369073222494,
+      "latent_x_mae": 0.03422625756263733,
+      "latent_y_mae": 0.026988877058029173,
+      "latent_theta_circular_mae": 0.19697002458572388
+    }
+  },
+  {
+    "epoch": 37,
+    "train": {
+      "total": 0.3597767657968733,
+      "reconstruction": 0.2392017316553328,
+      "physical": 0.1205750343799591
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.38629667401313783,
+      "reconstruction": 0.23561062228679658,
+      "physical": 0.15068604265153407,
+      "hard_iou": 0.6976625927371075,
+      "latent_x_mae": 0.02308732032775879,
+      "latent_y_mae": 0.04360701525211334,
+      "latent_theta_circular_mae": 0.18315742683410643
+    }
+  },
+  {
+    "epoch": 38,
+    "train": {
+      "total": 0.38059968829154966,
+      "reconstruction": 0.24001375578509437,
+      "physical": 0.14058593477143183
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.37810352647304535,
+      "reconstruction": 0.2276666316986084,
+      "physical": 0.15043689727038145,
+      "hard_iou": 0.6787830132896281,
+      "latent_x_mae": 0.024580432653427124,
+      "latent_y_mae": 0.027983875930309297,
+      "latent_theta_circular_mae": 0.18046964502334595
+    }
+  },
+  {
+    "epoch": 39,
+    "train": {
+      "total": 0.38074671546618144,
+      "reconstruction": 0.23621998816066317,
+      "physical": 0.14452672569950423
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.3786643041372299,
+      "reconstruction": 0.23056301426887513,
+      "physical": 0.14810128842294215,
+      "hard_iou": 0.6603285569244176,
+      "latent_x_mae": 0.02909248387813568,
+      "latent_y_mae": 0.03203769719600678,
+      "latent_theta_circular_mae": 0.1794952974319458
+    }
+  },
+  {
+    "epoch": 40,
+    "train": {
+      "total": 0.35204313468933107,
+      "reconstruction": 0.23058371909459432,
+      "physical": 0.12145941591262817
+    },
+    "validation": {
+      "count": 500,
+      "valid_iou_count": 381,
+      "total": 0.3782821664810181,
+      "reconstruction": 0.22378460133075714,
+      "physical": 0.15449756065011025,
+      "hard_iou": 0.6817660734564704,
+      "latent_x_mae": 0.025631465673446655,
+      "latent_y_mae": 0.040910603046417235,
+      "latent_theta_circular_mae": 0.18386600852012636
+    }
+  }
+]

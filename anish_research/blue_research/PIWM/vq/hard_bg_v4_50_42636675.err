@@ -1,0 +1,46 @@
+Scanning hard frames:   0%|          | 0/200 [00:00<?, ?it/s]Scanning hard frames:   0%|          | 1/200 [00:00<02:26,  1.36it/s]Scanning hard frames:   2%|▏         | 4/200 [00:00<00:32,  6.01it/s]Scanning hard frames:   4%|▎         | 7/200 [00:01<00:20,  9.24it/s]Scanning hard frames:   4%|▍         | 9/200 [00:01<00:22,  8.36it/s]Scanning hard frames:   6%|▌         | 11/200 [00:01<00:18, 10.18it/s]Scanning hard frames:   6%|▋         | 13/200 [00:01<00:16, 11.62it/s]Scanning hard frames:   8%|▊         | 15/200 [00:01<00:16, 11.40it/s]Scanning hard frames:   8%|▊         | 17/200 [00:01<00:18,  9.64it/s]Scanning hard frames:  10%|▉         | 19/200 [00:02<00:15, 11.33it/s]Scanning hard frames:  10%|█         | 21/200 [00:02<00:16, 10.58it/s]Scanning hard frames:  12%|█▏        | 23/200 [00:02<00:14, 11.86it/s]Scanning hard frames:  13%|█▎        | 26/200 [00:02<00:13, 13.02it/s]Scanning hard frames:  14%|█▍        | 29/200 [00:02<00:11, 15.47it/s]Scanning hard frames:  16%|█▌        | 31/200 [00:02<00:13, 12.69it/s]Scanning hard frames:  16%|█▋        | 33/200 [00:03<00:14, 11.50it/s]Scanning hard frames:  18%|█▊        | 35/200 [00:03<00:15, 10.82it/s]Scanning hard frames:  18%|█▊        | 37/200 [00:03<00:14, 11.49it/s]Scanning hard frames:  20%|█▉        | 39/200 [00:03<00:13, 12.28it/s]Scanning hard frames:  20%|██        | 41/200 [00:03<00:12, 13.10it/s]Scanning hard frames:  22%|██▏       | 43/200 [00:03<00:11, 13.82it/s]Scanning hard frames:  22%|██▎       | 45/200 [00:04<00:10, 14.45it/s]Scanning hard frames:  24%|██▍       | 48/200 [00:04<00:09, 15.52it/s]Scanning hard frames:  25%|██▌       | 50/200 [00:04<00:09, 15.70it/s]Scanning hard frames:  26%|██▌       | 52/200 [00:04<00:09, 15.13it/s]Scanning hard frames:  28%|██▊       | 55/200 [00:04<00:09, 15.36it/s]Scanning hard frames:  28%|██▊       | 57/200 [00:04<00:09, 14.90it/s]Scanning hard frames:  30%|██▉       | 59/200 [00:05<00:14,  9.82it/s]Scanning hard frames:  30%|███       | 61/200 [00:05<00:12, 11.07it/s]Scanning hard frames:  32%|███▏      | 64/200 [00:05<00:10, 12.86it/s]Scanning hard frames:  33%|███▎      | 66/200 [00:05<00:10, 13.05it/s]Scanning hard frames:  34%|███▍      | 69/200 [00:05<00:09, 14.40it/s]Scanning hard frames:  36%|███▌      | 71/200 [00:05<00:08, 15.25it/s]Scanning hard frames:  37%|███▋      | 74/200 [00:06<00:07, 16.79it/s]Scanning hard frames:  38%|███▊      | 77/200 [00:06<00:06, 18.58it/s]Scanning hard frames:  40%|███▉      | 79/200 [00:06<00:08, 15.03it/s]Scanning hard frames:  42%|████▏     | 83/200 [00:06<00:06, 17.84it/s]Scanning hard frames:  43%|████▎     | 86/200 [00:06<00:05, 20.14it/s]Scanning hard frames:  44%|████▍     | 89/200 [00:06<00:06, 17.05it/s]Scanning hard frames:  46%|████▋     | 93/200 [00:07<00:05, 21.03it/s]Scanning hard frames:  48%|████▊     | 96/200 [00:07<00:05, 17.64it/s]Scanning hard frames:  50%|████▉     | 99/200 [00:07<00:06, 14.67it/s]Scanning hard frames:  51%|█████     | 102/200 [00:07<00:06, 16.05it/s]Scanning hard frames:  52%|█████▏    | 104/200 [00:07<00:05, 16.76it/s]Scanning hard frames:  53%|█████▎    | 106/200 [00:07<00:05, 16.98it/s]Scanning hard frames:  55%|█████▍    | 109/200 [00:08<00:05, 16.47it/s]Scanning hard frames:  56%|█████▌    | 112/200 [00:08<00:05, 17.30it/s]Scanning hard frames:  57%|█████▋    | 114/200 [00:08<00:05, 16.89it/s]Scanning hard frames:  58%|█████▊    | 117/200 [00:08<00:04, 18.55it/s]Scanning hard frames:  60%|█████▉    | 119/200 [00:08<00:04, 18.06it/s]Scanning hard frames:  60%|██████    | 121/200 [00:08<00:05, 15.25it/s]Scanning hard frames:  62%|██████▏   | 123/200 [00:09<00:05, 14.68it/s]Scanning hard frames:  63%|██████▎   | 126/200 [00:09<00:04, 15.90it/s]Scanning hard frames:  64%|██████▍   | 129/200 [00:09<00:04, 15.61it/s]Scanning hard frames:  66%|██████▌   | 132/200 [00:09<00:04, 16.45it/s]Scanning hard frames:  67%|██████▋   | 134/200 [00:09<00:04, 15.79it/s]Scanning hard frames:  68%|██████▊   | 137/200 [00:09<00:03, 16.92it/s]Scanning hard frames:  70%|██████▉   | 139/200 [00:09<00:03, 16.88it/s]Scanning hard frames:  70%|███████   | 141/200 [00:10<00:03, 15.90it/s]Scanning hard frames:  72%|███████▏  | 143/200 [00:10<00:03, 16.46it/s]Scanning hard frames:  72%|███████▎  | 145/200 [00:10<00:03, 15.47it/s]Scanning hard frames:  74%|███████▎  | 147/200 [00:10<00:03, 16.25it/s]Scanning hard frames:  74%|███████▍  | 149/200 [00:10<00:03, 16.83it/s]Scanning hard frames:  76%|███████▌  | 151/200 [00:10<00:03, 15.61it/s]Scanning hard frames:  76%|███████▋  | 153/200 [00:10<00:03, 13.67it/s]Scanning hard frames:  78%|███████▊  | 155/200 [00:11<00:03, 11.82it/s]Scanning hard frames:  79%|███████▉  | 158/200 [00:11<00:02, 15.36it/s]Scanning hard frames:  81%|████████  | 162/200 [00:11<00:01, 19.62it/s]Scanning hard frames:  82%|████████▎ | 165/200 [00:11<00:02, 14.49it/s]Scanning hard frames:  84%|████████▎ | 167/200 [00:11<00:02, 15.35it/s]Scanning hard frames:  84%|████████▍ | 169/200 [00:11<00:02, 15.23it/s]Scanning hard frames:  86%|████████▌ | 171/200 [00:12<00:02, 14.11it/s]Scanning hard frames:  86%|████████▋ | 173/200 [00:12<00:01, 14.90it/s]Scanning hard frames:  88%|████████▊ | 175/200 [00:12<00:01, 15.83it/s]Scanning hard frames:  89%|████████▉ | 178/200 [00:12<00:01, 18.63it/s]Scanning hard frames:  90%|█████████ | 180/200 [00:12<00:01, 14.12it/s]Scanning hard frames:  91%|█████████ | 182/200 [00:12<00:01, 13.97it/s]Scanning hard frames:  92%|█████████▏| 184/200 [00:12<00:01, 14.30it/s]Scanning hard frames:  94%|█████████▎| 187/200 [00:13<00:00, 17.29it/s]Scanning hard frames:  94%|█████████▍| 189/200 [00:13<00:00, 16.38it/s]Scanning hard frames:  96%|█████████▌| 191/200 [00:13<00:00, 12.02it/s]Scanning hard frames:  96%|█████████▋| 193/200 [00:13<00:00, 12.47it/s]Scanning hard frames:  98%|█████████▊| 195/200 [00:13<00:00, 13.38it/s]Scanning hard frames:  98%|█████████▊| 197/200 [00:14<00:00, 11.39it/s]Scanning hard frames: 100%|██████████| 200/200 [00:14<00:00, 12.71it/s]Scanning hard frames: 100%|██████████| 200/200 [00:14<00:00, 14.08it/s]
+Traceback (most recent call last):
+  File "/blue/iruchkin/anish.mannem/PIWM/vq/evaluate_hard_background_robust_v4.py", line 3480, in <module>
+    main()
+    ~~~~^^
+  File "/blue/iruchkin/anish.mannem/PIWM/vq/evaluate_hard_background_robust_v4.py", line 3446, in main
+    run_selected_examples(
+    ~~~~~~~~~~~~~~~~~~~~~^
+    
+    
+    ...<26 lines>...
+    
+    
+    )
+    ^
+  File "/blue/iruchkin/anish.mannem/PIWM/vq/evaluate_hard_background_robust_v4.py", line 2401, in run_selected_examples
+    search_one_proposal(
+    ~~~~~~~~~~~~~~~~~~~^
+    
+    
+    ...<16 lines>...
+            "main"
+            ^^^^^^
+    )
+    ^
+  File "/blue/iruchkin/anish.mannem/PIWM/vq/evaluate_hard_background_robust_v4.py", line 2079, in search_one_proposal
+    reverse_diffusion_guided_bg_preserved(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+    
+    
+    ...<64 lines>...
+            y_weight
+            ^^^^^^^^
+    )
+    ^
+  File "/blue/iruchkin/anish.mannem/PIWM/vq/evaluate_hard_background_robust_v4.py", line 901, in reverse_diffusion_guided_bg_preserved
+    differentiable_constraint_loss(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        img_decoded,
+        ^^^^^^^^^^^^
+    ...<6 lines>...
+    
+    
+    )
+    ^
+TypeError: differentiable_constraint_loss() got an unexpected keyword argument 'x_weight'

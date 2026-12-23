@@ -1,0 +1,10 @@
+===== BASELINE =====
+Model=baseline Epoch=1
+Train={'total': 4.079242324829101, 'recon': 2.743354082107544, 'state': 1.3358883380889892, 'vq': 0.0}
+Validation={'total': 3.8796154975891115, 'recon': 2.809537935256958, 'state': 1.0700775980949402, 'vq': 0.0}
+Comparison training completed
+===== VQ MODEL =====
+Model=vq Epoch=1
+Train={'total': 4.032357788085937, 'recon': 2.7045039176940917, 'state': 1.326275396347046, 'vq': 0.0015784831950441003}
+Validation={'total': 3.8859901428222656, 'recon': 2.8092596530914307, 'state': 1.0751347184181212, 'vq': 0.001595759717747569}
+Comparison training completed

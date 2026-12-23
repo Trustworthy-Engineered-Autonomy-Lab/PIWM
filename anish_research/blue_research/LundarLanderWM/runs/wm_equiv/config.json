@@ -1,0 +1,60 @@
+{
+  "data_dir": "traj_192x128_v2",
+  "out_dir": "runs/wm_equiv",
+  "transition": "equiv",
+  "context": 5,
+  "horizon": 15,
+  "horizon_start": 3,
+  "ramp_frac": 0.35,
+  "stride": 1,
+  "hidden": 256,
+  "embed": 128,
+  "act_embed": 32,
+  "head": 128,
+  "w_rot": 1.0,
+  "w_inv": 1.0,
+  "w_done": 0.1,
+  "w_rew": 0.0,
+  "epochs": 40,
+  "batch_size": 256,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "warmup_epochs": 1.0,
+  "grad_clip": 10.0,
+  "steps_per_epoch": 600,
+  "max_train_episodes": 0,
+  "max_val_episodes": 1000,
+  "overfit": 0,
+  "num_workers": 0,
+  "eval_every": 1,
+  "seed": 0,
+  "device": "auto",
+  "resume": false,
+  "encoder_config": {
+    "inv_dim": 48,
+    "rot_freqs": [
+      1,
+      1,
+      2,
+      2
+    ],
+    "in_hw": [
+      128,
+      192
+    ],
+    "depth": 4,
+    "head_ch": 64,
+    "base": 32,
+    "use_coords": true,
+    "mask_head": true,
+    "crop": 96,
+    "crop_base": 32,
+    "crop_depth": 4,
+    "localise": false,
+    "sigma_range": [
+      0.01,
+      3.0
+    ]
+  },
+  "encoder_ckpt": "runs/rotvae_v2/model_best.pt"
+}

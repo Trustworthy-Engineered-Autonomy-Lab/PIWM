@@ -1,0 +1,32 @@
+epoch=1 train_noise_mse=0.265555 samples=27699
+epoch=2 train_noise_mse=0.141755 samples=27699
+epoch=3 train_noise_mse=0.120804 samples=27699
+epoch=4 train_noise_mse=0.099000 samples=27699
+epoch=5 train_noise_mse=0.078375 samples=27699
+epoch=6 train_noise_mse=0.065550 samples=27699
+epoch=7 train_noise_mse=0.055509 samples=27699
+epoch=8 train_noise_mse=0.048703 samples=27699
+epoch=9 train_noise_mse=0.038667 samples=27699
+epoch=10 train_noise_mse=0.034311 samples=27699
+epoch=11 train_noise_mse=0.028666 samples=27699
+epoch=12 train_noise_mse=0.025787 samples=27699
+epoch=13 train_noise_mse=0.023591 samples=27699
+epoch=14 train_noise_mse=0.021047 samples=27699
+epoch=15 train_noise_mse=0.019017 samples=27699
+Training complete: /blue/iruchkin/anish.mannem/spatial_comparison/foreground_diffusion_v1/last.pt
+{
+  "samples": 3077,
+  "ddim_steps": 40,
+  "metrics": {
+    "baseline_full_mse": 0.001329758064741911,
+    "baseline_alpha_region_mae": 0.19427689944318569,
+    "baseline_purple_proxy_mae": 0.09271848564474157,
+    "diffusion_full_mse": 0.0024068533984849187,
+    "diffusion_alpha_region_mae": 0.3151225968299456,
+    "diffusion_purple_proxy_mae": 0.21226070415462267,
+    "outside_alpha_change_mae": 0.00126945318587289,
+    "full_mse_relative_improvement_pct": -80.99934584356578,
+    "alpha_region_mae_relative_improvement_pct": -62.202813475567126,
+    "purple_proxy_mae_relative_improvement_pct": -128.93029656234557
+  }
+}

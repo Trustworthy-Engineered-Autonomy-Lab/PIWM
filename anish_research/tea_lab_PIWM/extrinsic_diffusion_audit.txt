@@ -1,0 +1,192 @@
+=== REPO REVISION ===
+f3e01d4
+=== AVAILABLE RELEVANT CHECKPOINTS ===
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/dynamics_continuous_v3/lunar_dynamics_best.pt (2381 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr3/vae/checkpoint_epoch_100.pt (36502296 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr3/vae/checkpoint.pt (36499602 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr3/vae/checkpoint_epoch_140.pt (36502872 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr3/lsgm/checkpoint.pt (840323072 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr3/lsgm/checkpoint_fid.pt (267444644 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr3/lsgm/checkpoint_nll.pt (267444644 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_adnan/z_scene_std.npy (352 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_adnan/z_scene_mean.npy (352 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_adnan/best.pt (49539269 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v11/z_unint_std.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v11/best.pt (49832325 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v11/z_unint_mean.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr_lunar_dml/vae/checkpoint_epoch_25.pt (77459221 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr_lunar_dml/vae/checkpoint.pt (77455468 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr_lunar_dml/vae/checkpoint_epoch_35.pt (77459221 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr_lunar_dml/lsgm/checkpoint.pt (281184121 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr_lunar_dml/lsgm/checkpoint_fid.pt (281184121 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr_lunar_dml/lsgm/checkpoint_nll.pt (281183929 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v7/z_unint_std.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v7/best.pt (49832325 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v7/z_unint_mean.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v12/z_unint_mean.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v12/z_unint_std.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v12/best.pt (49832325 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr_lunar_dml2/lsgm/checkpoint_fid.pt (281184121 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr_lunar_dml2/lsgm/checkpoint.pt (1099823819 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/expr_lunar_dml2/lsgm/checkpoint_nll.pt (281184121 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/intrinsic_vae/epoch_20.pt (95321437 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/intrinsic_vae/epoch_40.pt (95321437 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/intrinsic_vae/epoch_10.pt (95321437 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/intrinsic_vae/epoch_30.pt (95321437 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/intrinsic_vae/epoch_50.pt (95321437 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/intrinsic_vae/best.pt (95316197 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v2/z_unint_std.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v2/z_unint_mean.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v2/best.pt (49832325 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/dynamics_continuous/lunar_dynamics_best.pt (2645 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v8/z_unint_mean.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v8/z_unint_std.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v8/best.pt (49832325 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v6/z_unint_std.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v6/best.pt (49832325 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v6/z_unint_mean.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v5/z_unint_mean.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v5/z_unint_std.npy (628 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net_intrinsic_guided_v5/best.pt (49832325 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_130.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_1000.pt (49490969 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_20.pt (49489661 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_140.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_300.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_10.pt (49489661 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_630.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_910.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_790.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_50.pt (49489661 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_990.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_920.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_460.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_370.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_950.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_40.pt (49489661 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_170.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_770.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_440.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_220.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_390.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_210.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_970.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_580.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_350.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_680.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_650.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_400.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_830.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_900.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_30.pt (49489661 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_450.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_500.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_180.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_230.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_940.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_110.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_150.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_510.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_780.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_190.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_980.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_660.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_80.pt (49489661 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_610.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_420.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_720.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_160.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_550.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_120.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_820.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_480.pt (49490315 bytes)
+/blue/iruchkin/aj.byreddy/tea_lab/checkpoints/score_net/epoch_70.pt (49489661 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_data_init/best.pt (17603969 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_data_init/last.pt (17603969 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_resumed/last.pt (17606491 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_resumed/best.pt (17606491 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/vq_data_init/best.pt (17703907 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/vq_data_init/last.pt (17703907 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_3/v2_3_best.pt (3710611 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_smoke/best.pt (17603969 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_smoke/last.pt (17603969 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_1/v2_1_best.pt (3710483 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/vq_smoke/last.pt (17703721 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/vq_smoke/best.pt (17703721 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_20ep/last.pt (5210112 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_20ep/best.pt (17603969 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_19.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_20.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_13.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_17.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_10.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_09.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/best.pt (17607643 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_08.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_12.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/last.pt (17607643 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_16.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_11.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_14.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_15.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_final_recovery_01/epoch_18.pt (17608595 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_benchmark/best.pt (17603969 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/baseline_benchmark/last.pt (17603969 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/recovery/epoch7_best.pt (17606491 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/recovery/epoch5_best.pt (17606491 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_4/v2_4_best.pt (3710611 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_pose_v1/v2_best.pt (6087750 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/frozen_baseline/spatial_ae_epoch20.pt (17607643 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/vq_benchmark/last.pt (17703721 bytes)
+/blue/iruchkin/anish.mannem/spatial_comparison/vq_benchmark/best.pt (17703721 bytes)
+MISSING DIRECTORY: /home/anish.mannem/tea-lab/PIWM/checkpoints
+MISSING DIRECTORY: /home/anish.mannem/tea-lab/PIWM/runs
+=== DIFFUSION SOURCE IMPORTS ===
+diffusion/setup.py:2:import sys
+diffusion/setup.py:3:import torch
+diffusion/setup.py:4:import numpy as np
+diffusion/setup.py:5:import matplotlib.pyplot as plt
+diffusion/setup.py:10:from lunar_vae import load_vae
+diffusion/setup.py:11:from score_sde.ncsnpp_linear import NCSNppLinear
+diffusion/ncsnpp_linear.py:6:import torch
+diffusion/ncsnpp_linear.py:7:import torch.nn as nn
+diffusion/ncsnpp_linear.py:8:import math
+diffusion/train_score_net.py:1:import sys
+diffusion/train_score_net.py:2:import torch
+diffusion/train_score_net.py:3:import torch.nn as nn
+diffusion/train_score_net.py:4:from torch.utils.data import Dataset, DataLoader
+diffusion/train_score_net.py:5:import numpy as np
+diffusion/train_score_net.py:6:import os
+diffusion/train_score_net.py:10:from score_sde.ncsnpp_linear import NCSNppLinear
+diffusion/train_score_net.py:11:from setup import DiffusionProcess
+diffusion/train_score_net.py:12:from differentiable_checker import soft_purple_mask, soft_centroid, differentiable_constraint_loss
+diffusion/train_score_net.py:13:from train_lunar import IntrinsicVAE
+diffusion/solution1_intrinsic_gt_guided.py:1:import sys
+diffusion/solution1_intrinsic_gt_guided.py:2:import torch
+diffusion/solution1_intrinsic_gt_guided.py:3:import numpy as np
+diffusion/solution1_intrinsic_gt_guided.py:4:from tqdm import tqdm
+diffusion/solution1_intrinsic_gt_guided.py:9:from score_sde.ncsnpp_linear import NCSNppLinear
+diffusion/solution1_intrinsic_gt_guided.py:10:from setup import DiffusionProcess
+diffusion/solution1_intrinsic_gt_guided.py:11:from constraint_checker import constraint_checker
+diffusion/solution1_intrinsic_gt_guided.py:12:from differentiable_checker import differentiable_constraint_loss
+diffusion/solution1_intrinsic_gt_guided.py:13:from train_lunar import IntrinsicVAE
+=== LOCAL EXTRINSIC TRAINING OUTPUTS ===
+experiments/appearance_latent_swap.slurm
+experiments/baseline_20ep.slurm
+experiments/baseline_final.slurm
+experiments/baseline_resume.slurm
+experiments/comparison_benchmark.slurm
+experiments/comparison_data_init.slurm
+experiments/comparison_smoke.slurm
+experiments/evaluate_spatial_ae_v2.slurm
+experiments/evaluate_spatial_baseline.slurm
+experiments/test_gpu.slurm
+experiments/theta_intervention.slurm
+experiments/train_smoke.slurm
+=== DATASET KEYS AND SHAPES ===
+/blue/iruchkin/aj.byreddy/tea_lab/data/lunar/lunar_train_intrinsic.npz
+  frame (30776, 96, 128, 3) uint8
+  state (30776, 3) float32
+/blue/iruchkin/aj.byreddy/tea_lab/data/lunar/lunar_test_intrinsic.npz
+  frame (4928, 96, 128, 3) uint8
+  state (4928, 3) float32

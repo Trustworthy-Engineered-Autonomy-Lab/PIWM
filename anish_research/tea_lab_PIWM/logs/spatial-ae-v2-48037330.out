@@ -1,0 +1,22 @@
+Epoch 01/20 train=0.165217 val=0.040335
+Epoch 02/20 train=0.032803 val=0.027941
+Epoch 03/20 train=0.025761 val=0.023952
+Epoch 04/20 train=0.022656 val=0.021798
+Epoch 05/20 train=0.021127 val=0.020741
+Epoch 06/20 train=0.020215 val=0.020314
+Epoch 07/20 train=0.019475 val=0.019160
+Epoch 08/20 train=0.018654 val=0.018346
+Epoch 09/20 train=0.017759 val=0.017578
+Epoch 10/20 train=0.016598 val=0.016049
+Epoch 11/20 train=0.015560 val=0.015439
+Epoch 12/20 train=0.014891 val=0.014712
+Epoch 13/20 train=0.014401 val=0.014221
+Epoch 14/20 train=0.014025 val=0.014014
+Epoch 15/20 train=0.013739 val=0.014020
+Epoch 16/20 train=0.013443 val=0.013266
+Epoch 17/20 train=0.013195 val=0.013051
+Epoch 18/20 train=0.012974 val=0.012838
+Epoch 19/20 train=0.012774 val=0.012776
+Epoch 20/20 train=0.012592 val=0.013056
+Done. Best validation objective 0.012776. Checkpoint /blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_pose_v1/v2_best.pt
+IMPORTANT: training used ground-truth pose. Evaluate with predicted pose and theta interventions before claiming success.

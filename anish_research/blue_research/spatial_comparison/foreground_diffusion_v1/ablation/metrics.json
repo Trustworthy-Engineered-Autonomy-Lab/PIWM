@@ -1,0 +1,68 @@
+{
+  "samples": 3077,
+  "ddim_steps": 40,
+  "checkpoint_epoch": 15,
+  "diagnostics": {
+    "true_residual_abs_mean": 0.012773952412070645,
+    "sampled_residual_abs_mean": 0.9999376778328306,
+    "true_residual_rms": 0.0494632483652206,
+    "sampled_residual_rms": 0.9999582769811095,
+    "sampled_true_residual_cosine": 0.0008520437044333358
+  },
+  "scales": {
+    "0.0": {
+      "full_mse": 0.001329758066803866,
+      "alpha_region_mae": 0.19427689910903548,
+      "purple_proxy_mae": 0.09271848438078217,
+      "outside_alpha_change_mae": 0.0,
+      "full_mse_improvement_pct": 0.0,
+      "alpha_region_mae_improvement_pct": 0.0,
+      "purple_proxy_mae_improvement_pct": 0.0
+    },
+    "0.05": {
+      "full_mse": 0.0013330350076095079,
+      "alpha_region_mae": 0.19606828801927143,
+      "purple_proxy_mae": 0.09434251507110397,
+      "outside_alpha_change_mae": 7.782132095582528e-05,
+      "full_mse_improvement_pct": -0.2464313537513024,
+      "alpha_region_mae_improvement_pct": -0.9220802465199697,
+      "purple_proxy_mae_improvement_pct": -1.7515716538809303
+    },
+    "0.1": {
+      "full_mse": 0.0013433469726976768,
+      "alpha_region_mae": 0.199255320364909,
+      "purple_proxy_mae": 0.09809802366535036,
+      "outside_alpha_change_mae": 0.00015412766754573958,
+      "full_mse_improvement_pct": -1.0219081375059749,
+      "alpha_region_mae_improvement_pct": -2.5625389733441497,
+      "purple_proxy_mae_improvement_pct": -5.802013827658309
+    },
+    "0.25": {
+      "full_mse": 0.00141560525288651,
+      "alpha_region_mae": 0.21274503938633396,
+      "purple_proxy_mae": 0.11535302644276488,
+      "outside_alpha_change_mae": 0.00037707212972183836,
+      "full_mse_improvement_pct": -6.45584999450176,
+      "alpha_region_mae_improvement_pct": -9.506091749453686,
+      "purple_proxy_mae_improvement_pct": -24.41211395240859
+    },
+    "0.5": {
+      "full_mse": 0.0016588418406116854,
+      "alpha_region_mae": 0.24366669097735505,
+      "purple_proxy_mae": 0.1507353174403615,
+      "outside_alpha_change_mae": 0.0007176406858298233,
+      "full_mse_improvement_pct": -24.747642599287797,
+      "alpha_region_mae_improvement_pct": -25.42236987249841,
+      "purple_proxy_mae_improvement_pct": -62.573103353708966
+    },
+    "1.0": {
+      "full_mse": 0.0024068736627717315,
+      "alpha_region_mae": 0.31512549483702484,
+      "purple_proxy_mae": 0.2122608124919243,
+      "outside_alpha_change_mae": 0.0012694554198212464,
+      "full_mse_improvement_pct": -81.00086947069718,
+      "alpha_region_mae_improvement_pct": -62.20430544352296,
+      "purple_proxy_mae_improvement_pct": -128.93041652859432
+    }
+  }
+}

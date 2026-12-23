@@ -1,0 +1,6 @@
+{"epoch": 1, "train": 0.24695234861579293, "val": 0.09404917014815616}
+{"epoch": 2, "train": 0.07542273849545417, "val": 0.059929588638356}
+{"epoch": 3, "train": 0.05289587903887871, "val": 0.04450538464812361}
+{"epoch": 4, "train": 0.039238002531001834, "val": 0.03442682848057195}
+{"epoch": 5, "train": 0.03227488566723282, "val": 0.029200923270741468}
+Finished: /blue/iruchkin/anish.mannem/spatial_comparison/diffusion_v2_pilot

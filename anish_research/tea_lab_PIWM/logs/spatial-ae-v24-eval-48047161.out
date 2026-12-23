@@ -1,0 +1,150 @@
+Validated 64/3077
+Validated 128/3077
+Validated 192/3077
+Validated 256/3077
+Validated 320/3077
+Validated 384/3077
+Validated 448/3077
+Validated 512/3077
+Validated 576/3077
+Validated 640/3077
+Validated 704/3077
+Validated 768/3077
+Validated 832/3077
+Validated 896/3077
+Validated 960/3077
+Validated 1024/3077
+Validated 1088/3077
+Validated 1152/3077
+Validated 1216/3077
+Validated 1280/3077
+Validated 1344/3077
+Validated 1408/3077
+Validated 1472/3077
+Validated 1536/3077
+Validated 1600/3077
+Validated 1664/3077
+Validated 1728/3077
+Validated 1792/3077
+Validated 1856/3077
+Validated 1920/3077
+Validated 1984/3077
+Validated 2048/3077
+Validated 2112/3077
+Validated 2176/3077
+Validated 2240/3077
+Validated 2304/3077
+Validated 2368/3077
+Validated 2432/3077
+Validated 2496/3077
+Validated 2560/3077
+Validated 2624/3077
+Validated 2688/3077
+Validated 2752/3077
+Validated 2816/3077
+Validated 2880/3077
+Validated 2944/3077
+Validated 3008/3077
+Validated 3072/3077
+Validated 3077/3077
+{
+  "validation_samples": 3077,
+  "checkpoint_epochs": {
+    "V2.3": 20,
+    "V2.4": 15
+  },
+  "notes": [
+    "GT-pose and predicted-pose reconstruction reported separately.",
+    "Purple mask is a color-derived proxy, not full lander segmentation; excludes legs.",
+    "Alpha IoU and centroid errors are proxy measures, not ground-truth geometry.",
+    "Rotation area consistency does not establish physical rotation accuracy.",
+    "All comparisons use the same validation indices."
+  ],
+  "models": {
+    "V2.3": {
+      "full_mse_gt_pose": {
+        "mean": 0.0013899873602538477,
+        "count": 3077
+      },
+      "full_mse_predicted_pose": {
+        "mean": 0.001453364357914622,
+        "count": 3077
+      },
+      "purple_foreground_mae": {
+        "mean": 0.09400588590862816,
+        "count": 2824
+      },
+      "alpha_proxy_iou": {
+        "mean": 0.27290768143305394,
+        "count": 2824
+      },
+      "alpha_vs_purple_centroid_error_normalized": {
+        "mean": 0.07480900917093734,
+        "count": 2824
+      },
+      "xy_vs_purple_centroid_error_normalized": {
+        "mean": 0.07340607277978252,
+        "count": 2824
+      },
+      "alpha_area_fraction": {
+        "mean": 0.006074028574220829,
+        "count": 3077
+      },
+      "theta_plus90_alpha_area_relative_change": {
+        "mean": 0.0050180272187932825,
+        "count": 3077
+      },
+      "theta_plus90_full_image_mae": {
+        "mean": 0.0017731062275138712,
+        "count": 3077
+      },
+      "theta_plus90_background_mae": {
+        "mean": 6.58366083945202e-11,
+        "count": 3077
+      }
+    },
+    "V2.4": {
+      "full_mse_gt_pose": {
+        "mean": 0.0013297675964402851,
+        "count": 3077
+      },
+      "full_mse_predicted_pose": {
+        "mean": 0.0013956358436622792,
+        "count": 3077
+      },
+      "purple_foreground_mae": {
+        "mean": 0.0949878178974851,
+        "count": 2824
+      },
+      "alpha_proxy_iou": {
+        "mean": 0.2722495980865834,
+        "count": 2824
+      },
+      "alpha_vs_purple_centroid_error_normalized": {
+        "mean": 0.07825977304441988,
+        "count": 2824
+      },
+      "xy_vs_purple_centroid_error_normalized": {
+        "mean": 0.07684461256895951,
+        "count": 2824
+      },
+      "alpha_area_fraction": {
+        "mean": 0.005869071605274206,
+        "count": 3077
+      },
+      "theta_plus90_alpha_area_relative_change": {
+        "mean": 0.004719106398681025,
+        "count": 3077
+      },
+      "theta_plus90_full_image_mae": {
+        "mean": 0.00166147104626401,
+        "count": 3077
+      },
+      "theta_plus90_background_mae": {
+        "mean": 6.6317570840248e-11,
+        "count": 3077
+      }
+    }
+  }
+}
+Image: /blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_4/evaluation/comparison_and_theta.png

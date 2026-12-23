@@ -1,0 +1,14 @@
+===== GPU INFORMATION =====
+name, memory.total [MiB]
+NVIDIA L4, 23034 MiB
+===== BASELINE: FULL EPOCH =====
+Model=baseline Epoch=1
+Train={'total': 0.9130032421806719, 'recon': 0.7095760217840187, 'state': 0.2034272194923298, 'vq': 0.0}
+Validation={'total': 0.4167123145587575, 'recon': 0.30117850688939596, 'state': 0.11553380834734746, 'vq': 0.0}
+Comparison training completed
+===== VQ: FULL EPOCH =====
+Model=vq Epoch=1
+Train={'total': 134.28671614793825, 'recon': 1.060524471718773, 'state': 0.5190741863593826, 'vq': 132.70711744463236}
+Validation={'total': 109.42372539223965, 'recon': 0.5680664048824056, 'state': 0.2844542411431733, 'vq': 108.57120439779227}
+Comparison training completed
+===== BENCHMARK COMPLETE =====

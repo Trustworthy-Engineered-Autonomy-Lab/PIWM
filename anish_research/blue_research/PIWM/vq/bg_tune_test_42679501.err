@@ -1,0 +1,22 @@
+Scanning hard frames:   0%|          | 0/200 [00:00<?, ?it/s]Scanning hard frames:   0%|          | 0/200 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/blue/iruchkin/anish.mannem/PIWM/vq/evaluate_background_tuning.py", line 3071, in <module>
+    main()
+    ~~~~^^
+  File "/blue/iruchkin/anish.mannem/PIWM/vq/evaluate_background_tuning.py", line 3012, in main
+    candidates = collect_hard_candidates(
+    
+    ...<7 lines>...
+    
+    )
+  File "/blue/iruchkin/anish.mannem/PIWM/vq/evaluate_background_tuning.py", line 1707, in collect_hard_candidates
+    pred_next = dynamics(
+        state_i1,
+        action_i1,
+    )
+  File "/apps/pytorch/2.8.0/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/apps/pytorch/2.8.0/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+TypeError: LunarLanderDynamicsDiscrete.forward() missing 1 required positional argument: 'a'

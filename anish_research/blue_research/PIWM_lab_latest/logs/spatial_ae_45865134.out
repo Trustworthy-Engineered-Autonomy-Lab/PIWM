@@ -1,0 +1,143 @@
+{
+  "data_root": "/blue/iruchkin/a.toshniwal/tea_lab/tea_lab/PIWM/dynamic/data/lunar/lunar_discrete/train",
+  "out": "checkpoints/spatial_ae_aadesh_45865134",
+  "epochs": 40,
+  "lr": 0.0001,
+  "batch_size": 32,
+  "workers": 4,
+  "seed": 42,
+  "max_trajectories": 5000,
+  "val_fraction": 0.1,
+  "appearance_channels": 16,
+  "state_cols": [
+    0,
+    1,
+    4
+  ],
+  "state_weight": 1.0,
+  "crop_size": 32,
+  "min_pixels": 20,
+  "near_threshold": 0.65,
+  "near_weight": 5.0,
+  "temperature": 0.02,
+  "global_weight": 1.0,
+  "rgb_weight": 0.1,
+  "mask_bce_weight": 1.0,
+  "dice_weight": 1.0,
+  "boundary_weight": 1.0,
+  "moment_weight": 0.2,
+  "save_every": 5,
+  "preview_n": 12,
+  "data_root_resolved": "/blue/iruchkin/a.toshniwal/tea_lab/tea_lab/PIWM/dynamic/data/lunar/lunar_discrete/train",
+  "discovered_trajectories": 29984,
+  "train_trajectories": 4500,
+  "validation_trajectories": 500,
+  "train_manifest_sha256": "7011ae147f1bb2b89cc553d428bc164295c8654c7f7170fd71c0fa4aed02ea88",
+  "val_manifest_sha256": "79b6bd2a741cdfcc880e2327863244b7f3af8e6f2408666b4a962ad318ede5b2",
+  "architecture": "SpatialLanderAE",
+  "appearance_shape": [
+    16,
+    6,
+    8
+  ],
+  "pose_columns": [
+    0,
+    1,
+    4
+  ],
+  "training_note": "One random frame per training trajectory per epoch; one deterministic frame per validation trajectory. Train/validation split is by trajectory.",
+  "warm_start": false,
+  "diffusion": false,
+  "background_loss": false
+}
+Device: cuda
+Spatial AE parameters: 1,465,046
+Training from scratch on Aadesh data only; no Ajitesh warm start/checkpoint.
+Epoch 0 | val loss=4.06502 IoU=0.0 x_mae=0.15293 y_mae=0.65910 theta_mae=0.20224
+Epoch 1/40 batch 100/141 loss=6.04940
+Epoch 1 | train=2.99395 val=2.27944 IoU=0.0480 x_mae=0.10870 y_mae=0.25266 theta_mae=0.19681
+Epoch 2/40 batch 100/141 loss=2.55232
+Epoch 2 | train=1.56815 val=1.26485 IoU=0.5393 x_mae=0.03673 y_mae=0.13772 theta_mae=0.20072
+Epoch 3/40 batch 100/141 loss=3.04772
+Epoch 3 | train=1.07823 val=0.88107 IoU=0.5644 x_mae=0.04884 y_mae=0.16381 theta_mae=0.24643
+Epoch 4/40 batch 100/141 loss=1.77026
+Epoch 4 | train=0.78481 val=0.75708 IoU=0.5468 x_mae=0.04822 y_mae=0.08818 theta_mae=0.19505
+Epoch 5/40 batch 100/141 loss=1.34994
+Epoch 5 | train=0.73350 val=0.73064 IoU=0.4779 x_mae=0.04384 y_mae=0.10130 theta_mae=0.20945
+Epoch 6/40 batch 100/141 loss=1.79270
+Epoch 6 | train=0.68721 val=0.67376 IoU=0.4977 x_mae=0.03219 y_mae=0.05969 theta_mae=0.18624
+Epoch 7/40 batch 100/141 loss=1.29115
+Epoch 7 | train=0.62713 val=0.61020 IoU=0.5794 x_mae=0.02545 y_mae=0.10856 theta_mae=0.20728
+Epoch 8/40 batch 100/141 loss=0.84428
+Epoch 8 | train=0.55890 val=0.56586 IoU=0.5807 x_mae=0.02342 y_mae=0.04667 theta_mae=0.24047
+Epoch 9/40 batch 100/141 loss=1.15087
+Epoch 9 | train=0.54027 val=0.51925 IoU=0.6023 x_mae=0.02392 y_mae=0.07242 theta_mae=0.19349
+Epoch 10/40 batch 100/141 loss=0.85335
+Epoch 10 | train=0.50960 val=0.50786 IoU=0.6428 x_mae=0.03125 y_mae=0.07812 theta_mae=0.21074
+Epoch 11/40 batch 100/141 loss=0.68328
+Epoch 11 | train=0.48706 val=0.50550 IoU=0.6191 x_mae=0.02499 y_mae=0.03968 theta_mae=0.20916
+Epoch 12/40 batch 100/141 loss=0.89026
+Epoch 12 | train=0.50237 val=0.47383 IoU=0.6178 x_mae=0.03356 y_mae=0.04399 theta_mae=0.18184
+Epoch 13/40 batch 100/141 loss=0.82248
+Epoch 13 | train=0.46553 val=0.48808 IoU=0.5985 x_mae=0.02490 y_mae=0.04235 theta_mae=0.18866
+Epoch 14/40 batch 100/141 loss=0.67066
+Epoch 14 | train=0.46383 val=0.47016 IoU=0.6307 x_mae=0.02989 y_mae=0.04897 theta_mae=0.20316
+Epoch 15/40 batch 100/141 loss=0.66775
+Epoch 15 | train=0.46985 val=0.46303 IoU=0.6402 x_mae=0.02324 y_mae=0.07518 theta_mae=0.18850
+Epoch 16/40 batch 100/141 loss=0.59344
+Epoch 16 | train=0.45548 val=0.46476 IoU=0.6269 x_mae=0.05139 y_mae=0.05998 theta_mae=0.19430
+Epoch 17/40 batch 100/141 loss=0.83094
+Epoch 17 | train=0.43921 val=0.43782 IoU=0.6545 x_mae=0.02488 y_mae=0.03419 theta_mae=0.18435
+Epoch 18/40 batch 100/141 loss=0.52548
+Epoch 18 | train=0.42161 val=0.44941 IoU=0.6490 x_mae=0.04059 y_mae=0.04468 theta_mae=0.19054
+Epoch 19/40 batch 100/141 loss=0.73637
+Epoch 19 | train=0.43354 val=0.44394 IoU=0.6641 x_mae=0.04602 y_mae=0.04257 theta_mae=0.19777
+Epoch 20/40 batch 100/141 loss=1.04979
+Epoch 20 | train=0.43164 val=0.43927 IoU=0.6443 x_mae=0.02091 y_mae=0.03559 theta_mae=0.18935
+Epoch 21/40 batch 100/141 loss=0.94182
+Epoch 21 | train=0.42252 val=0.43828 IoU=0.6480 x_mae=0.03076 y_mae=0.05043 theta_mae=0.18132
+Epoch 22/40 batch 100/141 loss=1.01575
+Epoch 22 | train=0.42183 val=0.43140 IoU=0.6674 x_mae=0.02383 y_mae=0.06549 theta_mae=0.19670
+Epoch 23/40 batch 100/141 loss=0.80716
+Epoch 23 | train=0.42425 val=0.42528 IoU=0.6647 x_mae=0.03536 y_mae=0.03525 theta_mae=0.18676
+Epoch 24/40 batch 100/141 loss=1.09158
+Epoch 24 | train=0.42116 val=0.43652 IoU=0.6602 x_mae=0.02695 y_mae=0.07736 theta_mae=0.19161
+Epoch 25/40 batch 100/141 loss=0.75302
+Epoch 25 | train=0.41323 val=0.43316 IoU=0.6632 x_mae=0.02371 y_mae=0.03339 theta_mae=0.19679
+Epoch 26/40 batch 100/141 loss=0.70120
+Epoch 26 | train=0.41255 val=0.41703 IoU=0.6576 x_mae=0.02877 y_mae=0.03237 theta_mae=0.18091
+Epoch 27/40 batch 100/141 loss=1.20641
+Epoch 27 | train=0.40209 val=0.41086 IoU=0.6690 x_mae=0.02416 y_mae=0.03395 theta_mae=0.18214
+Epoch 28/40 batch 100/141 loss=0.56597
+Epoch 28 | train=0.39123 val=0.41801 IoU=0.6783 x_mae=0.02363 y_mae=0.03860 theta_mae=0.19316
+Epoch 29/40 batch 100/141 loss=0.46836
+Epoch 29 | train=0.40790 val=0.40413 IoU=0.6682 x_mae=0.02240 y_mae=0.03012 theta_mae=0.18414
+Epoch 30/40 batch 100/141 loss=0.86128
+Epoch 30 | train=0.38557 val=0.40648 IoU=0.6877 x_mae=0.03517 y_mae=0.04194 theta_mae=0.18387
+Epoch 31/40 batch 100/141 loss=2.17351
+Epoch 31 | train=0.38673 val=0.40307 IoU=0.6623 x_mae=0.02177 y_mae=0.08541 theta_mae=0.18206
+Epoch 32/40 batch 100/141 loss=0.60994
+Epoch 32 | train=0.38215 val=0.41205 IoU=0.6944 x_mae=0.02805 y_mae=0.08444 theta_mae=0.18280
+Epoch 33/40 batch 100/141 loss=0.76833
+Epoch 33 | train=0.38950 val=0.40562 IoU=0.6533 x_mae=0.02775 y_mae=0.02860 theta_mae=0.18299
+Epoch 34/40 batch 100/141 loss=0.57542
+Epoch 34 | train=0.36557 val=0.40146 IoU=0.6775 x_mae=0.02618 y_mae=0.03397 theta_mae=0.19422
+Epoch 35/40 batch 100/141 loss=2.26878
+Epoch 35 | train=0.38217 val=0.39097 IoU=0.6965 x_mae=0.02501 y_mae=0.03396 theta_mae=0.18931
+Epoch 36/40 batch 100/141 loss=0.36196
+Epoch 36 | train=0.38466 val=0.38723 IoU=0.6922 x_mae=0.03423 y_mae=0.02699 theta_mae=0.19697
+Epoch 37/40 batch 100/141 loss=0.50602
+Epoch 37 | train=0.35978 val=0.38630 IoU=0.6977 x_mae=0.02309 y_mae=0.04361 theta_mae=0.18316
+Epoch 38/40 batch 100/141 loss=0.56344
+Epoch 38 | train=0.38060 val=0.37810 IoU=0.6788 x_mae=0.02458 y_mae=0.02798 theta_mae=0.18047
+Epoch 39/40 batch 100/141 loss=0.80056
+Epoch 39 | train=0.38075 val=0.37866 IoU=0.6603 x_mae=0.02909 y_mae=0.03204 theta_mae=0.17950
+Epoch 40/40 batch 100/141 loss=1.88786
+Epoch 40 | train=0.35204 val=0.37828 IoU=0.6818 x_mae=0.02563 y_mae=0.04091 theta_mae=0.18387
+
+Finished: /blue/iruchkin/anish.mannem/PIWM_lab_latest/checkpoints/spatial_ae_aadesh_45865134
+Best IoU checkpoint: /blue/iruchkin/anish.mannem/PIWM_lab_latest/checkpoints/spatial_ae_aadesh_45865134/best_iou.pt
+Summary: /blue/iruchkin/anish.mannem/PIWM_lab_latest/checkpoints/spatial_ae_aadesh_45865134/summary.json
+Finished: checkpoints/spatial_ae_aadesh_45865134
+Best checkpoint: checkpoints/spatial_ae_aadesh_45865134/best_iou.pt
+Summary: checkpoints/spatial_ae_aadesh_45865134/summary.json

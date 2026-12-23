@@ -1,0 +1,11 @@
+{
+  "checkpoint_epoch": 19,
+  "samples": 12,
+  "v1_mse_mean": 0.0011895287170773372,
+  "v2_gt_pose_mse_mean": 0.0007450432167388499,
+  "v2_pred_pose_mse_mean": 0.000789411443596085,
+  "gt_alpha_mean_mean": 0.00369811849668622,
+  "theta_minus90_mae_vs_zero_mean": 0.0003831032324039067,
+  "theta_plus90_mae_vs_zero_mean": 0.0003997288319321039,
+  "encoded_theta_abs_error_rad_mean": 0.03129867681612571
+}

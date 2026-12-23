@@ -1,0 +1,1922 @@
+[
+  {
+    "index": 8318,
+    "transform": "left",
+    "world_x": -0.128710076212883,
+    "world_y": 0.7453203797340393,
+    "world_theta": 0.2794838547706604,
+    "expected_delta_px": [
+      -19.22217575328481,
+      -0.009069265083386568
+    ],
+    "detected_delta_px": [
+      -19.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.22217575328480876,
+      0.009069265083386568
+    ]
+  },
+  {
+    "index": 8318,
+    "transform": "right",
+    "world_x": -0.128710076212883,
+    "world_y": 0.7453203797340393,
+    "world_theta": 0.2794838547706604,
+    "expected_delta_px": [
+      21.113483455846904,
+      0.00907061708455359
+    ],
+    "detected_delta_px": [
+      21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.11348345584690378,
+      -0.00907061708455359
+    ]
+  },
+  {
+    "index": 8318,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.128710076212883,
+    "world_y": 0.7453203797340393,
+    "world_theta": 0.2794838547706604,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      1.5084745762711904,
+      0.05084745762711762
+    ],
+    "delta_residual_px": [
+      1.5084745762711904,
+      0.05084745762711762
+    ],
+    "theta_estimated_rad": -1.1736300100133963,
+    "theta_error_if_plus90_deg": 173.25729160407025,
+    "theta_error_if_minus90_deg": 6.742708395929755
+  },
+  {
+    "index": 28949,
+    "transform": "left",
+    "world_x": -0.31568893790245056,
+    "world_y": 0.5215901732444763,
+    "world_theta": -0.19436639547348022,
+    "expected_delta_px": [
+      -16.38103099912412,
+      -0.010181958764448495
+    ],
+    "detected_delta_px": [
+      -16.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.3810309991241212,
+      0.010181958764448495
+    ]
+  },
+  {
+    "index": 28949,
+    "transform": "right",
+    "world_x": -0.31568893790245056,
+    "world_y": 0.5215901732444763,
+    "world_theta": -0.19436639547348022,
+    "expected_delta_px": [
+      20.408341322077668,
+      0.010182448044119496
+    ],
+    "detected_delta_px": [
+      20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.4083413220776677,
+      -0.010182448044119496
+    ]
+  },
+  {
+    "index": 28949,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.31568893790245056,
+    "world_y": 0.5215901732444763,
+    "world_theta": -0.19436639547348022,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      1.7931034482758648,
+      1.7931034482758648
+    ],
+    "delta_residual_px": [
+      1.7931034482758648,
+      1.7931034482758648
+    ],
+    "theta_estimated_rad": -1.8783940870405131,
+    "theta_error_if_plus90_deg": 173.51232069005025,
+    "theta_error_if_minus90_deg": 6.487679309949722
+  },
+  {
+    "index": 14431,
+    "transform": "left",
+    "world_x": -0.19255514442920685,
+    "world_y": 0.6776403188705444,
+    "world_theta": 0.4840623140335083,
+    "expected_delta_px": [
+      -18.349514280875432,
+      -0.009508718326763699
+    ],
+    "detected_delta_px": [
+      -18.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.34951428087543235,
+      0.009508718326763699
+    ]
+  },
+  {
+    "index": 14431,
+    "transform": "right",
+    "world_x": -0.19255514442920685,
+    "world_y": 0.6776403188705444,
+    "world_theta": 0.4840623140335083,
+    "expected_delta_px": [
+      21.06702642677321,
+      0.009509857662727939
+    ],
+    "detected_delta_px": [
+      20.999999999999993,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.0670264267732179,
+      -0.009509857662727939
+    ]
+  },
+  {
+    "index": 14431,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.19255514442920685,
+    "world_y": 0.6776403188705444,
+    "world_theta": 0.4840623140335083,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      2.644067796610166,
+      -0.7966101694915224
+    ],
+    "delta_residual_px": [
+      2.644067796610166,
+      -0.7966101694915224
+    ],
+    "theta_estimated_rad": -0.8400948089953297,
+    "theta_error_if_plus90_deg": 165.86861456173776,
+    "theta_error_if_minus90_deg": 14.13138543826226
+  },
+  {
+    "index": 23918,
+    "transform": "left",
+    "world_x": -0.02427072450518608,
+    "world_y": 0.2875268757343292,
+    "world_theta": -0.027176352217793465,
+    "expected_delta_px": [
+      -20.33346851574229,
+      -0.01008525525198678
+    ],
+    "detected_delta_px": [
+      -20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.33346851574228964,
+      0.01008525525198678
+    ]
+  },
+  {
+    "index": 23918,
+    "transform": "right",
+    "world_x": -0.02427072450518608,
+    "world_y": 0.2875268757343292,
+    "world_theta": -0.027176352217793465,
+    "expected_delta_px": [
+      20.752326052523834,
+      0.010084613428013256
+    ],
+    "detected_delta_px": [
+      21.000000000000007,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.24767394747617288,
+      -0.010084613428013256
+    ]
+  },
+  {
+    "index": 23918,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.02427072450518608,
+    "world_y": 0.2875268757343292,
+    "world_theta": -0.027176352217793465,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      -0.5,
+      1.7083333333333286
+    ],
+    "delta_residual_px": [
+      -0.5,
+      1.7083333333333286
+    ],
+    "theta_estimated_rad": -1.607411194179738,
+    "theta_error_if_plus90_deg": 179.45921291605794,
+    "theta_error_if_minus90_deg": 0.5407870839420637
+  },
+  {
+    "index": 26562,
+    "transform": "left",
+    "world_x": 0.24931097030639648,
+    "world_y": 0.7715762853622437,
+    "world_theta": -0.40674152970314026,
+    "expected_delta_px": [
+      -20.89127416205534,
+      -0.008881713545662251
+    ],
+    "detected_delta_px": [
+      -21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.10872583794466095,
+      0.008881713545662251
+    ]
+  },
+  {
+    "index": 26562,
+    "transform": "right",
+    "world_x": 0.24931097030639648,
+    "world_y": 0.7715762853622437,
+    "world_theta": -0.40674152970314026,
+    "expected_delta_px": [
+      17.59987536037127,
+      0.008883134091426825
+    ],
+    "detected_delta_px": [
+      18.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.4001246396287286,
+      -0.008883134091426825
+    ]
+  },
+  {
+    "index": 26562,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.24931097030639648,
+    "world_y": 0.7715762853622437,
+    "world_theta": -0.40674152970314026,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      -0.41379310344827047,
+      1.5862068965517224
+    ],
+    "delta_residual_px": [
+      -0.41379310344827047,
+      1.5862068965517224
+    ],
+    "theta_estimated_rad": -2.039614312871519,
+    "theta_error_if_plus90_deg": 176.4432810426715,
+    "theta_error_if_minus90_deg": 3.556718957328519
+  },
+  {
+    "index": 30284,
+    "transform": "left",
+    "world_x": 0.022983646020293236,
+    "world_y": 0.840922474861145,
+    "world_theta": 0.12616218626499176,
+    "expected_delta_px": [
+      -20.69524139628905,
+      -0.008340592457500406
+    ],
+    "detected_delta_px": [
+      -21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.3047586037109511,
+      0.008340592457500406
+    ]
+  },
+  {
+    "index": 30284,
+    "transform": "right",
+    "world_x": 0.022983646020293236,
+    "world_y": 0.840922474861145,
+    "world_theta": 0.12616218626499176,
+    "expected_delta_px": [
+      20.41055235095338,
+      0.008342158824355295
+    ],
+    "detected_delta_px": [
+      20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.41055235095338105,
+      -0.008342158824355295
+    ]
+  },
+  {
+    "index": 30284,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.022983646020293236,
+    "world_y": 0.840922474861145,
+    "world_theta": 0.12616218626499176,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      2.2931034482758577,
+      1.6724137931034484
+    ],
+    "delta_residual_px": [
+      2.2931034482758577,
+      1.6724137931034484
+    ],
+    "theta_estimated_rad": -1.5876424028231915,
+    "theta_error_if_plus90_deg": 171.8062301350948,
+    "theta_error_if_minus90_deg": 8.193769864905198
+  },
+  {
+    "index": 20046,
+    "transform": "left",
+    "world_x": -0.3849734365940094,
+    "world_y": 0.4251106083393097,
+    "world_theta": 0.5852990746498108,
+    "expected_delta_px": [
+      -15.171937661724087,
+      -0.01031095731593723
+    ],
+    "detected_delta_px": [
+      -15.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.17193766172408687,
+      0.01031095731593723
+    ]
+  },
+  {
+    "index": 20046,
+    "transform": "right",
+    "world_x": -0.3849734365940094,
+    "world_y": 0.4251106083393097,
+    "world_theta": 0.5852990746498108,
+    "expected_delta_px": [
+      19.736311697726848,
+      0.010310977888018158
+    ],
+    "detected_delta_px": [
+      20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.26368830227315243,
+      -0.010310977888018158
+    ]
+  },
+  {
+    "index": 20046,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.3849734365940094,
+    "world_y": 0.4251106083393097,
+    "world_theta": 0.5852990746498108,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      3.0961538461538467,
+      0.5961538461538467
+    ],
+    "delta_residual_px": [
+      3.0961538461538467,
+      0.5961538461538467
+    ],
+    "theta_estimated_rad": -0.86744314218273,
+    "theta_error_if_plus90_deg": 173.2359977449837,
+    "theta_error_if_minus90_deg": 6.764002255016298
+  },
+  {
+    "index": 28607,
+    "transform": "left",
+    "world_x": -0.19989871978759766,
+    "world_y": 0.9171143770217896,
+    "world_theta": -0.1060694232583046,
+    "expected_delta_px": [
+      -18.246536583284907,
+      -0.007697449369434395
+    ],
+    "detected_delta_px": [
+      -18.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.24653658328490735,
+      0.007697449369434395
+    ]
+  },
+  {
+    "index": 28607,
+    "transform": "right",
+    "world_x": -0.19989871978759766,
+    "world_y": 0.9171143770217896,
+    "world_theta": -0.1060694232583046,
+    "expected_delta_px": [
+      21.049381575043242,
+      0.0076991143111548865
+    ],
+    "detected_delta_px": [
+      20.999999999999993,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.049381575043248915,
+      -0.0076991143111548865
+    ]
+  },
+  {
+    "index": 28607,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.19989871978759766,
+    "world_y": 0.9171143770217896,
+    "world_theta": -0.1060694232583046,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.644067796610166,
+      1.8983050847457612
+    ],
+    "delta_residual_px": [
+      0.644067796610166,
+      1.8983050847457612
+    ],
+    "theta_estimated_rad": -1.6045397935181476,
+    "theta_error_if_plus90_deg": 175.8560279412948,
+    "theta_error_if_minus90_deg": 4.143972058705206
+  },
+  {
+    "index": 11577,
+    "transform": "left",
+    "world_x": -0.34957343339920044,
+    "world_y": 0.17214812338352203,
+    "world_theta": 1.422876238822937,
+    "expected_delta_px": [
+      -15.788187030281271,
+      -0.009555128017815662
+    ],
+    "detected_delta_px": [
+      -16.000000000000004,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.2118129697187321,
+      0.009555128017815662
+    ]
+  },
+  {
+    "index": 11577,
+    "transform": "right",
+    "world_x": -0.34957343339920044,
+    "world_y": 0.17214812338352203,
+    "world_theta": 1.422876238822937,
+    "expected_delta_px": [
+      20.10053455599202,
+      0.009554016048717529
+    ],
+    "detected_delta_px": [
+      20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.1005345559920201,
+      -0.009554016048717529
+    ]
+  },
+  {
+    "index": 11577,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.34957343339920044,
+    "world_y": 0.17214812338352203,
+    "world_theta": 1.422876238822937,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      1.2142857142857082,
+      0.25
+    ],
+    "delta_residual_px": [
+      1.2142857142857082,
+      0.25
+    ],
+    "theta_estimated_rad": -0.04735887568093688,
+    "theta_error_if_plus90_deg": 174.23826695300528,
+    "theta_error_if_minus90_deg": 5.761733046994712
+  },
+  {
+    "index": 11072,
+    "transform": "left",
+    "world_x": 0.13778896629810333,
+    "world_y": 0.8044487237930298,
+    "world_theta": -0.6243863701820374,
+    "expected_delta_px": [
+      -21.11498179574764,
+      -0.008631765941913727
+    ],
+    "detected_delta_px": [
+      -20.999999999999993,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.11498179574764578,
+      0.008631765941913727
+    ]
+  },
+  {
+    "index": 11072,
+    "transform": "right",
+    "world_x": 0.13778896629810333,
+    "world_y": 0.8044487237930298,
+    "world_theta": -0.6243863701820374,
+    "expected_delta_px": [
+      19.199737780103746,
+      0.008633262397648167
+    ],
+    "detected_delta_px": [
+      19.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.19973778010374588,
+      -0.008633262397648167
+    ]
+  },
+  {
+    "index": 11072,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.13778896629810333,
+    "world_y": 0.8044487237930298,
+    "world_theta": -0.6243863701820374,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      -0.5660377358490507,
+      3.3962264150943398
+    ],
+    "delta_residual_px": [
+      -0.5660377358490507,
+      3.3962264150943398
+    ],
+    "theta_estimated_rad": -2.392407042700584,
+    "theta_error_if_plus90_deg": 168.69987737280582,
+    "theta_error_if_minus90_deg": 11.300122627194172
+  },
+  {
+    "index": 6562,
+    "transform": "left",
+    "world_x": -0.48937588930130005,
+    "world_y": 0.4339512586593628,
+    "world_theta": 0.7517009973526001,
+    "expected_delta_px": [
+      -13.309497787618518,
+      -0.010308963232510848
+    ],
+    "detected_delta_px": [
+      -13.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.3094977876185183,
+      0.010308963232510848
+    ]
+  },
+  {
+    "index": 6562,
+    "transform": "right",
+    "world_x": -0.48937588930130005,
+    "world_y": 0.4339512586593628,
+    "world_theta": 0.7517009973526001,
+    "expected_delta_px": [
+      18.390908628539336,
+      0.010309027845579521
+    ],
+    "detected_delta_px": [
+      18.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.3909086285393357,
+      -0.010309027845579521
+    ]
+  },
+  {
+    "index": 6562,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.48937588930130005,
+    "world_y": 0.4339512586593628,
+    "world_theta": 0.7517009973526001,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      1.1509433962264168,
+      1.3584905660377373
+    ],
+    "delta_residual_px": [
+      1.1509433962264168,
+      1.3584905660377373
+    ],
+    "theta_estimated_rad": -0.5852322747183928,
+    "theta_error_if_plus90_deg": 166.6006339802833,
+    "theta_error_if_minus90_deg": 13.399366019716684
+  },
+  {
+    "index": 22768,
+    "transform": "left",
+    "world_x": 0.04137716442346573,
+    "world_y": 0.8592206835746765,
+    "world_theta": -0.0012971557443961501,
+    "expected_delta_px": [
+      -20.80586237256822,
+      -0.008190278159730724
+    ],
+    "detected_delta_px": [
+      -21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.19413762743177898,
+      0.008190278159730724
+    ]
+  },
+  {
+    "index": 22768,
+    "transform": "right",
+    "world_x": 0.04137716442346573,
+    "world_y": 0.8592206835746765,
+    "world_theta": -0.0012971557443961501,
+    "expected_delta_px": [
+      20.25205271166581,
+      0.008191873905566638
+    ],
+    "detected_delta_px": [
+      20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.25205271166581156,
+      -0.008191873905566638
+    ]
+  },
+  {
+    "index": 22768,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.04137716442346573,
+    "world_y": 0.8592206835746765,
+    "world_theta": -0.0012971557443961501,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.3333333333333286,
+      0.40000000000000213
+    ],
+    "delta_residual_px": [
+      0.3333333333333286,
+      0.40000000000000213
+    ],
+    "theta_estimated_rad": -1.4061804710029617,
+    "theta_error_if_plus90_deg": 170.49388467266292,
+    "theta_error_if_minus90_deg": 9.50611532733709
+  },
+  {
+    "index": 9063,
+    "transform": "left",
+    "world_x": -0.04057655483484268,
+    "world_y": 0.6941735744476318,
+    "world_theta": -0.09585283696651459,
+    "expected_delta_px": [
+      -20.19261591338359,
+      -0.009408945665697388
+    ],
+    "detected_delta_px": [
+      -20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.19261591338359096,
+      0.009408945665697388
+    ]
+  },
+  {
+    "index": 9063,
+    "transform": "right",
+    "world_x": -0.04057655483484268,
+    "world_y": 0.6941735744476318,
+    "world_theta": -0.09585283696651459,
+    "expected_delta_px": [
+      20.841067135612633,
+      0.00941014111146643
+    ],
+    "detected_delta_px": [
+      21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.1589328643873671,
+      -0.00941014111146643
+    ]
+  },
+  {
+    "index": 9063,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.04057655483484268,
+    "world_y": 0.6941735744476318,
+    "world_theta": -0.09585283696651459,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      -0.2203389830508442,
+      0.10169491525423524
+    ],
+    "delta_residual_px": [
+      -0.2203389830508442,
+      0.10169491525423524
+    ],
+    "theta_estimated_rad": -1.6280066027111337,
+    "theta_error_if_plus90_deg": 177.78594434224246,
+    "theta_error_if_minus90_deg": 2.2140556577575303
+  },
+  {
+    "index": 14443,
+    "transform": "left",
+    "world_x": -0.25606459379196167,
+    "world_y": 0.3795675039291382,
+    "world_theta": 0.6069561243057251,
+    "expected_delta_px": [
+      -17.36723410902652,
+      -0.010289221715282793
+    ],
+    "detected_delta_px": [
+      -17.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.3672341090265192,
+      0.010289221715282793
+    ]
+  },
+  {
+    "index": 14443,
+    "transform": "right",
+    "world_x": -0.25606459379196167,
+    "world_y": 0.3795675039291382,
+    "world_theta": 0.6069561243057251,
+    "expected_delta_px": [
+      20.816368877447474,
+      0.010289017199134776
+    ],
+    "detected_delta_px": [
+      20.999999999999993,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.18363112255251934,
+      -0.010289017199134776
+    ]
+  },
+  {
+    "index": 14443,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.25606459379196167,
+    "world_y": 0.3795675039291382,
+    "world_theta": 0.6069561243057251,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.4807692307692335,
+      2.173076923076927
+    ],
+    "delta_residual_px": [
+      0.4807692307692335,
+      2.173076923076927
+    ],
+    "theta_estimated_rad": -0.887605878077226,
+    "theta_error_if_plus90_deg": 175.63209495716438,
+    "theta_error_if_minus90_deg": 4.367905042835628
+  },
+  {
+    "index": 28039,
+    "transform": "left",
+    "world_x": 0.3790837228298187,
+    "world_y": 0.39877524971961975,
+    "world_theta": -0.6923967599868774,
+    "expected_delta_px": [
+      -19.889634408142555,
+      -0.010304645039170168
+    ],
+    "detected_delta_px": [
+      -20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.11036559185744466,
+      0.010304645039170168
+    ]
+  },
+  {
+    "index": 28039,
+    "transform": "right",
+    "world_x": 0.3790837228298187,
+    "world_y": 0.39877524971961975,
+    "world_theta": -0.6923967599868774,
+    "expected_delta_px": [
+      15.422528798606066,
+      0.010304533024061868
+    ],
+    "detected_delta_px": [
+      15.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.4225287986060664,
+      -0.010304533024061868
+    ]
+  },
+  {
+    "index": 28039,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.3790837228298187,
+    "world_y": 0.39877524971961975,
+    "world_theta": -0.6923967599868774,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      -0.7999999999999972,
+      3.3999999999999986
+    ],
+    "delta_residual_px": [
+      -0.7999999999999972,
+      3.3999999999999986
+    ],
+    "theta_estimated_rad": -2.4865156539842164,
+    "theta_error_if_plus90_deg": 167.20455942927333,
+    "theta_error_if_minus90_deg": 12.79544057072665
+  },
+  {
+    "index": 28513,
+    "transform": "left",
+    "world_x": 0.5312529802322388,
+    "world_y": 0.8434836268424988,
+    "world_theta": -0.6339946389198303,
+    "expected_delta_px": [
+      -17.87963129333393,
+      -0.008322371321654032
+    ],
+    "detected_delta_px": [
+      -18.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.12036870666607058,
+      0.008322371321654032
+    ]
+  },
+  {
+    "index": 28513,
+    "transform": "right",
+    "world_x": 0.5312529802322388,
+    "world_y": 0.8434836268424988,
+    "world_theta": -0.6339946389198303,
+    "expected_delta_px": [
+      12.702627868504578,
+      0.00832394147863269
+    ],
+    "detected_delta_px": [
+      13.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.29737213149542185,
+      -0.00832394147863269
+    ]
+  },
+  {
+    "index": 28513,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.5312529802322388,
+    "world_y": 0.8434836268424988,
+    "world_theta": -0.6339946389198303,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      1.7368421052631646,
+      0.24561403508771917
+    ],
+    "delta_residual_px": [
+      1.7368421052631646,
+      0.24561403508771917
+    ],
+    "theta_estimated_rad": -2.4148271804889916,
+    "theta_error_if_plus90_deg": 167.96581134853133,
+    "theta_error_if_minus90_deg": 12.034188651468675
+  },
+  {
+    "index": 10603,
+    "transform": "left",
+    "world_x": -0.2582698464393616,
+    "world_y": 0.8181120753288269,
+    "world_theta": -0.6464783549308777,
+    "expected_delta_px": [
+      -17.34140672821649,
+      -0.008522464224757442
+    ],
+    "detected_delta_px": [
+      -17.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.34140672821649076,
+      0.008522464224757442
+    ]
+  },
+  {
+    "index": 10603,
+    "transform": "right",
+    "world_x": -0.2582698464393616,
+    "world_y": 0.8181120753288269,
+    "world_theta": -0.6464783549308777,
+    "expected_delta_px": [
+      20.80751299615943,
+      0.008523989072568128
+    ],
+    "detected_delta_px": [
+      21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.1924870038405686,
+      -0.008523989072568128
+    ]
+  },
+  {
+    "index": 10603,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.2582698464393616,
+    "world_y": 0.8181120753288269,
+    "world_theta": -0.6464783549308777,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.3333333333333357,
+      3.4035087719298254
+    ],
+    "delta_residual_px": [
+      0.3333333333333357,
+      3.4035087719298254
+    ],
+    "theta_estimated_rad": -2.1815482670524995,
+    "theta_error_if_plus90_deg": 177.95302722208712,
+    "theta_error_if_minus90_deg": 2.046972777912899
+  },
+  {
+    "index": 28221,
+    "transform": "left",
+    "world_x": 0.08967743068933487,
+    "world_y": 0.7802576422691345,
+    "world_theta": -0.3670696020126343,
+    "expected_delta_px": [
+      -21.018024453420793,
+      -0.008816357006423914
+    ],
+    "detected_delta_px": [
+      -20.999999999999993,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.018024453420800057,
+      0.008816357006423914
+    ]
+  },
+  {
+    "index": 28221,
+    "transform": "right",
+    "world_x": 0.08967743068933487,
+    "world_y": 0.7802576422691345,
+    "world_theta": -0.3670696020126343,
+    "expected_delta_px": [
+      19.770197535355166,
+      0.008817798987013958
+    ],
+    "detected_delta_px": [
+      20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.229802464644834,
+      -0.008817798987013958
+    ]
+  },
+  {
+    "index": 28221,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.08967743068933487,
+    "world_y": 0.7802576422691345,
+    "world_theta": -0.3670696020126343,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.16949152542373724,
+      1.881355932203391
+    ],
+    "delta_residual_px": [
+      0.16949152542373724,
+      1.881355932203391
+    ],
+    "theta_estimated_rad": -2.050192447528441,
+    "theta_error_if_plus90_deg": 173.5641645498946,
+    "theta_error_if_minus90_deg": 6.435835450105382
+  },
+  {
+    "index": 22862,
+    "transform": "left",
+    "world_x": 0.3026147782802582,
+    "world_y": 0.4618813991546631,
+    "world_theta": 0.016263211145997047,
+    "expected_delta_px": [
+      -20.57217938653575,
+      -0.01029004634548869
+    ],
+    "detected_delta_px": [
+      -21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.4278206134642488,
+      0.01029004634548869
+    ]
+  },
+  {
+    "index": 22862,
+    "transform": "right",
+    "world_x": 0.3026147782802582,
+    "world_y": 0.4618813991546631,
+    "world_theta": 0.016263211145997047,
+    "expected_delta_px": [
+      16.738619733685624,
+      0.010290246067725661
+    ],
+    "detected_delta_px": [
+      17.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.26138026631437583,
+      -0.010290246067725661
+    ]
+  },
+  {
+    "index": 22862,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.3026147782802582,
+    "world_y": 0.4618813991546631,
+    "world_theta": 0.016263211145997047,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.2181818181818187,
+      -1.163636363636364
+    ],
+    "delta_residual_px": [
+      0.2181818181818187,
+      -1.163636363636364
+    ],
+    "theta_estimated_rad": -1.5563681885044218,
+    "theta_error_if_plus90_deg": 179.89485807027955,
+    "theta_error_if_minus90_deg": 0.1051419297204488
+  },
+  {
+    "index": 26522,
+    "transform": "left",
+    "world_x": -0.3299737572669983,
+    "world_y": 0.20420916378498077,
+    "world_theta": -0.19646863639354706,
+    "expected_delta_px": [
+      -16.128728893586512,
+      -0.009730475640878922
+    ],
+    "detected_delta_px": [
+      -16.000000000000004,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.12872889358650852,
+      0.009730475640878922
+    ]
+  },
+  {
+    "index": 26522,
+    "transform": "right",
+    "world_x": -0.3299737572669983,
+    "world_y": 0.20420916378498077,
+    "world_theta": -0.19646863639354706,
+    "expected_delta_px": [
+      20.28268181764153,
+      0.009729483160711538
+    ],
+    "detected_delta_px": [
+      20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.28268181764153155,
+      -0.009729483160711538
+    ]
+  },
+  {
+    "index": 26522,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.3299737572669983,
+    "world_y": 0.20420916378498077,
+    "world_theta": -0.19646863639354706,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      2.125,
+      -0.7678571428571388
+    ],
+    "delta_residual_px": [
+      2.125,
+      -0.7678571428571388
+    ],
+    "theta_estimated_rad": -1.7064325279594283,
+    "theta_error_if_plus90_deg": 176.5145582038745,
+    "theta_error_if_minus90_deg": 3.4854417961255075
+  },
+  {
+    "index": 1203,
+    "transform": "left",
+    "world_x": -0.25902047753334045,
+    "world_y": 0.5744526982307434,
+    "world_theta": 0.10693790763616562,
+    "expected_delta_px": [
+      -17.323935073274725,
+      -0.010014090666352615
+    ],
+    "detected_delta_px": [
+      -16.999999999999996,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.32393507327472904,
+      0.010014090666352615
+    ]
+  },
+  {
+    "index": 1203,
+    "transform": "right",
+    "world_x": -0.25902047753334045,
+    "world_y": 0.5744526982307434,
+    "world_theta": 0.10693790763616562,
+    "expected_delta_px": [
+      20.801462394527775,
+      0.010014820551326409
+    ],
+    "detected_delta_px": [
+      21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.1985376054722252,
+      -0.010014820551326409
+    ]
+  },
+  {
+    "index": 1203,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.25902047753334045,
+    "world_y": 0.5744526982307434,
+    "world_theta": 0.10693790763616562,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      -0.3684210526315752,
+      0.3859649122806985
+    ],
+    "delta_residual_px": [
+      -0.3684210526315752,
+      0.3859649122806985
+    ],
+    "theta_estimated_rad": -1.4038702468293356,
+    "theta_error_if_plus90_deg": 176.5629309048222,
+    "theta_error_if_minus90_deg": 3.437069095177822
+  },
+  {
+    "index": 10809,
+    "transform": "left",
+    "world_x": 0.08730554580688477,
+    "world_y": 0.8755236864089966,
+    "world_theta": 0.17310719192028046,
+    "expected_delta_px": [
+      -21.010683765411386,
+      -0.008054299614691729
+    ],
+    "detected_delta_px": [
+      -20.999999999999993,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.010683765411393153,
+      0.008054299614691729
+    ]
+  },
+  {
+    "index": 10809,
+    "transform": "right",
+    "world_x": 0.08730554580688477,
+    "world_y": 0.8755236864089966,
+    "world_theta": 0.17310719192028046,
+    "expected_delta_px": [
+      19.794668942728777,
+      0.008055918409954899
+    ],
+    "detected_delta_px": [
+      20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.20533105727122347,
+      -0.008055918409954899
+    ]
+  },
+  {
+    "index": 10809,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.08730554580688477,
+    "world_y": 0.8755236864089966,
+    "world_theta": 0.17310719192028046,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.9661016949152526,
+      0.3728813559322042
+    ],
+    "delta_residual_px": [
+      0.9661016949152526,
+      0.3728813559322042
+    ],
+    "theta_estimated_rad": -1.3625126424165528,
+    "theta_error_if_plus90_deg": 177.98453544407917,
+    "theta_error_if_minus90_deg": 2.0154645559208118
+  },
+  {
+    "index": 15997,
+    "transform": "left",
+    "world_x": 0.6413871645927429,
+    "world_y": 0.9042583703994751,
+    "world_theta": -0.9194092750549316,
+    "expected_delta_px": [
+      -16.068325078182596,
+      -0.007812940868447527
+    ],
+    "detected_delta_px": [
+      -16.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.06832507818259614,
+      0.007812940868447527
+    ]
+  },
+  {
+    "index": 15997,
+    "transform": "right",
+    "world_x": 0.6413871645927429,
+    "world_y": 0.9042583703994751,
+    "world_theta": -0.9194092750549316,
+    "expected_delta_px": [
+      10.805490373087949,
+      0.007814593019190852
+    ],
+    "detected_delta_px": [
+      11.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.1945096269120512,
+      -0.007814593019190852
+    ]
+  },
+  {
+    "index": 15997,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.6413871645927429,
+    "world_y": 0.9042583703994751,
+    "world_theta": -0.9194092750549316,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.7959183673469425,
+      3.836734693877549
+    ],
+    "delta_residual_px": [
+      0.7959183673469425,
+      3.836734693877549
+    ],
+    "theta_estimated_rad": -2.6430110114142864,
+    "theta_error_if_plus90_deg": 171.2448949451886,
+    "theta_error_if_minus90_deg": 8.755105054811438
+  },
+  {
+    "index": 26751,
+    "transform": "left",
+    "world_x": -0.4460373818874359,
+    "world_y": 0.23244768381118774,
+    "world_theta": 0.9706816673278809,
+    "expected_delta_px": [
+      -14.07881381212853,
+      -0.009868216707360489
+    ],
+    "detected_delta_px": [
+      -13.999999999999996,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.07881381212853356,
+      0.009868216707360489
+    ]
+  },
+  {
+    "index": 26751,
+    "transform": "right",
+    "world_x": -0.4460373818874359,
+    "world_y": 0.23244768381118774,
+    "world_theta": 0.9706816673278809,
+    "expected_delta_px": [
+      18.988906702796328,
+      0.009867337549970046
+    ],
+    "detected_delta_px": [
+      19.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.011093297203672137,
+      -0.009867337549970046
+    ]
+  },
+  {
+    "index": 26751,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.4460373818874359,
+    "world_y": 0.23244768381118774,
+    "world_theta": 0.9706816673278809,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      1.8958333333333357,
+      1.9791666666666643
+    ],
+    "delta_residual_px": [
+      1.8958333333333357,
+      1.9791666666666643
+    ],
+    "theta_estimated_rad": -0.5343230225574986,
+    "theta_error_if_plus90_deg": 176.23041687782757,
+    "theta_error_if_minus90_deg": 3.7695831221724583
+  },
+  {
+    "index": 9880,
+    "transform": "left",
+    "world_x": 0.004935932345688343,
+    "world_y": 0.6371516585350037,
+    "world_theta": -0.12094219774007797,
+    "expected_delta_px": [
+      -20.56945918372716,
+      -0.009733744630509022
+    ],
+    "detected_delta_px": [
+      -21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.43054081627283836,
+      0.009733744630509022
+    ]
+  },
+  {
+    "index": 9880,
+    "transform": "right",
+    "world_x": 0.004935932345688343,
+    "world_y": 0.6371516585350037,
+    "world_theta": -0.12094219774007797,
+    "expected_delta_px": [
+      20.55341898149247,
+      0.009734733899833259
+    ],
+    "detected_delta_px": [
+      20.999999999999993,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.44658101850752274,
+      -0.009734733899833259
+    ]
+  },
+  {
+    "index": 9880,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.004935932345688343,
+    "world_y": 0.6371516585350037,
+    "world_theta": -0.12094219774007797,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      1.7586206896551673,
+      1.5862068965517224
+    ],
+    "delta_residual_px": [
+      1.7586206896551673,
+      1.5862068965517224
+    ],
+    "theta_estimated_rad": -1.7638346474341642,
+    "theta_error_if_plus90_deg": 175.86919643861995,
+    "theta_error_if_minus90_deg": 4.1308035613800556
+  },
+  {
+    "index": 4054,
+    "transform": "left",
+    "world_x": -0.2873544692993164,
+    "world_y": 0.25888267159461975,
+    "world_theta": 0.400094598531723,
+    "expected_delta_px": [
+      -16.85243645795184,
+      -0.009980933408847648
+    ],
+    "detected_delta_px": [
+      -17.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.1475635420481609,
+      0.009980933408847648
+    ]
+  },
+  {
+    "index": 4054,
+    "transform": "right",
+    "world_x": -0.2873544692993164,
+    "world_y": 0.25888267159461975,
+    "world_theta": 0.400094598531723,
+    "expected_delta_px": [
+      20.62066522573265,
+      0.009980165560186549
+    ],
+    "detected_delta_px": [
+      20.999999999999993,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.37933477426734186,
+      -0.009980165560186549
+    ]
+  },
+  {
+    "index": 4054,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.2873544692993164,
+    "world_y": 0.25888267159461975,
+    "world_theta": 0.400094598531723,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      2.4107142857142847,
+      -0.4107142857142847
+    ],
+    "delta_residual_px": [
+      2.4107142857142847,
+      -0.4107142857142847
+    ],
+    "theta_estimated_rad": -1.0707900645501511,
+    "theta_error_if_plus90_deg": 174.27548334511343,
+    "theta_error_if_minus90_deg": 5.7245166548865605
+  },
+  {
+    "index": 13605,
+    "transform": "left",
+    "world_x": -0.04478054121136665,
+    "world_y": 0.6420872211456299,
+    "world_theta": 0.4089832901954651,
+    "expected_delta_px": [
+      -20.152563356761476,
+      -0.009707945413410357
+    ],
+    "detected_delta_px": [
+      -20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.15256335676147614,
+      0.009707945413410357
+    ]
+  },
+  {
+    "index": 13605,
+    "transform": "right",
+    "world_x": -0.04478054121136665,
+    "world_y": 0.6420872211456299,
+    "world_theta": 0.4089832901954651,
+    "expected_delta_px": [
+      20.863109047348033,
+      0.009708953872227255
+    ],
+    "detected_delta_px": [
+      21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.13689095265196727,
+      -0.009708953872227255
+    ]
+  },
+  {
+    "index": 13605,
+    "transform": "rotate_clockwise_90",
+    "world_x": -0.04478054121136665,
+    "world_y": 0.6420872211456299,
+    "world_theta": 0.4089832901954651,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.3454545454545439,
+      1.654545454545456
+    ],
+    "delta_residual_px": [
+      0.3454545454545439,
+      1.654545454545456
+    ],
+    "theta_estimated_rad": -1.1296060467805678,
+    "theta_error_if_plus90_deg": 178.15467541255828,
+    "theta_error_if_minus90_deg": 1.8453245874417028
+  },
+  {
+    "index": 10838,
+    "transform": "left",
+    "world_x": 0.11903552711009979,
+    "world_y": 0.07557672262191772,
+    "world_theta": 0.12450523674488068,
+    "expected_delta_px": [
+      -21.08930278435838,
+      -0.008916370598498702
+    ],
+    "detected_delta_px": [
+      -21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.0893027843583809,
+      0.008916370598498702
+    ]
+  },
+  {
+    "index": 10838,
+    "transform": "right",
+    "world_x": 0.11903552711009979,
+    "world_y": 0.07557672262191772,
+    "world_theta": 0.12450523674488068,
+    "expected_delta_px": [
+      19.443849459689446,
+      0.008914961421311318
+    ],
+    "detected_delta_px": [
+      19.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.4438494596894458,
+      -0.008914961421311318
+    ]
+  },
+  {
+    "index": 10838,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.11903552711009979,
+    "world_y": 0.07557672262191772,
+    "world_theta": 0.12450523674488068,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      1.5925925925925952,
+      -0.5925925925925952
+    ],
+    "delta_residual_px": [
+      1.5925925925925952,
+      -0.5925925925925952
+    ],
+    "theta_estimated_rad": -1.3590104415821929,
+    "theta_error_if_plus90_deg": 174.99918720962876,
+    "theta_error_if_minus90_deg": 5.0008127903712465
+  },
+  {
+    "index": 25720,
+    "transform": "left",
+    "world_x": 0.3411235809326172,
+    "world_y": 0.5864046216011047,
+    "world_theta": -0.5140587091445923,
+    "expected_delta_px": [
+      -20.257688356196482,
+      -0.009968668179347162
+    ],
+    "detected_delta_px": [
+      -20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.257688356196482,
+      0.009968668179347162
+    ]
+  },
+  {
+    "index": 25720,
+    "transform": "right",
+    "world_x": 0.3411235809326172,
+    "world_y": 0.5864046216011047,
+    "world_theta": -0.5140587091445923,
+    "expected_delta_px": [
+      16.08038587955427,
+      0.009969448357807664
+    ],
+    "detected_delta_px": [
+      16.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.0803858795542709,
+      -0.009969448357807664
+    ]
+  },
+  {
+    "index": 25720,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.3411235809326172,
+    "world_y": 0.5864046216011047,
+    "world_theta": -0.5140587091445923,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.3653846153846274,
+      3.0576923076923066
+    ],
+    "delta_residual_px": [
+      0.3653846153846274,
+      3.0576923076923066
+    ],
+    "theta_estimated_rad": -2.198043001447169,
+    "theta_error_if_plus90_deg": 173.51480728473763,
+    "theta_error_if_minus90_deg": 6.485192715262397
+  },
+  {
+    "index": 8249,
+    "transform": "left",
+    "world_x": 0.5042060017585754,
+    "world_y": 0.6600896716117859,
+    "world_theta": -0.29645705223083496,
+    "expected_delta_px": [
+      -18.290185477239774,
+      -0.009612332954077374
+    ],
+    "detected_delta_px": [
+      -18.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.29018547723977406,
+      0.009612332954077374
+    ]
+  },
+  {
+    "index": 8249,
+    "transform": "right",
+    "world_x": 0.5042060017585754,
+    "world_y": 0.6600896716117859,
+    "world_theta": -0.29645705223083496,
+    "expected_delta_px": [
+      13.186660406748302,
+      0.009613407743458424
+    ],
+    "detected_delta_px": [
+      13.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.18666040674830242,
+      -0.009613407743458424
+    ]
+  },
+  {
+    "index": 8249,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.5042060017585754,
+    "world_y": 0.6600896716117859,
+    "world_theta": -0.29645705223083496,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.10526315789472562,
+      1.4385964912280684
+    ],
+    "delta_residual_px": [
+      0.10526315789472562,
+      1.4385964912280684
+    ],
+    "theta_estimated_rad": -1.9243273621925063,
+    "theta_error_if_plus90_deg": 176.7299016445431,
+    "theta_error_if_minus90_deg": 3.2700983554568888
+  },
+  {
+    "index": 18093,
+    "transform": "left",
+    "world_x": 0.1574687957763672,
+    "world_y": 0.7873777151107788,
+    "world_theta": -0.19178414344787598,
+    "expected_delta_px": [
+      -21.120950403389855,
+      -0.008763003736088848
+    ],
+    "detected_delta_px": [
+      -21.000000000000007,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.1209504033898483,
+      0.008763003736088848
+    ]
+  },
+  {
+    "index": 18093,
+    "transform": "right",
+    "world_x": 0.1574687957763672,
+    "world_y": 0.7873777151107788,
+    "world_theta": -0.19178414344787598,
+    "expected_delta_px": [
+      18.943754081398723,
+      0.008764462354143632
+    ],
+    "detected_delta_px": [
+      19.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.05624591860127737,
+      -0.008764462354143632
+    ]
+  },
+  {
+    "index": 18093,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.1574687957763672,
+    "world_y": 0.7873777151107788,
+    "world_theta": -0.19178414344787598,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      0.1833333333333229,
+      1.4499999999999993
+    ],
+    "delta_residual_px": [
+      0.1833333333333229,
+      1.4499999999999993
+    ],
+    "theta_estimated_rad": -1.7367137420999659,
+    "theta_error_if_plus90_deg": 178.5179456476049,
+    "theta_error_if_minus90_deg": 1.4820543523950918
+  },
+  {
+    "index": 5636,
+    "transform": "left",
+    "world_x": 0.071833036839962,
+    "world_y": 0.6780694723129272,
+    "world_theta": 0.16502974927425385,
+    "expected_delta_px": [
+      -20.952127017718496,
+      -0.009507180017436667
+    ],
+    "detected_delta_px": [
+      -21.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      -0.04787298228150405,
+      0.009507180017436667
+    ]
+  },
+  {
+    "index": 5636,
+    "transform": "right",
+    "world_x": 0.071833036839962,
+    "world_y": 0.6780694723129272,
+    "world_theta": 0.16502974927425385,
+    "expected_delta_px": [
+      19.961004336240748,
+      0.009508320260927405
+    ],
+    "detected_delta_px": [
+      20.0,
+      0.0
+    ],
+    "delta_residual_px": [
+      0.0389956637592519,
+      -0.009508320260927405
+    ]
+  },
+  {
+    "index": 5636,
+    "transform": "rotate_clockwise_90",
+    "world_x": 0.071833036839962,
+    "world_y": 0.6780694723129272,
+    "world_theta": 0.16502974927425385,
+    "expected_delta_px": [
+      0.0,
+      0.0
+    ],
+    "detected_delta_px": [
+      1.5789473684210549,
+      -0.21052631578947256
+    ],
+    "delta_residual_px": [
+      1.5789473684210549,
+      -0.21052631578947256
+    ],
+    "theta_estimated_rad": -1.3590975037384108,
+    "theta_error_if_plus90_deg": 177.32605903849347,
+    "theta_error_if_minus90_deg": 2.6739409615065326
+  }
+]

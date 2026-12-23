@@ -1,0 +1,52 @@
+Device: cuda
+Loaded original dataset split: /blue/iruchkin/anish.mannem/spatial_comparison/recovery/split_indices.npz
+Training samples: 27699 | Validation samples: 3077
+Resuming from epoch 7; next epoch=8; best validation loss=0.136608
+Model=baseline Epoch=8
+Train={'total': 0.13067897530700623, 'recon': 0.11129264109977949, 'state': 0.019386334128666683, 'vq': 0.0}
+Validation={'total': 0.1259011142016387, 'recon': 0.10842852166111995, 'state': 0.01747259256488386, 'vq': 0.0}
+New best checkpoint: epoch=8, loss=0.125901
+Model=baseline Epoch=9
+Train={'total': 0.12197000173711102, 'recon': 0.10492544974351024, 'state': 0.01704455197547799, 'vq': 0.0}
+Validation={'total': 0.12709974163164361, 'recon': 0.11107048158874983, 'state': 0.016029260148677754, 'vq': 0.0}
+Model=baseline Epoch=10
+Train={'total': 0.11474082536158603, 'recon': 0.09982201158908942, 'state': 0.014918813775430206, 'vq': 0.0}
+Validation={'total': 0.11340927908201283, 'recon': 0.10017699855060441, 'state': 0.013232280608703349, 'vq': 0.0}
+New best checkpoint: epoch=10, loss=0.113409
+Model=baseline Epoch=11
+Train={'total': 0.10921890456248949, 'recon': 0.09559537273928802, 'state': 0.013623531808003892, 'vq': 0.0}
+Validation={'total': 0.12058408541903311, 'recon': 0.10407380018774318, 'state': 0.016510284880492783, 'vq': 0.0}
+Model=baseline Epoch=12
+Train={'total': 0.1043837612063847, 'recon': 0.09235302925184102, 'state': 0.01203073206213718, 'vq': 0.0}
+Validation={'total': 0.11547722646873959, 'recon': 0.10156410569818446, 'state': 0.013913121034788027, 'vq': 0.0}
+Model=baseline Epoch=13
+Train={'total': 0.10056076230744669, 'recon': 0.08951218897540877, 'state': 0.011048573194662877, 'vq': 0.0}
+Validation={'total': 0.11093314285978777, 'recon': 0.10022826523780048, 'state': 0.010704877347312201, 'vq': 0.0}
+New best checkpoint: epoch=13, loss=0.110933
+Model=baseline Epoch=14
+Train={'total': 0.09662646428732379, 'recon': 0.08660576257483099, 'state': 0.010020701733204539, 'vq': 0.0}
+Validation={'total': 0.10489278340207937, 'recon': 0.09373241065382996, 'state': 0.011160372588892464, 'vq': 0.0}
+New best checkpoint: epoch=14, loss=0.104893
+Model=baseline Epoch=15
+Train={'total': 0.0935121834785948, 'recon': 0.08431794476852748, 'state': 0.009194238640972123, 'vq': 0.0}
+Validation={'total': 0.10839227174139658, 'recon': 0.09822744233512554, 'state': 0.010164829305935194, 'vq': 0.0}
+Model=baseline Epoch=16
+Train={'total': 0.09070312518973037, 'recon': 0.08205866255034239, 'state': 0.008644462646549682, 'vq': 0.0}
+Validation={'total': 0.10114882997066742, 'recon': 0.09270052247894713, 'state': 0.008448307670523928, 'vq': 0.0}
+New best checkpoint: epoch=16, loss=0.101149
+Model=baseline Epoch=17
+Train={'total': 0.08845643146407575, 'recon': 0.08043684856692111, 'state': 0.00801958290872094, 'vq': 0.0}
+Validation={'total': 0.0924373387341225, 'recon': 0.0846150619355277, 'state': 0.007822276749864564, 'vq': 0.0}
+New best checkpoint: epoch=17, loss=0.092437
+Model=baseline Epoch=18
+Train={'total': 0.08691300089192341, 'recon': 0.07918884871059723, 'state': 0.007724152197902311, 'vq': 0.0}
+Validation={'total': 0.09460711277244073, 'recon': 0.08626767782555565, 'state': 0.008339435039351455, 'vq': 0.0}
+Model=baseline Epoch=19
+Train={'total': 0.08427732833994847, 'recon': 0.07716059696239023, 'state': 0.007116731348003645, 'vq': 0.0}
+Validation={'total': 0.09143332428055845, 'recon': 0.08353550416145923, 'state': 0.00789782007248769, 'vq': 0.0}
+New best checkpoint: epoch=19, loss=0.091433
+Model=baseline Epoch=20
+Train={'total': 0.08240464391747193, 'recon': 0.07553234077187676, 'state': 0.006872303160784347, 'vq': 0.0}
+Validation={'total': 0.09007011423705265, 'recon': 0.0830746120690021, 'state': 0.006995502022011184, 'vq': 0.0}
+New best checkpoint: epoch=20, loss=0.090070
+Comparison training completed

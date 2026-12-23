@@ -1,0 +1,29 @@
+{
+  "notes": "Swap keeps GT pose fixed; background is allowed to change but not retrained. Composite-minus-background changes do not imply sprite geometry changes.",
+  "models": {
+    "V2.3": {
+      "samples": 512,
+      "baseline_mse": 0.0013699891860596836,
+      "swap_full_mae": 0.05589430732652545,
+      "swap_bg_mae": 0.05710399150848389,
+      "swap_alpha_mae": 0.0,
+      "swap_composite_minus_bg_mae": 0.0012096841128368396,
+      "zero_full_mae": 0.1843772130087018,
+      "zero_bg_mae": 0.1855180636048317,
+      "zero_alpha_mae": 0.0,
+      "zero_composite_minus_bg_mae": 0.0011408531390770804
+    },
+    "V2.4": {
+      "samples": 512,
+      "baseline_mse": 0.0013096027978463098,
+      "swap_full_mae": 0.055940888123586774,
+      "swap_bg_mae": 0.05710399150848389,
+      "swap_alpha_mae": 0.0,
+      "swap_composite_minus_bg_mae": 0.0011631028828560375,
+      "zero_full_mae": 0.184420483186841,
+      "zero_bg_mae": 0.18551806453615427,
+      "zero_alpha_mae": 0.0,
+      "zero_composite_minus_bg_mae": 0.0010975803670589812
+    }
+  }
+}

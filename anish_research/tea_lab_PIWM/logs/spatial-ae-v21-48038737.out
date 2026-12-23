@@ -1,0 +1,23 @@
+Smoke test OK: images=(2, 3, 96, 128), alpha=(2, 1, 96, 128), 90deg_image_mae=0.002098
+Epoch 01/20 train=0.389872 val=0.382771
+Epoch 02/20 train=0.377854 val=0.373607
+Epoch 03/20 train=0.369588 val=0.365981
+Epoch 04/20 train=0.362030 val=0.359860
+Epoch 05/20 train=0.355419 val=0.352773
+Epoch 06/20 train=0.349747 val=0.347815
+Epoch 07/20 train=0.344952 val=0.343217
+Epoch 08/20 train=0.340659 val=0.339618
+Epoch 09/20 train=0.336780 val=0.335615
+Epoch 10/20 train=0.333520 val=0.332662
+Epoch 11/20 train=0.330633 val=0.330274
+Epoch 12/20 train=0.328468 val=0.328649
+Epoch 13/20 train=0.326185 val=0.325890
+Epoch 14/20 train=0.324230 val=0.323778
+Epoch 15/20 train=0.322364 val=0.322363
+Epoch 16/20 train=0.320600 val=0.320723
+Epoch 17/20 train=0.318977 val=0.320208
+Epoch 18/20 train=0.317452 val=0.317789
+Epoch 19/20 train=0.315997 val=0.316442
+Epoch 20/20 train=0.314655 val=0.314678
+Finished. Best val=0.314678. Checkpoint: /blue/iruchkin/anish.mannem/spatial_comparison/spatial_ae_v2_1/v2_1_best.pt
+Evaluate visual quality, theta interventions, and full validation before claiming improvement.

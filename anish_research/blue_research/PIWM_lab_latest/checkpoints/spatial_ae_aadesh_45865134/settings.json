@@ -1,0 +1,52 @@
+{
+  "data_root": "/blue/iruchkin/a.toshniwal/tea_lab/tea_lab/PIWM/dynamic/data/lunar/lunar_discrete/train",
+  "out": "checkpoints/spatial_ae_aadesh_45865134",
+  "epochs": 40,
+  "lr": 0.0001,
+  "batch_size": 32,
+  "workers": 4,
+  "seed": 42,
+  "max_trajectories": 5000,
+  "val_fraction": 0.1,
+  "appearance_channels": 16,
+  "state_cols": [
+    0,
+    1,
+    4
+  ],
+  "state_weight": 1.0,
+  "crop_size": 32,
+  "min_pixels": 20,
+  "near_threshold": 0.65,
+  "near_weight": 5.0,
+  "temperature": 0.02,
+  "global_weight": 1.0,
+  "rgb_weight": 0.1,
+  "mask_bce_weight": 1.0,
+  "dice_weight": 1.0,
+  "boundary_weight": 1.0,
+  "moment_weight": 0.2,
+  "save_every": 5,
+  "preview_n": 12,
+  "data_root_resolved": "/blue/iruchkin/a.toshniwal/tea_lab/tea_lab/PIWM/dynamic/data/lunar/lunar_discrete/train",
+  "discovered_trajectories": 29984,
+  "train_trajectories": 4500,
+  "validation_trajectories": 500,
+  "train_manifest_sha256": "7011ae147f1bb2b89cc553d428bc164295c8654c7f7170fd71c0fa4aed02ea88",
+  "val_manifest_sha256": "79b6bd2a741cdfcc880e2327863244b7f3af8e6f2408666b4a962ad318ede5b2",
+  "architecture": "SpatialLanderAE",
+  "appearance_shape": [
+    16,
+    6,
+    8
+  ],
+  "pose_columns": [
+    0,
+    1,
+    4
+  ],
+  "training_note": "One random frame per training trajectory per epoch; one deterministic frame per validation trajectory. Train/validation split is by trajectory.",
+  "warm_start": false,
+  "diffusion": false,
+  "background_loss": false
+}

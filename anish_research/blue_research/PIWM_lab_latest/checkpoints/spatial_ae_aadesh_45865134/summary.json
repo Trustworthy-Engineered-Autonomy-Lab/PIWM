@@ -1,0 +1,20 @@
+{
+  "best_iou": 0.6976625927371075,
+  "best_validation_loss": 0.37810352647304535,
+  "last": {
+    "count": 500,
+    "valid_iou_count": 381,
+    "total": 0.3782821664810181,
+    "reconstruction": 0.22378460133075714,
+    "physical": 0.15449756065011025,
+    "hard_iou": 0.6817660734564704,
+    "latent_x_mae": 0.025631465673446655,
+    "latent_y_mae": 0.040910603046417235,
+    "latent_theta_circular_mae": 0.18386600852012636
+  },
+  "checkpoints": {
+    "best_iou": "/blue/iruchkin/anish.mannem/PIWM_lab_latest/checkpoints/spatial_ae_aadesh_45865134/best_iou.pt",
+    "best_loss": "/blue/iruchkin/anish.mannem/PIWM_lab_latest/checkpoints/spatial_ae_aadesh_45865134/best_loss.pt",
+    "last": "/blue/iruchkin/anish.mannem/PIWM_lab_latest/checkpoints/spatial_ae_aadesh_45865134/last.pt"
+  }
+}

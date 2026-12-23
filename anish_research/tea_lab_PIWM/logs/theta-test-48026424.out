@@ -1,0 +1,41 @@
+Device=cuda, checkpoint_epoch=20, appearance_channels=16
+{
+  "-90": {
+    "count": 12,
+    "theta_detected": 10,
+    "theta_pass_0_30_rad": 0,
+    "theta_pass_rate_all": 0.0,
+    "mean_error_rad_detected": 1.8731603064575642
+  },
+  "-45": {
+    "count": 12,
+    "theta_detected": 10,
+    "theta_pass_0_30_rad": 0,
+    "theta_pass_rate_all": 0.0,
+    "mean_error_rad_detected": 2.373541934588565
+  },
+  "0": {
+    "count": 12,
+    "theta_detected": 10,
+    "theta_pass_0_30_rad": 0,
+    "theta_pass_rate_all": 0.0,
+    "mean_error_rad_detected": 2.2025722651178454
+  },
+  "45": {
+    "count": 12,
+    "theta_detected": 11,
+    "theta_pass_0_30_rad": 0,
+    "theta_pass_rate_all": 0.0,
+    "mean_error_rad_detected": 1.9815851991269569
+  },
+  "90": {
+    "count": 12,
+    "theta_detected": 10,
+    "theta_pass_0_30_rad": 1,
+    "theta_pass_rate_all": 0.08333333333333333,
+    "mean_error_rad_detected": 1.3423645918974965
+  }
+}
+Grid: /blue/iruchkin/anish.mannem/spatial_comparison/theta_intervention_epoch20/theta_intervention_grid.png
+CSV: /blue/iruchkin/anish.mannem/spatial_comparison/theta_intervention_epoch20/theta_intervention_metrics.csv
+THETA INTERVENTION COMPLETED
